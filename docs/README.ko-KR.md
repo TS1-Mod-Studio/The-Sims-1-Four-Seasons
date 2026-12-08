@@ -1,9 +1,9 @@
 # 심즈 사계절
 
-**첫 공개 베타 · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![모드 다운로드](https://img.shields.io/badge/%EB%AA%A8%EB%93%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![설치 안내](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%EC%95%88%EB%82%B4-526378?style=for-the-badge)](#installation) [![버그 신고](https://img.shields.io/badge/%EB%B2%84%EA%B7%B8%20%EC%8B%A0%EA%B3%A0-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![모드 다운로드](https://img.shields.io/badge/%EB%AA%A8%EB%93%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![설치 안내](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%EC%95%88%EB%82%B4-526378?style=for-the-badge)](#installation) [![버그 신고](https://img.shields.io/badge/%EB%B2%84%EA%B7%B8%20%EC%8B%A0%EA%B3%A0-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · **한국어** · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
@@ -30,7 +30,7 @@
 - 비, 뇌우, 우박, 눈, 눈보라와 안개가 자연스럽게 찾아옵니다. 비가 그친 뒤 안개가 끼기도 합니다. 바람이 빗줄기와 가을 낙엽을 날리고, 번개가 번쩍인 뒤 천둥이 울리며, 지붕에서는 빗물이 흘러내립니다. 벼락으로 붙은 불을 비롯해 야외에서 난 불은 보통 비로 꺼질 수 있습니다.
 - 비는 지붕에 가리지 않은 식물에 물을 주고, 거센 우박은 야외 관상식물을 상하게 할 수 있습니다. 밤이면 꽃과 덤불 곁에 반딧불이가 나타납니다. 여름에 특히 많습니다. 가을이면 단풍이 들고, 겨울이면 땅과 지붕, 길, 울타리, 식물, 야외 물건과 묘비에 눈이 쌓입니다. 날이 따뜻해지면 쌓인 눈이 녹습니다.
 - 심과 개, 고양이는 밖에서 비에 젖고 지붕 아래에서 더 빨리 마릅니다. 비를 피해 뛰어가거나, 몸이 마르면서 걸레로 닦을 수 있는 작은 물웅덩이를 남기기도 합니다. 심은 오랫동안 흠뻑 젖어 있으면 병이 들어 기침과 재채기를 하며, 건조한 곳에서 회복합니다. 아이들은 야외 물웅덩이에서 스스로 물장구를 치기도 합니다. 직접 시키면 어른과 아이 모두 물장구를 치며 재미 욕구를 채울 수 있습니다.
-- 영하의 날씨에 밖으로 나간 심은 한 바퀴 돌며 겨울옷으로 갈아입고, 안으로 들어오면 원래 옷으로 돌아갑니다. 사 둔 겨울옷이 있으면 그 옷을 입습니다. 없으면 무작위로 한 벌을 골라 다음 외출 때도 같은 옷을 입습니다. **§1**짜리 눈사람 만들기 자리를 사서 야외에 놓으세요. 눈이 부지의 **60%** 이상을 덮으면 집과 공동 부지, 휴양지에서 눈사람을 만들 수 있습니다. 식물에 쌓인 눈이 없을 때는 그 자리에 야생화가 피어납니다. 식물이 눈에 덮이면 야생화는 눈더미로 바뀝니다.
+- 영하의 날씨에 밖으로 나간 심은 한 바퀴 돌며 겨울옷으로 갈아입고, 안으로 들어오면 원래 옷으로 돌아갑니다. 사 둔 겨울옷이 있으면 그 옷을 입습니다. 없으면 무작위로 한 벌을 골라 다음 외출 때도 같은 옷을 입습니다. 부지의 60% 이상이 눈으로 덮이면 야외의 빈 눈밭을 클릭하고 ‘눈사람 만들기’를 선택하세요.
 
 ### 마법책에 추가되는 두 주문
 
@@ -51,11 +51,15 @@
 
 ## 다운로드 및 설치
 
-64비트 Windows에 The Sims Legacy Collection 정식 게임 **1.10.0** 또는 **1.10.7** 버전과 [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0)을 설치해야 합니다. 몇 GB의 디스크 여유 공간과 저장 데이터를 백업할 공간이 필요합니다.
+이 모드는 Steam 및 EA app의 The Sims Legacy Collection을 지원합니다.
 
-1. GitHub에서 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1)의 **1.0.0-beta.1**을 열고 **Assets** 항목에서 `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` 파일을 받습니다.
+64비트 Windows에 The Sims Legacy Collection 정식 게임 **1.10.0** (EA App **1.0.0.70**) 또는 **1.10.7** 버전과 [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0)을 설치해야 합니다. 몇 GB의 디스크 여유 공간과 저장 데이터를 백업할 공간이 필요합니다.
+
+The Sims Complete Collection 1.91도 시험적으로 지원합니다. 게임은 1024×768 크기의 창에서 실행됩니다.
+
+1. GitHub에서 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2)의 **1.0.0-beta.2**을 열고 **Assets** 항목에서 `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` 파일을 받습니다.
 2. 게임을 저장한 뒤 게임과 날씨 앱을 모두 종료합니다. 새 폴더에 ZIP 전체를 풀어 `data` 폴더와 `Setup.exe` 파일을 같은 위치에 둡니다.
-3. `Setup.exe` 파일을 실행하고 `sims.exe` 파일이 있는 게임 폴더를 선택합니다. **호환성 확인** 버튼으로 파일을 확인한 뒤 **설치** 버튼을 누릅니다. 설치 프로그램은 기존 파일을 확인하고 백업한 후 설치된 게임 파일에 패치를 적용합니다. 필수 파일이 예상과 다르면 설치가 중단됩니다.
+3. Setup.exe를 실행하세요. sims.exe 파일을 선택하거나 게임 폴더의 경로를 입력하세요. 호환성 확인 버튼으로 파일을 확인한 뒤 설치 버튼을 누릅니다. 설치 프로그램은 기존 파일을 확인하고 백업한 후 설치된 게임 파일에 패치를 적용합니다. 필수 파일이 예상과 다르면 설치가 중단됩니다.
 4. 완료 메시지가 뜰 때까지 기다립니다. 이후에는 바탕 화면의 **The Sims Cztery Pory Roku** 바로 가기나 앱 설치 폴더의 `Launch-weather.cmd` 파일로 실행하세요. 게임과 함께 날씨 기능 및 저장된 날씨를 복원하는 기능이 시작됩니다.
 
 게임 파일은 설치 프로그램을 통해 수정하세요. 파일을 변경하기 전과 후에 체크섬을 검사하며 `sims.exe` 파일은 그대로 유지됩니다. 선택 사항인 사물은 지원하는 버전이 이미 설치되어 있을 때만 패치됩니다.
@@ -72,7 +76,9 @@
 
 백업에는 Windows의 저장된 게임 폴더에 있는 `Electronic Arts\The Sims 25` 폴더와 게임 폴더에 있는 `UserData`, `UserData2` 등의 폴더가 포함됩니다. 백업할 때마다 별도 폴더가 생깁니다. 직접 복구할 파일은 `save-backup.json` 파일에 적힌 원래 경로와 체크섬으로 확인할 수 있습니다.
 
-업데이트하려면 게임과 날씨 앱을 종료하고 새 ZIP을 별도 폴더에 푼 뒤 설치 프로그램에서 기존 게임 폴더를 선택합니다. 모드를 삭제하려면 두 프로그램을 종료하고 보관해 둔 `Setup.exe` 파일을 실행해 **옵션 → 제거** 항목을 선택합니다. 원래 게임 파일이 복원되며 저장 데이터와 백업은 유지됩니다. 나중에 모드의 사물을 다시 쓰려면 모드를 뺀 상태에서 플레이하기 전에 부지의 복사본을 보관하세요.
+업데이트하려면 게임과 날씨 앱을 종료하고 새 ZIP을 별도 폴더에 푼 뒤 설치 프로그램에서 기존 게임 폴더를 선택합니다. 모드를 삭제하려면 두 프로그램을 종료하고 보관해 둔 Setup.exe 파일을 실행해 옵션 → 제거 항목을 선택합니다. 기본 설정은 현재 저장 데이터를 유지하는 것입니다. 모드를 처음 설치하기 전의 저장 데이터를 복원할 수도 있습니다. 복원하면 이 게임의 모든 마을이 이전 상태로 돌아갑니다. 현재 저장 데이터는 백업됩니다.
+
+**현재 저장 데이터 유지.** 게임 진행 상황은 유지됩니다. 부지에서 계절에 따라 바뀐 물건은 원래 모습으로 돌아갑니다. 기상 관측소처럼 이 모드 전용인 물건은 불러오지 않습니다. 나중에 모드의 사물을 다시 쓰려면 모드를 뺀 상태에서 플레이하기 전에 부지의 복사본을 보관하세요.
 
 설치가 도중에 끊겼다면 **옵션 → 변경 사항 되돌리기** 항목을 선택합니다. 복원 중 파일이 변경되었다는 메시지가 나오면 오류 메시지와 백업을 보관하세요. Windows가 쓰기 권한을 거부하면 같은 Windows 계정에서 `Setup.exe` 파일을 관리자 권한으로 실행하세요.
 

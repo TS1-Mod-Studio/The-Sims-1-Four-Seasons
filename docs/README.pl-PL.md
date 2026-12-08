@@ -1,9 +1,9 @@
 # The Sims Cztery Pory Roku
 
-**Pierwsza publiczna beta · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![Pobierz mod](https://img.shields.io/badge/Pobierz%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![Instrukcja instalacji](https://img.shields.io/badge/Instrukcja%20instalacji-526378?style=for-the-badge)](#installation) [![Zgłoś błąd](https://img.shields.io/badge/Zg%C5%82o%C5%9B%20b%C5%82%C4%85d-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Pobierz mod](https://img.shields.io/badge/Pobierz%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Instrukcja instalacji](https://img.shields.io/badge/Instrukcja%20instalacji-526378?style=for-the-badge)](#installation) [![Zgłoś błąd](https://img.shields.io/badge/Zg%C5%82o%C5%9B%20b%C5%82%C4%85d-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · **Polski** · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
@@ -30,7 +30,7 @@ Cztery Pory Roku to fanowski dodatek do The Sims Legacy Collection. Każda rodzi
 - Deszcz, burze, grad, śnieg, zamiecie i mgła mogą nadejść same. Po deszczu nad parcelą może zawisnąć mgła. Wiatr niesie krople i jesienne liście, po błysku pioruna słychać grzmot, a z dachów spływa woda. Zwykły deszcz i ulewa podczas burzy mogą ugasić pożar pod gołym niebem, także ten wywołany uderzeniem pioruna.
 - Deszcz podlewa odsłonięte rośliny. Silny grad potrafi uszkodzić rośliny ozdobne. Nocą przy krzewach i kwiatach pojawiają się świetliki, najczęściej latem. Jesienią liście zmieniają kolor i opadają. Zimą śnieg przykrywa trawniki, dachy, drogi, płoty, rośliny, sprzęty ogrodowe i nagrobki. Pokrywa śnieżna stopniowo topnieje po ociepleniu.
 - Simowie, psy i koty mokną na dworze i szybciej schną pod dachem. Mogą szukać schronienia, a podczas schnięcia zostawić kałużkę do wytarcia. Po długim przemoczeniu Sim może zachorować, kaszleć i kichać. W suchym miejscu stopniowo zdrowieje. Dzieci potrafią same pobiec pochlapać się w kałuży. Możesz też polecić tę zabawę dziecku lub dorosłemu.
-- Na mrozie Simowie obrotem przebierają się w zimowy strój, a po wejściu do środka wracają do poprzedniego ubrania. Zakładają strój kupiony w sklepie. Kto go nie ma, dostaje losowo wybrany zestaw, który zachowuje na kolejne wyjścia. Żeby ulepić bałwana, kup w katalogu **„Kupkę śniegu” za §1** i postaw je na dworze. Simowie mogą z niego skorzystać przy pokrywie śnieżnej wynoszącej co najmniej **60%**, także na parcelach publicznych i wakacyjnych. Kupka śniegu pojawia się, gdy rośliny pokrywają się śniegiem. Kiedy śnieg na roślinach topnieje, na jej miejscu wracają polne kwiaty.
+- Na mrozie Simowie obrotem przebierają się w zimowy strój, a po wejściu do środka wracają do poprzedniego ubrania. Zakładają strój kupiony w sklepie. Kto go nie ma, dostaje losowo wybrany zestaw, który zachowuje na kolejne wyjścia. Gdy śnieg pokryje co najmniej 60% parceli, kliknij wolne miejsce na zaśnieżonym terenie na zewnątrz i wybierz „Ulep bałwana”.
 
 ### Dwa nowe czary w księdze zaklęć
 
@@ -51,11 +51,15 @@ Dorosły Sim z różdżką może przygotować oba zaklęcia w ładowarce. Dodaj 
 
 ## Pobieranie i instalacja
 
-Potrzebujesz pełnej gry The Sims Legacy Collection w wersji **1.10.0** lub **1.10.7**, zainstalowanej w 64-bitowym systemie Windows, oraz środowiska [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Przygotuj kilka GB wolnego miejsca i uwzględnij rozmiar kopii swoich zapisów.
+Mod działa z The Sims Legacy Collection w wersjach ze Steam i EA app.
 
-1. Na stronie projektu w GitHubie otwórz [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1), wybierz wydanie **1.0.0-beta.1** i pobierz `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` z sekcji **Assets**.
+Potrzebujesz pełnej gry The Sims Legacy Collection w wersji **1.10.0** (EA App **1.0.0.70**) lub **1.10.7**, zainstalowanej w 64-bitowym systemie Windows, oraz środowiska [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Przygotuj kilka GB wolnego miejsca i uwzględnij rozmiar kopii swoich zapisów.
+
+Mod obsługuje też eksperymentalnie The Sims Complete Collection 1.91. Gra uruchamia się w oknie 1024×768.
+
+1. Na stronie projektu w GitHubie otwórz [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2), wybierz wydanie **1.0.0-beta.2** i pobierz `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` z sekcji **Assets**.
 2. Zapisz rozgrywkę, a następnie zamknij grę i program pogody. Rozpakuj cały ZIP do nowego folderu. Folder `data` powinien leżeć obok `Setup.exe`.
-3. Uruchom `Setup.exe` i wskaż folder gry zawierający `sims.exe`. Wybierz **Sprawdź zgodność**, a po sprawdzeniu plików **Zainstaluj**. Instalator weryfikuje pliki, tworzy kopie i nanosi poprawki na zasoby Twojej gry. Konflikt wymaganego pliku zatrzyma instalację.
+3. Uruchom Setup.exe. Wybierz plik sims.exe lub wpisz ścieżkę do folderu gry. Wybierz Sprawdź zgodność, a po sprawdzeniu plików Zainstaluj. Instalator weryfikuje pliki, tworzy kopie i nanosi poprawki na zasoby Twojej gry. Konflikt wymaganego pliku zatrzyma instalację.
 4. Poczekaj na zakończenie. Odtąd uruchamiaj grę przez skrót **The Sims Cztery Pory Roku** na pulpicie lub `Uruchom pogode.cmd` w folderze zainstalowanego programu. Razem z grą wystartują pogoda i moduł odtwarzający ją po wczytaniu zapisu.
 
 Pozwól instalatorowi nanieść poprawki na pliki gry. Sprawdza on sumy kontrolne przed zmianą i po niej. Plik `sims.exe` pozostaje bez zmian. Poprawki do dodatkowych obiektów są stosowane tylko wtedy, gdy masz zainstalowaną ich obsługiwaną wersję.
@@ -74,7 +78,9 @@ Instalator kopiuje zmieniane pliki, zapisy gry i dane pogody. Zachowaj `backups`
 
 Kopia obejmuje folder `Electronic Arts\The Sims 25` w systemowym folderze zapisanych gier Windows oraz ewentualne foldery `UserData`, `UserData2` w katalogu gry. Każda kopia ma osobny folder. W pliku `save-backup.json` znajdziesz ścieżki źródłowe i sumy kontrolne potrzebne do rozpoznania plików przy ręcznym odzyskiwaniu zapisów.
 
-Aby zaktualizować mod, zamknij grę i program pogody, rozpakuj nowy ZIP do osobnego folderu i w jego instalatorze wskaż tę samą grę. Aby usunąć mod, zamknij oba programy i wybierz **Opcje → Odinstaluj** w zachowanej kopii `Setup.exe`. Instalator przywróci pierwotne pliki i zachowa zapisy oraz kopie zapasowe. Jeśli chcesz później wrócić do obiektów moda, zachowaj kopię parceli sprzed gry bez moda.
+Aby zaktualizować mod, zamknij grę i program pogody, rozpakuj nowy ZIP do osobnego folderu i w jego instalatorze wskaż tę samą grę. Aby usunąć mod, zamknij oba programy i wybierz Opcje → Odinstaluj w zachowanej kopii Setup.exe. Domyślnie zachowasz obecne zapisy. Możesz też przywrócić zapisy sprzed pierwszej instalacji moda. Przywrócenie cofnie postęp wszystkich sąsiedztw tej gry. Obecne zapisy zostaną zachowane w kopii zapasowej.
+
+**Zachowaj obecne zapisy.** Postęp zostanie zachowany. Sezonowe warianty obiektów na parcelach odzyskają oryginalny wygląd. Gra pominie obiekty dostępne tylko w modzie, np. stację pogodową. Jeśli chcesz później wrócić do obiektów moda, zachowaj kopię parceli sprzed gry bez moda.
 
 Po przerwanej instalacji wybierz **Opcje → Cofnij zmiany**. Jeśli odzyskiwanie zgłosi zmianę pliku, zachowaj komunikat i kopie zapasowe. Jeśli Windows odmówi zapisu, uruchom `Setup.exe` jako administrator z tego samego konta.
 

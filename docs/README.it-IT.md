@@ -1,9 +1,9 @@
 # The Sims Quattro Stagioni
 
-**Prima beta pubblica · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![Scarica la mod](https://img.shields.io/badge/Scarica%20la%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![Guida all’installazione](https://img.shields.io/badge/Guida%20all%E2%80%99installazione-526378?style=for-the-badge)](#installation) [![Segnala un errore](https://img.shields.io/badge/Segnala%20un%20errore-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Scarica la mod](https://img.shields.io/badge/Scarica%20la%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Guida all’installazione](https://img.shields.io/badge/Guida%20all%E2%80%99installazione-526378?style=for-the-badge)](#installation) [![Segnala un errore](https://img.shields.io/badge/Segnala%20un%20errore-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · **Italiano** · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
@@ -30,7 +30,7 @@ Con questa espansione creata dagli appassionati per The Sims Legacy Collection, 
 - Pioggia, temporali, grandine, neve, bufere e nebbia possono arrivare spontaneamente. Dopo un acquazzone può formarsi la nebbia. Il vento spinge la pioggia e le foglie autunnali attraverso il lotto. Ai lampi segue il tuono, l’acqua scorre dai tetti e la pioggia normale può spegnere un incendio all’aperto, anche se innescato da un fulmine.
 - La pioggia innaffia le piante a cielo aperto. Le grandinate forti possono danneggiare le piante ornamentali all’esterno. Di notte, soprattutto in estate, le lucciole si accendono vicino a cespugli e fiori. In autunno le foglie cambiano colore. In inverno la neve ricopre il prato, i tetti, le strade, le recinzioni, le piante, gli oggetti all’aperto e le lapidi. Si scioglie gradualmente quando sale la temperatura.
 - Sim, gatti e cani si bagnano all’aperto e si asciugano più rapidamente al riparo. Possono cercare un tetto o lasciare una piccola pozzanghera che si può asciugare con lo spazzolone. Un Sim che rimane fradicio a lungo può ammalarsi, tossire e starnutire. Si riprenderà in un posto asciutto. I bambini possono sguazzare di propria iniziativa nelle pozzanghere all’aperto. Puoi chiedere sia agli adulti sia ai bambini di giocarci.
-- Sotto zero, i Sim all’aperto fanno una piroetta per indossare gli abiti invernali. Al rientro rimettono il completo precedente. Usano il completo invernale che hanno acquistato. Chi non ne ha uno ne riceve uno scelto a caso, che conserverà per le uscite successive. Acquista per **1 §** una postazione per il pupazzo di neve e sistemala all’aperto. Quando la copertura nevosa raggiunge il **60%**, i Sim possono costruirvi un pupazzo di neve, anche sui lotti comunitari e di vacanza. Sul posto crescono fiori di campo mentre le piante sono libere dalla neve. Quando le piante si coprono di neve, al posto dei fiori appare un mucchio di neve.
+- Sotto zero, i Sim all’aperto fanno una piroetta per indossare gli abiti invernali. Al rientro rimettono il completo precedente. Usano il completo invernale che hanno acquistato. Chi non ne ha uno ne riceve uno scelto a caso, che conserverà per le uscite successive. Quando la neve copre almeno il 60% del lotto, clicca su un punto libero e innevato all’aperto e scegli «Fai un pupazzo di neve».
 
 ### Due nuovi incantesimi nel libro delle magie
 
@@ -51,11 +51,15 @@ Un Sim adulto con una bacchetta può preparare entrambe le ricette nel caricabac
 
 ## Download e installazione
 
-Occorrono la versione completa di The Sims Legacy Collection **1.10.0** o **1.10.7** già installata su Windows a 64 bit e [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Servono alcuni GB di spazio libero oltre allo spazio per una copia dei salvataggi.
+La mod supporta The Sims Legacy Collection su Steam e su EA app.
 
-1. Apri [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1) su GitHub, scegli la versione **1.0.0-beta.1** e scarica `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` da **Assets**.
+Occorrono la versione completa di The Sims Legacy Collection **1.10.0** (EA App **1.0.0.70**) o **1.10.7** già installata su Windows a 64 bit e [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Servono alcuni GB di spazio libero oltre allo spazio per una copia dei salvataggi.
+
+La mod supporta in via sperimentale anche The Sims Complete Collection 1.91. Il gioco si avvia in una finestra di 1024×768 pixel.
+
+1. Apri [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2) su GitHub, scegli la versione **1.0.0-beta.2** e scarica `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` da **Assets**.
 2. Salva la partita e chiudi il gioco e l’applicazione meteo. Estrai tutto lo ZIP in una nuova cartella e lascia la cartella `data` accanto a `Setup.exe`.
-3. Avvia `Setup.exe` e seleziona la cartella del gioco che contiene `sims.exe`. Scegli **Verifica compatibilità** e poi **Installa**. Il programma verifica i file, ne crea copie di sicurezza e applica le modifiche ai file del tuo gioco. Un conflitto in un file necessario interrompe l’installazione.
+3. Avvia Setup.exe. Seleziona sims.exe o inserisci il percorso della cartella del gioco. Scegli Verifica compatibilità e poi Installa. Il programma verifica i file, ne crea copie di sicurezza e applica le modifiche ai file del tuo gioco. Un conflitto in un file necessario interrompe l’installazione.
 4. Attendi il messaggio di completamento. Per giocare, usa il collegamento **The Sims Cztery Pory Roku** sul desktop oppure `Launch-weather.cmd` nella cartella dell’applicazione installata. In questo modo vengono avviati insieme il gioco, il meteo e il modulo che ripristina il meteo dei salvataggi.
 
 Lascia che sia il programma di installazione ad applicare le modifiche. Verifica le somme di controllo dei file prima e dopo ogni modifica e lascia intatto `sims.exe`. Gli oggetti facoltativi vengono aggiornati solo se ne è già installata una versione supportata.
@@ -74,7 +78,9 @@ Il programma d’installazione crea copie di sicurezza dei file interessati, dei
 
 La copia comprende `Electronic Arts\The Sims 25` nella cartella dei giochi salvati di Windows e le eventuali cartelle `UserData`, `UserData2` nella directory del gioco. Ogni copia ha una cartella dedicata. Il file `save-backup.json` riporta i percorsi originali e le somme di controllo per aiutarti a individuare i file da ripristinare.
 
-Per aggiornare la mod, chiudi il gioco e il programma meteo, estrai il nuovo ZIP in una cartella separata e indica al nuovo programma d’installazione la stessa cartella del gioco. Per rimuovere la mod, chiudi entrambi i programmi e scegli **Opzioni → Disinstalla** nella copia di `Setup.exe` che hai conservato. Verranno ripristinati i file originali, mantenendo salvataggi e backup. Se pensi di riutilizzare gli oggetti della mod, conserva una copia del lotto prima di giocare senza la mod.
+Per aggiornare la mod, chiudi il gioco e il programma meteo, estrai il nuovo ZIP in una cartella separata e indica al nuovo programma d’installazione la stessa cartella del gioco. Per rimuovere la mod, chiudi entrambi i programmi e scegli Opzioni → Disinstalla nella copia di Setup.exe che hai conservato. Per impostazione predefinita mantieni i salvataggi attuali. Puoi anche ripristinare quelli precedenti alla prima installazione della mod. Il ripristino riporta tutti i quartieri di questo gioco allo stato precedente. Verrà conservata una copia dei salvataggi attuali.
+
+**Mantieni i salvataggi attuali.** I tuoi progressi verranno mantenuti. Gli oggetti stagionali sui lotti torneranno al loro aspetto originale. Il gioco ignorerà gli oggetti esclusivi della mod, come la stazione meteo. Se pensi di riutilizzare gli oggetti della mod, conserva una copia del lotto prima di giocare senza la mod.
 
 Se l’installazione si interrompe, scegli **Opzioni → Annulla modifiche**. Se il ripristino segnala che un file è stato modificato, conserva il messaggio e le copie di sicurezza. Se Windows nega l’accesso in scrittura, esegui `Setup.exe` come amministratore con lo stesso account Windows.
 

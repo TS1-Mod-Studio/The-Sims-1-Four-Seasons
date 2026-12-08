@@ -1,9 +1,9 @@
 # The Sims Neljä vuodenaikaa
 
-**Ensimmäinen julkinen beetaversio · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![Lataa modi](https://img.shields.io/badge/Lataa%20modi-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![Asennusohje](https://img.shields.io/badge/Asennusohje-526378?style=for-the-badge)](#installation) [![Ilmoita virheestä](https://img.shields.io/badge/Ilmoita%20virheest%C3%A4-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Lataa modi](https://img.shields.io/badge/Lataa%20modi-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Asennusohje](https://img.shields.io/badge/Asennusohje-526378?style=for-the-badge)](#installation) [![Ilmoita virheestä](https://img.shields.io/badge/Ilmoita%20virheest%C3%A4-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · **Suomi** · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
@@ -30,7 +30,7 @@ Tämä fanien tekemä modi tuo The Sims Legacy Collectioniin neljä vuodenaikaa 
 - Sadetta, ukkosta, rakeita, lunta, lumimyrskyjä ja sumua esiintyy automaattisesti. Sateen jälkeen voi nousta sumu. Tuuli kuljettaa pisaroita ja syksyn lehtiä. Salamaa seuraa jyrähdys, katoilta valuu vettä, ja sade voi sammuttaa taivasalla palavan tulen, myös salaman sytyttämän.
 - Sade kastelee suojattomat kasvit, ja voimakas raekuuro voi vahingoittaa koristekasveja. Öisin pensaiden ja kukkien luona näkyy tulikärpäsiä, varsinkin kesällä. Syksyllä lehdet saavat ruskavärit ja putoavat. Talvella lumi peittää maan, katot, tiet, aidat, kasvit, pihatavarat ja hautakivet. Sään lämmetessä lumi sulaa.
 - Simit, koirat ja kissat kastuvat ulkona ja kuivuvat nopeammin katon alla. Ne voivat hakeutua suojaan ja jättää kuivuessaan mopattavan lätäkön. Pitkään läpimärkänä ollut sim voi sairastua, yskiä ja aivastella. Hän toipuu kuivassa paikassa. Lapset voivat mennä oma-aloitteisesti leikkimään lätäkköön. Myös aikuiset voivat käskystä loiskutella huvikseen.
-- Pakkasella simit vaihtavat ulkona talviasuun pyörähtämällä ja pukevat sisällä taas aiemmat vaatteensa. He käyttävät ostamaansa talviasua. Jos simillä ei ole omaa talviasua, hänelle arvotaan asu myös tulevia ulkoiluja varten. Osta **§1** maksava lumiukon rakennuspaikka pihalle. Kun lumipeite yltää **60 prosenttiin**, siinä voi rakentaa lumiukon myös yhteisö- ja lomatonteilla. Paikalla kasvaa luonnonkukkia, kun kasvit ovat lumettomia. Kun kasvit peittyvät lumeen, kukat vaihtuvat lumikasaksi.
+- Pakkasella simit vaihtavat ulkona talviasuun pyörähtämällä ja pukevat sisällä taas aiemmat vaatteensa. He käyttävät ostamaansa talviasua. Jos simillä ei ole omaa talviasua, hänelle arvotaan asu myös tulevia ulkoiluja varten. Kun lumi peittää vähintään 60 % tontista, napsauta ulkona vapaata lumista kohtaa ja valitse Tee lumiukko.
 
 ### Kaksi uutta loitsua loitsukirjaan
 
@@ -51,11 +51,15 @@ Taikasauvan omistava aikuinen sim valmistaa loitsun sauvan latauslaitteessa. Yks
 
 ## Lataus ja asennus
 
-Tarvitset 64-bittisen Windowsin, asennetun The Sims Legacy Collectionin täysversion **1.10.0** tai **1.10.7** sekä [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) -ajoympäristön. Varaa useita gigatavuja vapaata levytilaa sekä tilaa tallennustesi varmuuskopiolle.
+Modi tukee The Sims Legacy Collectionia sekä Steamissa että EA app -sovelluksessa.
 
-1. Avaa GitHub-projektin [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1), valitse julkaisu **1.0.0-beta.1** ja lataa `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` kohdasta **Assets**.
+Tarvitset 64-bittisen Windowsin, asennetun The Sims Legacy Collectionin täysversion **1.10.0** (EA App **1.0.0.70**) tai **1.10.7** sekä [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) -ajoympäristön. Varaa useita gigatavuja vapaata levytilaa sekä tilaa tallennustesi varmuuskopiolle.
+
+Modi tukee kokeellisesti myös The Sims Complete Collection -versiota 1.91. Peli käynnistyy 1024×768 pikselin ikkunassa.
+
+1. Avaa GitHub-projektin [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2), valitse julkaisu **1.0.0-beta.2** ja lataa `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` kohdasta **Assets**.
 2. Tallenna peli ja sulje sekä peli että sääohjelma. Pura koko ZIP-paketti uuteen kansioon. Jätä `data` samaan kansioon kuin `Setup.exe`.
-3. Käynnistä `Setup.exe` ja valitse pelikansio, jossa `sims.exe` sijaitsee. Valitse ensin **Tarkista yhteensopivuus** ja sitten **Asenna**. Asennusohjelma tarkistaa tiedostot, tekee varmuuskopiot ja päivittää oman peliasennuksesi tiedostot. Asennus keskeytyy, jos jokin vaadituista tiedostoista ei ole yhteensopiva.
+3. Käynnistä Setup.exe. Valitse sims.exe tai kirjoita pelikansion polku. Valitse ensin Tarkista yhteensopivuus ja sitten Asenna. Asennusohjelma tarkistaa tiedostot, tekee varmuuskopiot ja päivittää oman peliasennuksesi tiedostot. Asennus keskeytyy, jos jokin vaadituista tiedostoista ei ole yhteensopiva.
 4. Odota, että asennus valmistuu. Käynnistä peli jatkossa työpöydän **The Sims Cztery Pory Roku** -pikakuvakkeesta tai asennetun sääohjelman kansiossa olevalla `Launch-weather.cmd`-tiedostolla. Näin myös sääohjelma ja tallennusten sään palauttava osa käynnistyvät.
 
 Anna asennusohjelman päivittää pelitiedostot. Se tarkistaa tiedostojen tarkistussummat ennen muutoksia ja niiden jälkeen. `sims.exe` säilyy ennallaan. Valinnaiset esineet päivitetään vain, jos niiden tuettu versio on jo asennettu.
@@ -72,7 +76,9 @@ Asennusohjelma varmuuskopioi käsiteltävät tiedostot, pelitallennukset ja sä�
 
 Varmuuskopioon sisältyvät Windowsin tallennettujen pelien kansiossa sijaitseva `Electronic Arts\The Sims 25` sekä pelikansiossa mahdollisesti olevat `UserData`, `UserData2`-kansiot. Jokaisella varmuuskopiolla on oma kansio. Tiedostossa `save-backup.json` näkyvät alkuperäiset polut ja tarkistussummat, joiden avulla löydät palautettavat tiedostot.
 
-Kun päivität modin, sulje peli ja sääohjelma, pura uusi ZIP-paketti erilliseen kansioon ja valitse uudessa asennusohjelmassa sama pelikansio. Kun haluat poistaa modin, sulje molemmat ohjelmat, käynnistä säilyttämäsi `Setup.exe` ja valitse **Asetukset → Poista asennus**. Alkuperäiset tiedostot palautetaan, ja tallennukset ja varmuuskopiot säilyvät. Jos aiot käyttää modin esineitä myöhemmin uudelleen, säilytä tontista kopio ajalta ennen pelaamista ilman modia.
+Kun päivität modin, sulje peli ja sääohjelma, pura uusi ZIP-paketti erilliseen kansioon ja valitse uudessa asennusohjelmassa sama pelikansio. Kun haluat poistaa modin, sulje molemmat ohjelmat, käynnistä säilyttämäsi Setup.exe ja valitse Asetukset → Poista asennus. Nykyiset tallennukset säilytetään oletuksena. Voit myös palauttaa tallennukset ajalta ennen modin ensimmäistä asennusta. Palautus palauttaa pelin kaikki naapurustot aiempaan tilaansa. Nykyisistä tallennuksista tehdään varmuuskopio.
+
+**Säilytä nykyiset tallennukset.** Edistymisesi säilyy. Tonttien vuodenaikojen mukaan muuttuvat esineet palautuvat alkuperäiseen asuunsa. Peli ohittaa vain modiin kuuluvat esineet, kuten sääaseman. Jos aiot käyttää modin esineitä myöhemmin uudelleen, säilytä tontista kopio ajalta ennen pelaamista ilman modia.
 
 Jos asennus keskeytyi, valitse **Asetukset → Kumoa muutokset**. Jos palautus ilmoittaa muuttuneesta tiedostosta, säilytä ilmoitus ja varmuuskopiot. Jos Windows estää tiedostojen kirjoittamisen, suorita `Setup.exe` järjestelmänvalvojana samalla Windows-käyttäjätilillä.
 

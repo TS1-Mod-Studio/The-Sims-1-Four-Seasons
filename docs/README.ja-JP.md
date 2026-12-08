@@ -1,9 +1,9 @@
 # ザ・シムズ 四季
 
-**初の公開ベータ版 · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![MODをダウンロード](https://img.shields.io/badge/MOD%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![インストールガイド](https://img.shields.io/badge/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89-526378?style=for-the-badge)](#installation) [![不具合を報告](https://img.shields.io/badge/%E4%B8%8D%E5%85%B7%E5%90%88%E3%82%92%E5%A0%B1%E5%91%8A-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![MODをダウンロード](https://img.shields.io/badge/MOD%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![インストールガイド](https://img.shields.io/badge/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89-526378?style=for-the-badge)](#installation) [![不具合を報告](https://img.shields.io/badge/%E4%B8%8D%E5%85%B7%E5%90%88%E3%82%92%E5%A0%B1%E5%91%8A-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · **日本語** · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
@@ -30,7 +30,7 @@
 - 雨、雷雨、ひょう、雪、吹雪、霧が自然に発生します。雨上がりに霧が出ることもあります。雨や秋の落ち葉は風に流され、稲光の後には雷鳴が響き、屋根からは雨水が流れ落ちます。落雷などで屋外に火がついても、普通の雨が消してくれることがあります。
 - 雨は屋根のない場所の植物に水を与え、強いひょうは屋外の観賞用植物を傷めます。夜には花や茂みのそばでホタルが光ります。特に多いのは夏です。秋には葉が色づき、冬には地面、屋根、道路、柵、植物、屋外の家具や墓石に雪が積もります。暖かくなると雪は解けます。
 - シムや犬、猫は外で雨にぬれ、屋根の下に入ると早く乾きます。雨宿りしたり、モップで拭ける小さな水たまりを残したりもします。長くずぶぬれでいるとシムは体調を崩し、せきやくしゃみが出ますが、雨の当たらない場所で回復します。子どもは自分から外の水たまりで遊び、大人も子どもも指示を出せば遊んで楽しさを回復できます。
-- 氷点下では、屋外にいるシムがくるっと回って冬服に着替え、屋内に戻ると元の服に着替えます。購入した冬服があればそれを着用します。持っていないシムには冬服がランダムに選ばれ、次の外出でも同じものを着ます。雪だるまを作るには、**§1** の雪だるま用スペースを屋外に置いてください。積雪率が **60%** に達すると、自宅でも公共区画や旅行先でも作れます。植物に雪が積もっていない間は、その場所に野の花が咲きます。植物が雪に覆われると、花は雪の山に変わります。
+- 氷点下では、屋外にいるシムがくるっと回って冬服に着替え、屋内に戻ると元の服に着替えます。購入した冬服があればそれを着用します。持っていないシムには冬服がランダムに選ばれ、次の外出でも同じものを着ます。敷地の60%以上に雪が積もったら、屋外の空いている雪の上をクリックし、「雪だるまを作る」を選びます。
 
 ### 呪文の本に加わる2つの魔法
 
@@ -51,11 +51,15 @@
 
 ## ダウンロードとインストール
 
-64 ビット版 Windows に製品版の The Sims Legacy Collection（ゲームバージョン **1.10.0** または **1.10.7**）と [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) をインストールしてください。数 GB の空き容量に加え、セーブデータのバックアップ用の空き容量も必要です。
+このMODは、Steam版とEA app版のThe Sims Legacy Collectionに対応しています。
 
-1. GitHub の [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1) で **1.0.0-beta.1** を開き、**Assets** から `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` をダウンロードします。
+64 ビット版 Windows に製品版の The Sims Legacy Collection（ゲームバージョン **1.10.0** (EA App **1.0.0.70**) または **1.10.7**）と [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) をインストールしてください。数 GB の空き容量に加え、セーブデータのバックアップ用の空き容量も必要です。
+
+The Sims Complete Collection 1.91 にも試験的に対応しています。ゲームは 1024×768 のウィンドウで起動します。
+
+1. GitHub の [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2) で **1.0.0-beta.2** を開き、**Assets** から `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` をダウンロードします。
 2. ゲームをセーブし、ゲームと天気アプリを終了します。ZIP 全体を新しいフォルダーに展開し、`data` フォルダーを `Setup.exe` と同じ場所に置きます。
-3. `Setup.exe` を起動し、`sims.exe` があるゲームフォルダーを選びます。**互換性を確認** で確認してから **インストール** を選んでください。インストーラーは元のファイルを検証してバックアップを取り、インストール済みのゲームデータにパッチを適用します。必須ファイルが想定と異なる場合は処理が停止します。
+3. Setup.exe を起動します。sims.exe を選択するか、ゲームフォルダーのパスを入力してください。互換性を確認 で確認してから インストール を選んでください。インストーラーは元のファイルを検証してバックアップを取り、インストール済みのゲームデータにパッチを適用します。必須ファイルが想定と異なる場合は処理が停止します。
 4. 完了のメッセージが出るまでお待ちください。以後はデスクトップの **The Sims Cztery Pory Roku** ショートカットか、インストール先の `Launch-weather.cmd` から起動します。天気の処理と、セーブ読み込み時に天気を復元する機能がゲームと一緒に起動します。
 
 ゲームファイルはインストーラーで更新してください。変更の前後に各ファイルのチェックサムが照合され、`sims.exe` は元のまま維持されます。追加のオブジェクトは、対応するバージョンがすでにインストールされている場合のみ更新されます。
@@ -72,7 +76,9 @@
 
 Windows の「保存したゲーム」にある `Electronic Arts\The Sims 25` と、ゲームフォルダー内にある `UserData`, `UserData2` などのセーブデータもバックアップされます。バックアップは作成のたびに別のフォルダーに保存されます。手動で復元するファイルは、`save-backup.json` に記録された元のパスとチェックサムで特定できます。
 
-更新時はゲームと天気アプリを終了し、新しい ZIP を別のフォルダーに展開したうえで、インストーラーで同じゲームフォルダーを指定します。削除するときは両方を終了して、保管してある `Setup.exe` から **オプション → アンインストール** を選びます。元のゲームファイルが復元され、セーブデータとバックアップは残ります。後で MOD のオブジェクトを再び使う場合は、MOD を外して遊ぶ前の区画のコピーを取っておいてください。
+更新時はゲームと天気アプリを終了し、新しい ZIP を別のフォルダーに展開したうえで、インストーラーで同じゲームフォルダーを指定します。削除するときは両方を終了して、保管してある Setup.exe から オプション → アンインストール を選びます。初期設定では現在のセーブデータが保持されます。MOD を初めてインストールする前のセーブデータを復元することもできます。復元すると、このゲームのすべてのご近所の進行状況が元に戻ります。現在のセーブデータはバックアップされます。
+
+**現在のセーブデータを保持する.** ゲームの進行状況は保持されます。区画内で季節によって変化したオブジェクトは元の外観に戻ります。気象観測装置など、このMOD専用のオブジェクトは読み込まれません。後で MOD のオブジェクトを再び使う場合は、MOD を外して遊ぶ前の区画のコピーを取っておいてください。
 
 インストールが途中で中断した場合は **オプション → 変更を元に戻す** を選びます。復元時にファイルの変更が報告された場合は、エラーの全文とバックアップを保管してください。Windows で書き込みが拒否された場合は、同じ Windows アカウントで `Setup.exe` を管理者として実行してください。
 

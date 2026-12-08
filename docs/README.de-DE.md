@@ -1,9 +1,9 @@
 # Die Sims Vier Jahreszeiten
 
-**Erste öffentliche Beta · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![Mod herunterladen](https://img.shields.io/badge/Mod%20herunterladen-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![Installationsanleitung](https://img.shields.io/badge/Installationsanleitung-526378?style=for-the-badge)](#installation) [![Fehler melden](https://img.shields.io/badge/Fehler%20melden-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Mod herunterladen](https://img.shields.io/badge/Mod%20herunterladen-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Installationsanleitung](https://img.shields.io/badge/Installationsanleitung-526378?style=for-the-badge)](#installation) [![Fehler melden](https://img.shields.io/badge/Fehler%20melden-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · **Deutsch** · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
@@ -30,7 +30,7 @@ Die Fan-Erweiterung Vier Jahreszeiten gibt jedem Haushalt in The Sims Legacy Col
 - Regen, Gewitter, Hagel, Schnee, Schneestürme und Nebel können von selbst aufziehen. Nach Regen kann sich Nebel bilden. Wind weht Regen und Herbstlaub über das Grundstück. Auf Blitze folgt Donner, Wasser läuft von den Dächern, und gewöhnlicher Regen kann draußen sogar einen durch Blitzschlag ausgelösten Brand löschen.
 - Regen bewässert Pflanzen unter freiem Himmel. Starker Hagel kann Zierpflanzen im Freien beschädigen. Nachts erscheinen Glühwürmchen in der Nähe von Büschen und Blumen, vor allem im Sommer. Im Herbst färbt sich das Laub. Im Winter bedeckt Schnee den Rasen, Dächer, Straßen, Zäune, Pflanzen, Gegenstände im Freien und Grabsteine. Bei wärmerem Wetter schmilzt er allmählich.
 - Sims, Katzen und Hunde werden draußen nass und trocknen unter einem Dach schneller. Sie können Schutz suchen oder eine kleine Pfütze hinterlassen, die sich aufwischen lässt. Bleibt ein Sim lange durchnässt, kann er krank werden, husten und niesen. Im Trockenen erholt er sich. Kinder können draußen von sich aus in Pfützen planschen. Auf deine Anweisung tun das auch Erwachsene.
-- Bei Minusgraden drehen sich Sims draußen einmal um und schlüpfen in ihre Winterkleidung. Drinnen ziehen sie sich wieder um. Sie tragen ihr gekauftes Winteroutfit. Wer noch keines hat, bekommt ein zufällig ausgewähltes Outfit und trägt es auch bei späteren Ausflügen. Kaufe für **1 §** einen Bauplatz für einen Schneemann und platziere ihn im Freien. Ab **60 %** Schneebedeckung können Sims dort einen Schneemann bauen, auch auf Gemeinschafts- und Urlaubsgrundstücken. Dort wachsen Wildblumen, solange die Pflanzen schneefrei sind. Werden die Pflanzen eingeschneit, verwandeln sich die Blumen in einen Schneehaufen.
+- Bei Minusgraden drehen sich Sims draußen einmal um und schlüpfen in ihre Winterkleidung. Drinnen ziehen sie sich wieder um. Sie tragen ihr gekauftes Winteroutfit. Wer noch keines hat, bekommt ein zufällig ausgewähltes Outfit und trägt es auch bei späteren Ausflügen. Sind mindestens 60 % des Grundstücks mit Schnee bedeckt, klicke draußen auf eine freie Schneefläche und wähle „Schneemann bauen“.
 
 ### Zwei neue Zauber im Zauberbuch
 
@@ -51,11 +51,15 @@ Ein erwachsener Sim mit Zauberstab kann beide Rezepte am Zauberstabladegerät zu
 
 ## Download und Installation
 
-Du brauchst eine installierte Vollversion von The Sims Legacy Collection in Version **1.10.0** oder **1.10.7**, Windows mit 64 Bit und die [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Plane mehrere GB freien Speicherplatz sowie Platz für eine Kopie deiner Spielstände ein.
+Die Mod unterstützt The Sims Legacy Collection auf Steam und in der EA app.
 
-1. Öffne auf der GitHub-Projektseite [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1), wähle **1.0.0-beta.1** und lade unter **Assets** das Archiv `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` herunter.
+Du brauchst eine installierte Vollversion von The Sims Legacy Collection in Version **1.10.0** (EA App **1.0.0.70**) oder **1.10.7**, Windows mit 64 Bit und die [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Plane mehrere GB freien Speicherplatz sowie Platz für eine Kopie deiner Spielstände ein.
+
+Die Mod unterstützt versuchsweise auch The Sims Complete Collection 1.91. Das Spiel startet in einem Fenster mit 1024×768 Pixeln.
+
+1. Öffne auf der GitHub-Projektseite [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2), wähle **1.0.0-beta.2** und lade unter **Assets** das Archiv `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` herunter.
 2. Speichere dein Spiel und schließe das Spiel und das Wetterprogramm. Entpacke das gesamte ZIP-Archiv in einen neuen Ordner. `data` und `Setup.exe` müssen im selben Ordner liegen.
-3. Starte `Setup.exe` und wähle den Spielordner mit `sims.exe` aus. Klicke zuerst auf **Kompatibilität prüfen** und anschließend auf **Installieren**. Das Programm prüft und sichert die Dateien und wendet die Patches auf deine Spieldaten an. Bei einem Konflikt mit einer erforderlichen Datei bricht es die Installation ab.
+3. Starte Setup.exe. Wähle sims.exe aus oder gib den Pfad zum Spielordner ein. Klicke zuerst auf Kompatibilität prüfen und anschließend auf Installieren. Das Programm prüft und sichert die Dateien und wendet die Patches auf deine Spieldaten an. Bei einem Konflikt mit einer erforderlichen Datei bricht es die Installation ab.
 4. Warte, bis die Installation abgeschlossen ist. Starte das Spiel künftig über die Desktopverknüpfung **The Sims Cztery Pory Roku** oder über `Launch-weather.cmd` im Installationsordner des Wetterprogramms. So starten Spiel, Wetter und Spielstandverarbeitung gemeinsam.
 
 Überlasse das Ändern der Spieldateien dem Installationsprogramm. Es prüft vor und nach jedem Patch die Prüfsummen und lässt `sims.exe` unverändert. Optionale Objekte werden nur angepasst, wenn eine unterstützte Version davon bereits installiert ist.
@@ -74,7 +78,9 @@ Das Installationsprogramm sichert betroffene Dateien, Spielstände und Wetterdat
 
 Die Sicherung umfasst `Electronic Arts\The Sims 25` im Windows-Ordner für gespeicherte Spiele sowie vorhandene `UserData`, `UserData2`-Ordner im Spielverzeichnis. Jede Sicherung erhält einen eigenen Ordner. In `save-backup.json` stehen die ursprünglichen Pfade und Prüfsummen, mit denen du die gewünschten Dateien für eine manuelle Wiederherstellung findest.
 
-Für ein Update schließt du Spiel und Wetterprogramm, entpackst das neue ZIP in einen separaten Ordner und wählst im neuen Installationsprogramm denselben Spielordner. Zum Entfernen schließt du beide Programme und wählst in der aufbewahrten `Setup.exe` die Option **Optionen → Deinstallieren**. Die ursprünglichen Dateien werden wiederhergestellt, Spielstände und Sicherungen bleiben erhalten. Möchtest du die Mod-Objekte später wieder nutzen, behalte eine Kopie des Grundstücks aus der Zeit vor dem Spielen ohne Mod.
+Für ein Update schließt du Spiel und Wetterprogramm, entpackst das neue ZIP in einen separaten Ordner und wählst im neuen Installationsprogramm denselben Spielordner. Zum Entfernen schließt du beide Programme und wählst in der aufbewahrten Setup.exe die Option Optionen → Deinstallieren. Standardmäßig behältst du deine aktuellen Spielstände. Du kannst auch die Spielstände von vor der ersten Installation der Mod wiederherstellen. Alle Nachbarschaften dieses Spiels werden auf ihren früheren Stand zurückgesetzt. Deine aktuellen Spielstände werden gesichert.
+
+**Aktuelle Spielstände behalten.** Dein Fortschritt bleibt erhalten. Saisonale Objekte auf den Grundstücken erhalten ihr ursprüngliches Aussehen zurück. Objekte, die nur zur Mod gehören, etwa die Wetterstation, werden beim Laden ausgelassen. Möchtest du die Mod-Objekte später wieder nutzen, behalte eine Kopie des Grundstücks aus der Zeit vor dem Spielen ohne Mod.
 
 Wurde die Installation unterbrochen, wähle **Optionen → Änderungen zurücksetzen**. Meldet die Wiederherstellung eine veränderte Datei, bewahre die Meldung und die Sicherungen auf. Verweigert Windows den Schreibzugriff, starte `Setup.exe` mit Administratorrechten unter demselben Windows-Konto.
 

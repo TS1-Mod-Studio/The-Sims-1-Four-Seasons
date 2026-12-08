@@ -1,9 +1,9 @@
 # Les Sims Quatre Saisons
 
-**Première bêta publique · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![Télécharger le mod](https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20le%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![Guide d’installation](https://img.shields.io/badge/Guide%20d%E2%80%99installation-526378?style=for-the-badge)](#installation) [![Signaler un bug](https://img.shields.io/badge/Signaler%20un%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Télécharger le mod](https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20le%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Guide d’installation](https://img.shields.io/badge/Guide%20d%E2%80%99installation-526378?style=for-the-badge)](#installation) [![Signaler un bug](https://img.shields.io/badge/Signaler%20un%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · **Français** · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
@@ -30,7 +30,7 @@ Avec cette extension créée par des fans pour The Sims Legacy Collection, chaqu
 - Pluie, orages, grêle, neige, blizzards et brouillard peuvent arriver spontanément. Le brouillard peut s’installer après une averse. Le vent emporte la pluie et les feuilles d’automne à travers le terrain. Le tonnerre suit les éclairs, l’eau ruisselle des toits et une pluie ordinaire peut éteindre un incendie en plein air, même si la foudre l’a provoqué.
 - La pluie arrose les plantes à découvert. Une forte grêle peut abîmer les plantes d’ornement à l’extérieur. La nuit, surtout en été, des lucioles s’allument près des buissons et des fleurs. En automne, le feuillage change de couleur. En hiver, la neige recouvre les pelouses, les routes, les toits, les clôtures, la végétation, les objets de jardin et les pierres tombales. Elle fond peu à peu lorsque la température remonte.
 - Les Sims, les chats et les chiens se mouillent à l’extérieur et sèchent plus vite à l’abri. Ils peuvent chercher refuge ou laisser une petite flaque qu’un Sim pourra éponger. Un Sim trempé trop longtemps risque de tomber malade, de tousser et d’éternuer. Il peut se rétablir en restant au sec. Les enfants peuvent patauger de leur propre initiative dans les flaques à l’extérieur. Vous pouvez aussi demander aux adultes comme aux enfants d’y jouer.
-- Quand il gèle, les Sims font un tour sur eux-mêmes pour enfiler leur tenue d’hiver dehors. À l’intérieur, ils reprennent leur tenue précédente. Ils portent la tenue d’hiver qu’ils ont achetée. Un Sim qui n’en a pas reçoit une tenue tirée au sort qu’il garde pour ses prochaines sorties. Achetez pour **1 §** un emplacement de bonhomme de neige et placez-le dehors. À partir de **60 %** d’enneigement, les Sims peuvent y construire leur bonhomme, y compris sur les terrains communautaires et de vacances. Des fleurs sauvages y poussent tant que les plantes sont dégagées. Quand la neige recouvre les plantes, les fleurs cèdent la place à un tas de neige.
+- Quand il gèle, les Sims font un tour sur eux-mêmes pour enfiler leur tenue d’hiver dehors. À l’intérieur, ils reprennent leur tenue précédente. Ils portent la tenue d’hiver qu’ils ont achetée. Un Sim qui n’en a pas reçoit une tenue tirée au sort qu’il garde pour ses prochaines sorties. Lorsque la neige recouvre au moins 60 % du terrain, cliquez sur un endroit libre et enneigé à l’extérieur et choisissez « Faire un bonhomme de neige ».
 
 ### Deux nouveaux sorts dans le grimoire
 
@@ -51,11 +51,15 @@ Un Sim adulte muni d’une baguette peut préparer les deux recettes avec le cha
 
 ## Télécharger et installer
 
-La version complète de The Sims Legacy Collection **1.10.0** ou **1.10.7** doit être installée sur Windows 64 bits. Installez également [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Prévoyez plusieurs Go d’espace libre, en plus de la place nécessaire à une copie de vos sauvegardes.
+Le mod est compatible avec The Sims Legacy Collection sur Steam et dans EA app.
 
-1. Sur GitHub, ouvrez la page de la version **1.0.0-beta.1** dans [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1) et téléchargez `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` sous **Assets**.
+La version complète de The Sims Legacy Collection **1.10.0** (EA App **1.0.0.70**) ou **1.10.7** doit être installée sur Windows 64 bits. Installez également [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Prévoyez plusieurs Go d’espace libre, en plus de la place nécessaire à une copie de vos sauvegardes.
+
+Le mod prend aussi en charge The Sims Complete Collection 1.91 à titre expérimental. Le jeu démarre dans une fenêtre de 1024×768.
+
+1. Sur GitHub, ouvrez la page de la version **1.0.0-beta.2** dans [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2) et téléchargez `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` sous **Assets**.
 2. Sauvegardez votre partie, puis fermez le jeu et l’application météo. Décompressez toute l’archive ZIP dans un nouveau dossier. Le dossier `data` doit se trouver à côté de `Setup.exe`.
-3. Lancez `Setup.exe` et sélectionnez le dossier du jeu qui contient `sims.exe`. Cliquez sur **Vérifier la compatibilité**, puis sur **Installer**. Le programme vérifie et sauvegarde les fichiers avant d’appliquer les correctifs à votre installation. Un conflit avec un fichier indispensable interrompt l’installation.
+3. Lancez Setup.exe. Sélectionnez sims.exe ou saisissez le chemin du dossier du jeu. Cliquez sur Vérifier la compatibilité, puis sur Installer. Le programme vérifie et sauvegarde les fichiers avant d’appliquer les correctifs à votre installation. Un conflit avec un fichier indispensable interrompt l’installation.
 4. Attendez la fin de l’installation. Pour jouer, utilisez le raccourci **The Sims Cztery Pory Roku** sur le bureau ou `Launch-weather.cmd` dans le dossier de l’application installée. Le jeu, la météo et le suivi des sauvegardes démarrent ensemble.
 
 Laissez le programme d’installation modifier les fichiers du jeu. Il vérifie leurs sommes de contrôle avant et après chaque modification et conserve `sims.exe` intact. Les objets facultatifs sont mis à jour uniquement si une version compatible est déjà installée.
@@ -74,7 +78,9 @@ Le programme d’installation copie les fichiers concernés, les parties sauvega
 
 La sauvegarde inclut `Electronic Arts\The Sims 25` dans le dossier des parties enregistrées de Windows, ainsi que les éventuels dossiers `UserData`, `UserData2` du répertoire du jeu. Chaque copie est placée dans un dossier distinct. Le fichier `save-backup.json` indique les chemins d’origine et les sommes de contrôle pour vous aider à identifier les fichiers à restaurer.
 
-Pour une mise à jour, fermez le jeu et l’application météo, décompressez le nouveau ZIP dans un dossier distinct et choisissez le même dossier du jeu dans le nouveau programme d’installation. Pour retirer le mod, fermez les deux programmes et choisissez **Options → Désinstaller** dans la copie de `Setup.exe` que vous avez conservée. Les fichiers d’origine sont restaurés et vos parties et copies de sauvegarde sont conservées. Si vous souhaitez retrouver les objets du mod, gardez une copie du terrain datant d’avant votre partie sans le mod.
+Pour une mise à jour, fermez le jeu et l’application météo, décompressez le nouveau ZIP dans un dossier distinct et choisissez le même dossier du jeu dans le nouveau programme d’installation. Pour retirer le mod, fermez les deux programmes et choisissez Options → Désinstaller dans la copie de Setup.exe que vous avez conservée. Les sauvegardes actuelles sont conservées par défaut. Vous pouvez aussi restaurer celles qui précèdent la première installation du mod. La restauration rétablit l’état antérieur de tous les quartiers de ce jeu. Une copie de vos sauvegardes actuelles sera conservée.
+
+**Conserver les sauvegardes actuelles.** Votre progression sera conservée. Les objets saisonniers sur les terrains retrouveront leur apparence d’origine. Le jeu ignorera les objets propres au mod, comme la station météo. Si vous souhaitez retrouver les objets du mod, gardez une copie du terrain datant d’avant votre partie sans le mod.
 
 Si l’installation a été interrompue, choisissez **Options → Annuler les modifications**. Si la restauration signale qu’un fichier a été modifié, conservez le message et vos copies de sauvegarde. Si Windows refuse l’accès en écriture, lancez `Setup.exe` en tant qu’administrateur depuis le même compte Windows.
 

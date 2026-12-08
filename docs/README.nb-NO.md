@@ -1,9 +1,9 @@
 # The Sims Fire årstider
 
-**Første offentlige betaversjon · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![Last ned modden](https://img.shields.io/badge/Last%20ned%20modden-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![Installasjonsveiledning](https://img.shields.io/badge/Installasjonsveiledning-526378?style=for-the-badge)](#installation) [![Meld fra om en feil](https://img.shields.io/badge/Meld%20fra%20om%20en%20feil-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Last ned modden](https://img.shields.io/badge/Last%20ned%20modden-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Installasjonsveiledning](https://img.shields.io/badge/Installasjonsveiledning-526378?style=for-the-badge)](#installation) [![Meld fra om en feil](https://img.shields.io/badge/Meld%20fra%20om%20en%20feil-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · **Norsk bokmål** · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
@@ -30,7 +30,7 @@ Denne fanlagde modden gir hver husstand i The Sims Legacy Collection et år med 
 - Regn, tordenvær, hagl, snø, snøstorm og tåke kan komme av seg selv. Etter regn kan det legge seg tåke. Vinden driver regn og høstløv over tomten. Etter lynet kommer tordenen, vannet renner fra takene, og vanlig regn kan slukke en brann under åpen himmel, også en som er startet av et lynnedslag.
 - Regnet vanner planter under åpen himmel. Kraftig hagl kan skade prydplanter utendørs. Om natten lyser ildfluer ved busker og blomster, særlig om sommeren. Om høsten skifter løvet farge. Om vinteren legger snøen seg på bakken, tak, veier, gjerder, planter og gjenstander utendørs, også på gravsteiner. Når været blir mildere, smelter snøen igjen.
 - Simmer, katter og hunder blir våte utendørs og tørker raskere under tak. De kan søke ly eller etterlate en liten dam som en sim kan tørke opp. En sim som er gjennomvåt lenge, kan bli syk, hoste og nyse. Simmen kan bli frisk igjen på et tørt sted. Barn kan plaske i sølepytter utendørs på eget initiativ. Du kan også be både voksne og barn om å plaske for moro skyld.
-- Når det er minusgrader, snurrer simmene rundt og skifter til vinterklær ute. Inne skifter de tilbake. De bruker vinterantrekket de har kjøpt. En sim som ikke har kjøpt et vinterantrekk, får et tilfeldig antrekk og bruker det også på senere turer. Kjøp en plass for å bygge en snømann for **1 §**, og plasser den ute. Når snødekket når **60 %**, kan simmene bygge en snømann der, også på fellestomter og ferietomter. Det vokser ville blomster på plassen når plantene er snøfrie. Når plantene dekkes av snø, blir blomstene til en snøhaug.
+- Når det er minusgrader, snurrer simmene rundt og skifter til vinterklær ute. Inne skifter de tilbake. De bruker vinterantrekket de har kjøpt. En sim som ikke har kjøpt et vinterantrekk, får et tilfeldig antrekk og bruker det også på senere turer. Når snøen dekker minst 60 % av tomta, klikker du på et ledig, snødekt område ute og velger «Lag en snømann».
 
 ### To nye trylleformler i trolldomsboken
 
@@ -51,11 +51,15 @@ En voksen sim med tryllestav kan tilberede begge oppskriftene i tryllestavladere
 
 ## Nedlasting og installasjon
 
-Du trenger fullversjonen av The Sims Legacy Collection **1.10.0** eller **1.10.7** installert på 64-biters Windows, samt [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Sett av flere GB ledig plass i tillegg til plass til en kopi av de lagrede spillene dine.
+Modden støtter The Sims Legacy Collection på Steam og i EA app.
 
-1. Åpne [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1) på prosjektets GitHub-side, velg **1.0.0-beta.1** og last ned `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` under **Assets**.
+Du trenger fullversjonen av The Sims Legacy Collection **1.10.0** (EA App **1.0.0.70**) eller **1.10.7** installert på 64-biters Windows, samt [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Sett av flere GB ledig plass i tillegg til plass til en kopi av de lagrede spillene dine.
+
+Modden har også eksperimentell støtte for The Sims Complete Collection 1.91. Spillet starter i et vindu på 1024×768 piksler.
+
+1. Åpne [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2) på prosjektets GitHub-side, velg **1.0.0-beta.2** og last ned `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` under **Assets**.
 2. Lagre spillet og lukk både spillet og værprogrammet. Pakk ut hele ZIP-filen i en ny mappe. La mappen `data` ligge ved siden av `Setup.exe`.
-3. Kjør `Setup.exe` og velg spillmappen som inneholder `sims.exe`. Velg **Sjekk kompatibilitet** og deretter **Installer**. Installasjonsprogrammet kontrollerer og sikkerhetskopierer filene før det gjør endringer i dine egne spillfiler. En konflikt i en nødvendig fil stopper installasjonen.
+3. Kjør Setup.exe. Velg sims.exe eller skriv inn banen til spillmappen. Velg Sjekk kompatibilitet og deretter Installer. Installasjonsprogrammet kontrollerer og sikkerhetskopierer filene før det gjør endringer i dine egne spillfiler. En konflikt i en nødvendig fil stopper installasjonen.
 4. Vent til installasjonen er ferdig. Start deretter spillet med skrivebordssnarveien **The Sims Cztery Pory Roku** eller med `Launch-weather.cmd` i mappen til det installerte programmet. Da starter spillet sammen med været og modulen som henter tilbake været fra lagrede spill.
 
 La installasjonsprogrammet endre spillfilene. Det kontrollerer filenes sjekksummer før og etter hver endring, og `sims.exe` forblir uendret. Valgfrie gjenstander oppdateres bare hvis du allerede har installert en versjon som støttes.
@@ -72,7 +76,9 @@ Installasjonsprogrammet tar sikkerhetskopier av berørte filer, lagrede spill og
 
 Sikkerhetskopien omfatter `Electronic Arts\The Sims 25` i Windows-mappen for lagrede spill og eventuelle `UserData`, `UserData2`-mapper i spillmappen. Hver sikkerhetskopi får en egen mappe. I `save-backup.json` finner du opprinnelige filbaner og sjekksummer som kan brukes til å identifisere filene du vil gjenopprette manuelt.
 
-For å oppdatere lukker du spillet og værprogrammet, pakker ut den nye ZIP-filen i en egen mappe og velger den samme spillmappen i det nye installasjonsprogrammet. For å fjerne modden lukker du begge programmene og velger **Alternativer → Avinstaller** i kopien av `Setup.exe` du har tatt vare på. Originalfilene gjenopprettes, og du beholder lagrede spill og sikkerhetskopier. Hvis du vil bruke gjenstandene fra modden igjen senere, ta vare på en kopi av tomten fra før du spilte uten modden.
+For å oppdatere lukker du spillet og værprogrammet, pakker ut den nye ZIP-filen i en egen mappe og velger den samme spillmappen i det nye installasjonsprogrammet. For å fjerne modden lukker du begge programmene og velger Alternativer → Avinstaller i kopien av Setup.exe du har tatt vare på. Som standard beholder du de nåværende lagrede spillene. Du kan også gjenopprette de lagrede spillene fra før du installerte modden første gang. Alle nabolag i dette spillet settes tilbake til sin tidligere tilstand. Det tas en sikkerhetskopi av de nåværende lagrede spillene.
+
+**Behold nåværende lagrede spill.** Fremdriften din beholdes. Gjenstander på tomtene som endrer seg med årstidene, får tilbake sitt opprinnelige utseende. Spillet hopper over gjenstander som bare finnes i modden, som værstasjonen. Hvis du vil bruke gjenstandene fra modden igjen senere, ta vare på en kopi av tomten fra før du spilte uten modden.
 
 Hvis installasjonen ble avbrutt, velger du **Alternativer → Tilbakestill endringer**. Hvis gjenopprettingen melder at en fil er endret, tar du vare på meldingen og sikkerhetskopiene. Hvis Windows nekter skrivetilgang, kjører du `Setup.exe` som administrator fra den samme Windows-kontoen.
 

@@ -1,9 +1,9 @@
 # The Sims Four Seasons
 
-**First public beta · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![Download mod](https://img.shields.io/badge/Download%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![Installation guide](https://img.shields.io/badge/Installation%20guide-526378?style=for-the-badge)](#installation) [![Report a bug](https://img.shields.io/badge/Report%20a%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Download mod](https://img.shields.io/badge/Download%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Installation guide](https://img.shields.io/badge/Installation%20guide-526378?style=for-the-badge)](#installation) [![Report a bug](https://img.shields.io/badge/Report%20a%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 **English** · [Polski](docs/README.pl-PL.md) · [Dansk](docs/README.da-DK.md) · [Deutsch](docs/README.de-DE.md) · [Español](docs/README.es-ES.md) · [Suomi](docs/README.fi-FI.md) · [Français](docs/README.fr-FR.md) · [Italiano](docs/README.it-IT.md) · [日本語](docs/README.ja-JP.md) · [한국어](docs/README.ko-KR.md) · [Norsk bokmål](docs/README.nb-NO.md) · [Nederlands](docs/README.nl-NL.md) · [Português (Brasil)](docs/README.pt-BR.md) · [Svenska](docs/README.sv-SE.md) · [ไทย](docs/README.th-TH.md) · [简体中文](docs/README.zh-CN.md) · [繁體中文](docs/README.zh-TW.md)
@@ -30,7 +30,7 @@ Four Seasons is a fan-made expansion for The Sims Legacy Collection. Each househ
 - Rain, thunderstorms, hail, snow, blizzards and fog can arrive on their own. Rain can give way to fog. Wind carries rain and autumn leaves across the lot. Lightning is followed by thunder, water runs off roofs, and ordinary rain can put out an outdoor fire, including one started by lightning.
 - Rain waters exposed plants. Heavy hail can damage outdoor ornamental plants. Fireflies appear near shrubs and flowers at night, especially in summer. In autumn the foliage changes colour. In winter, snow covers lawns, roofs, roads, fences, plants, outdoor objects and gravestones. It gradually melts as the weather warms up.
 - Sims, cats and dogs get wet outdoors and dry faster under cover. They may seek shelter or leave a small puddle that can be mopped up. After a long soaking, a Sim can fall ill, cough and sneeze, then recover somewhere dry. Children may splash in outdoor puddles on their own. Adults and children can do it for fun when directed.
-- Below freezing, Sims spin into their winter outfit outdoors and change back inside. They wear the outfit they bought. A Sim without one gets a randomly selected coat that they keep for future outings. Buy a snowman building spot for **§1** and place it outside. When snow cover reaches **60%**, Sims can build there, including on community and vacation lots. The spot blooms when plants are free of snow and turns into a snow pile when they become snow-covered.
+- Below freezing, Sims spin into their winter outfit outdoors and change back inside. They wear the outfit they bought. A Sim without one gets a randomly selected coat that they keep for future outings. When snow covers at least 60% of the lot, click a clear, snowy spot outdoors and choose Build a snowman.
 
 ### Two new spells for the spellbook
 
@@ -51,11 +51,15 @@ An adult Sim with a wand can prepare either recipe in the wand charger. Use one 
 
 ## Download and install
 
-You need the full The Sims Legacy Collection installed on 64-bit Windows, game build **1.10.0** or **1.10.7**, and [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Allow several GB of free space plus room for a copy of your saves.
+The mod supports The Sims Legacy Collection on Steam and the EA app.
 
-1. On the project’s GitHub page, open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1), choose **1.0.0-beta.1**, and download `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` under **Assets**.
+You need the full The Sims Legacy Collection installed on 64-bit Windows, game build **1.10.0** (EA App **1.0.0.70**) or **1.10.7**, and [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Allow several GB of free space plus room for a copy of your saves.
+
+Experimental support is also available for The Sims Complete Collection 1.91. The game starts in a 1024×768 window.
+
+1. On the project’s GitHub page, open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2), choose **1.0.0-beta.2**, and download `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` under **Assets**.
 2. Save your game and close both the game and the weather app. Extract the entire ZIP to a new folder. Keep `data` beside `Setup.exe`.
-3. Run `Setup.exe` and select the game folder containing `sims.exe`. Choose **Check compatibility** to check the files, then **Install**. The installer verifies the files, backs them up and applies patches to your own game assets. A conflicting required file stops the installation.
+3. Run Setup.exe. Select sims.exe or enter the path to the game folder. Choose Check compatibility to check the files, then Install. The installer verifies the files, backs them up and applies patches to your own game assets. A conflicting required file stops the installation.
 4. Wait for the completion message. Start future sessions with the **The Sims Cztery Pory Roku** desktop shortcut or `Launch-weather.cmd` in the installed app folder. This starts the game and its weather and save services together.
 
 Let the installer patch the game files. It checks their hashes before and after applying each patch and leaves `sims.exe` intact. It patches optional objects only when a supported version is already installed.
@@ -74,7 +78,9 @@ The installer backs up the affected files, game saves and weather data. Keep `ba
 
 Save backups include the Windows Saved Games folder `Electronic Arts\The Sims 25` and any `UserData`, `UserData2` folders in the game directory. Each backup has its own folder. `save-backup.json` records the original paths and checksums so you can identify the files to restore.
 
-For an update, close the game and weather app, extract the new ZIP to a separate folder and select the same game folder in its installer. To remove the mod, close both apps and choose **Options → Uninstall** in the copy of `Setup.exe` you kept. This restores the original files and retains your saves and backups. If you plan to use the mod’s objects again, keep a copy of the lot from before playing without the mod.
+For an update, close the game and weather app, extract the new ZIP to a separate folder and select the same game folder in its installer. To remove the mod, close both apps and choose Options → Uninstall in the copy of Setup.exe you kept. Your current saves are kept by default. You can also restore the saves from before you first installed the mod. Restoring rolls back progress in all neighborhoods for this game. Your current saves will be backed up.
+
+**Keep current saves.** Your progress will be kept. Seasonal versions of objects on lots will return to their original appearance. The game will skip mod-only objects, such as the weather station. If you plan to use the mod’s objects again, keep a copy of the lot from before playing without the mod.
 
 After an interrupted installation, use **Options → Roll back**. If restoration reports that a file has changed, keep the error message and the backups. If Windows denies write access, run `Setup.exe` as administrator from the same Windows account.
 

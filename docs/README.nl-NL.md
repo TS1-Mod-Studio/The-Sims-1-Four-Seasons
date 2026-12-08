@@ -1,9 +1,9 @@
 # De Sims Vier Jaargetijden
 
-**Eerste openbare bèta · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![Mod downloaden](https://img.shields.io/badge/Mod%20downloaden-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![Installatiehandleiding](https://img.shields.io/badge/Installatiehandleiding-526378?style=for-the-badge)](#installation) [![Meld een bug](https://img.shields.io/badge/Meld%20een%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Mod downloaden](https://img.shields.io/badge/Mod%20downloaden-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Installatiehandleiding](https://img.shields.io/badge/Installatiehandleiding-526378?style=for-the-badge)](#installation) [![Meld een bug](https://img.shields.io/badge/Meld%20een%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · **Nederlands** · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
@@ -30,7 +30,7 @@ Met deze door fans gemaakte uitbreiding voor The Sims Legacy Collection krijgt e
 - Regen, onweer, hagel, sneeuw, sneeuwstormen en mist kunnen vanzelf opkomen. Na regen kan mist blijven hangen. De wind blaast regen en herfstbladeren over de kavel. Na een bliksemflits hoor je de donder. Water stroomt van de daken en regen kan buiten brand blussen, ook na een blikseminslag.
 - Regen geeft onbeschutte planten water. Zware hagel kan sierplanten beschadigen. Op zomeravonden heb je de meeste kans om vuurvliegjes tussen de struiken en bloemen te zien. In de herfst verkleuren en vallen de bladeren. In de winter bedekt sneeuw het gras, de daken, wegen, hekken, planten, tuinvoorwerpen en grafstenen. Bij warmer weer smelt de sneeuw.
 - Sims, honden en katten worden buiten nat, zoeken soms beschutting en drogen sneller onder een dak. Ze kunnen bij het opdrogen een plasje achterlaten dat je kunt dweilen. Een doorweekte Sim kan ziek worden, hoesten en niezen, en herstelt op een droge plek. Kinderen kunnen uit zichzelf in plassen spelen. Ook volwassenen kunnen op verzoek voor hun plezier spetteren.
-- Als het vriest, trekken Sims buiten met een draai hun winterkleren aan. Binnen trekken ze hun vorige outfit weer aan. Ze dragen de winteroutfit die ze hebben gekocht. Heeft een Sim er nog geen, dan krijgt die een willekeurige winteroutfit voor deze en volgende uitstapjes. Koop voor **§1** een plek om een sneeuwpop te bouwen en zet die buiten. Vanaf **60% sneeuwbedekking** kunnen ze er een sneeuwpop maken, ook op openbare kavels en op vakantie. Op die plek groeien wilde bloemen zolang de planten sneeuwvrij zijn. Als de planten besneeuwd raken, veranderen de bloemen in een hoop sneeuw.
+- Als het vriest, trekken Sims buiten met een draai hun winterkleren aan. Binnen trekken ze hun vorige outfit weer aan. Ze dragen de winteroutfit die ze hebben gekocht. Heeft een Sim er nog geen, dan krijgt die een willekeurige winteroutfit voor deze en volgende uitstapjes. Als minstens 60% van de kavel met sneeuw bedekt is, klik je buiten op een vrije plek met sneeuw en kies je ‘Sneeuwpop maken’.
 
 ### Twee nieuwe spreuken in het toverboek
 
@@ -51,11 +51,15 @@ Een volwassen Sim met een toverstaf kan de recepten in de toverstafoplader berei
 
 ## Downloaden en installeren
 
-Je hebt een geïnstalleerde volledige versie van The Sims Legacy Collection **1.10.0** of **1.10.7**, 64-bits Windows en [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) nodig. Zorg voor enkele GB vrije ruimte en extra ruimte voor een kopie van je opgeslagen spellen.
+De mod ondersteunt The Sims Legacy Collection op Steam en in de EA app.
 
-1. Open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1) op de GitHub-pagina van het project, kies **1.0.0-beta.1** en download `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip` onder **Assets**.
+Je hebt een geïnstalleerde volledige versie van The Sims Legacy Collection **1.10.0** (EA App **1.0.0.70**) of **1.10.7**, 64-bits Windows en [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) nodig. Zorg voor enkele GB vrije ruimte en extra ruimte voor een kopie van je opgeslagen spellen.
+
+De mod biedt ook experimentele ondersteuning voor The Sims Complete Collection 1.91. Het spel start in een venster van 1024×768 pixels.
+
+1. Open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2) op de GitHub-pagina van het project, kies **1.0.0-beta.2** en download `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` onder **Assets**.
 2. Sla je spel op en sluit het spel en het weerprogramma. Pak het hele ZIP-bestand uit in een nieuwe map. Laat de map `data` naast `Setup.exe` staan.
-3. Start `Setup.exe` en kies de spelmap waarin `sims.exe` staat. Kies eerst **Compatibiliteit controleren** en daarna **Installeren**. Het installatieprogramma controleert de bestanden, maakt back-ups en past de wijzigingen toe op je eigen spelbestanden. Bij een conflict met een vereist bestand stopt de installatie.
+3. Start Setup.exe. Selecteer sims.exe of voer het pad naar de spelmap in. Kies eerst Compatibiliteit controleren en daarna Installeren. Het installatieprogramma controleert de bestanden, maakt back-ups en past de wijzigingen toe op je eigen spelbestanden. Bij een conflict met een vereist bestand stopt de installatie.
 4. Wacht tot de installatie klaar is. Start het spel voortaan met de snelkoppeling **The Sims Cztery Pory Roku** op het bureaublad of met `Launch-weather.cmd` in de installatiemap van het weerprogramma. Zo starten het spel en de onderdelen voor het weer en je opgeslagen spel tegelijk.
 
 Laat het installatieprogramma de spelbestanden aanpassen. Het controleert de controlesommen voor en na het toepassen van elke patch en laat `sims.exe` intact. Optionele voorwerpen worden alleen bijgewerkt als er al een ondersteunde versie van is geïnstalleerd.
@@ -74,7 +78,9 @@ Het installatieprogramma maakt een back-up van de betrokken bestanden, opgeslage
 
 De back-up bevat `Electronic Arts\The Sims 25` in de Windows-map voor opgeslagen spellen en de eventuele `UserData`, `UserData2`-mappen in de spelmap. Elke back-up krijgt een eigen map. In `save-backup.json` vind je de oorspronkelijke bestandspaden en controlesommen. Zo kun je bij handmatig herstel de juiste bestanden terugvinden.
 
-Voor een update sluit je het spel en het weerprogramma, pak je het nieuwe ZIP-bestand uit in een aparte map en kies je bij de installatie dezelfde spelmap. Om de mod te verwijderen sluit je beide programma’s en kies je **Opties → Verwijderen** in de bewaarde `Setup.exe`. De oorspronkelijke bestanden worden hersteld. Je opgeslagen spellen en back-ups blijven bewaard. Wil je de voorwerpen uit de mod later weer gebruiken, bewaar dan een kopie van de kavel van vóór het spelen zonder de mod.
+Voor een update sluit je het spel en het weerprogramma, pak je het nieuwe ZIP-bestand uit in een aparte map en kies je bij de installatie dezelfde spelmap. Om de mod te verwijderen sluit je beide programma’s en kies je Opties → Verwijderen in de bewaarde Setup.exe. Standaard behoud je je huidige opgeslagen spellen. Je kunt ook de opgeslagen spellen van vóór de eerste installatie van de mod herstellen. Alle buurten in dit spel worden teruggezet naar hun eerdere toestand. Je huidige opgeslagen spellen worden als back-up bewaard.
+
+**Huidige opgeslagen spellen behouden.** Je voortgang blijft behouden. Seizoensgebonden voorwerpen op kavels krijgen hun oorspronkelijke uiterlijk terug. Het spel slaat voorwerpen over die alleen in de mod zitten, zoals het weerstation. Wil je de voorwerpen uit de mod later weer gebruiken, bewaar dan een kopie van de kavel van vóór het spelen zonder de mod.
 
 Is de installatie onderbroken, kies dan **Opties → Wijzigingen terugdraaien**. Meldt het herstelprogramma dat een bestand is gewijzigd, bewaar dan de melding en de back-ups. Als Windows schrijftoegang weigert, voer je `Setup.exe` vanuit hetzelfde Windows-account als administrator uit.
 

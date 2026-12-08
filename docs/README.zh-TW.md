@@ -1,9 +1,9 @@
 # 模擬市民 四季
 
-**首個公開測試版 · 1.0.0-beta.1**
+**1.0.0-beta.2**
 
 <!-- quick-links -->
-[![下載模組](https://img.shields.io/badge/%E4%B8%8B%E8%BC%89%E6%A8%A1%E7%B5%84-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.1/The-Sims-1-Four-Seasons-1.0.0-beta.1.zip) [![安裝指南](https://img.shields.io/badge/%E5%AE%89%E8%A3%9D%E6%8C%87%E5%8D%97-526378?style=for-the-badge)](#installation) [![回報錯誤](https://img.shields.io/badge/%E5%9B%9E%E5%A0%B1%E9%8C%AF%E8%AA%A4-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![下載模組](https://img.shields.io/badge/%E4%B8%8B%E8%BC%89%E6%A8%A1%E7%B5%84-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![安裝指南](https://img.shields.io/badge/%E5%AE%89%E8%A3%9D%E6%8C%87%E5%8D%97-526378?style=for-the-badge)](#installation) [![回報錯誤](https://img.shields.io/badge/%E5%9B%9E%E5%A0%B1%E9%8C%AF%E8%AA%A4-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · **繁體中文**
@@ -30,7 +30,7 @@
 - 雨、雷雨、冰雹、雪、暴風雪和霧都可能自然出現，雨後也可能起霧。風會把雨絲和秋葉吹過地段。閃電過後會聽見雷聲，雨水會沿著屋頂流下。一般降雨還能撲滅戶外火勢，包括雷擊引起的火災。
 - 雨水會澆灌露天植物，強烈的冰雹則可能損傷戶外觀賞植物。螢火蟲會在夜裡的花叢與灌木附近出現，夏夜尤其常見。秋天樹葉會變色。冬天的積雪會覆蓋地面、屋頂、道路、圍欄、植物、戶外物件和墓碑，天氣回暖後逐漸融化。
 - 模擬市民、貓和狗在戶外都會淋濕，有遮蔽的地方乾得比較快。他們可能會主動避雨，或在身上變乾時留下可以拖乾的小水窪。模擬市民淋濕太久可能生病、咳嗽和打噴嚏，在乾燥處休養就能康復。孩子有時會自己在戶外踩水。大人和孩子也能依玩家指示去踩水，增加娛樂值。
-- 氣溫低於冰點時，模擬市民會在戶外轉個圈換上冬裝，回到室內再換回原本的衣服。他們會穿自己買的冬裝。如果還沒買，模組會隨機挑一套，以後出門也穿這套。花 **§1** 購買堆雪人的位置並放在戶外。當地面積雪覆蓋率達到 **60%**，就可以在該處堆雪人，社區和度假地段也適用。植物沒有積雪時，這裡會長出野花。植物被積雪覆蓋時，野花會變成雪堆。
+- 氣溫低於冰點時，模擬市民會在戶外轉個圈換上冬裝，回到室內再換回原本的衣服。他們會穿自己買的冬裝。如果還沒買，模組會隨機挑一套，以後出門也穿這套。積雪覆蓋用地至少 60% 時，點選戶外空曠的積雪處，選擇「堆雪人」。
 
 ### 魔法書裡的兩個新咒語
 
@@ -51,11 +51,15 @@
 
 ## 下載與安裝
 
-請先在 64 位元 Windows 上安裝 The Sims Legacy Collection 完整版（遊戲版本 **1.10.0** 或 **1.10.7**）和 [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0)。請預留數 GB 的磁碟空間，並另外準備足夠空間來備份存檔。
+此模組支援 Steam 和 EA app 版本的《The Sims Legacy Collection》。
 
-1. 前往 GitHub 的 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.1) 頁面，開啟 **1.0.0-beta.1**，從 **Assets** 下載 `The-Sims-1-Four-Seasons-1.0.0-beta.1.zip`。
+請先在 64 位元 Windows 上安裝 The Sims Legacy Collection 完整版（遊戲版本 **1.10.0** (EA App **1.0.0.70**) 或 **1.10.7**）和 [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0)。請預留數 GB 的磁碟空間，並另外準備足夠空間來備份存檔。
+
+本模組也試驗性支援 The Sims Complete Collection 1.91。遊戲以 1024×768 視窗模式啟動。
+
+1. 前往 GitHub 的 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2) 頁面，開啟 **1.0.0-beta.2**，從 **Assets** 下載 `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip`。
 2. 儲存遊戲，結束遊戲和天氣程式。將整個 ZIP 檔解壓縮到新的資料夾，讓 `data` 資料夾和 `Setup.exe` 放在同一層。
-3. 執行 `Setup.exe`，選取包含 `sims.exe` 的遊戲資料夾。先按 **檢查相容性** 檢查檔案，再按 **安裝**。安裝程式會驗證並備份檔案，接著修補電腦上已安裝的遊戲資源。若必要檔案的內容與預期不符，安裝程序會停止。
+3. 執行 Setup.exe。請選取 sims.exe 或輸入遊戲資料夾的路徑。先按 檢查相容性 檢查檔案，再按 安裝。安裝程式會驗證並備份檔案，接著修補電腦上已安裝的遊戲資源。若必要檔案的內容與預期不符，安裝程序會停止。
 4. 等候安裝完成的訊息。往後請使用桌面的 **The Sims Cztery Pory Roku** 捷徑，或執行程式安裝資料夾中的 `Launch-weather.cmd` 來開啟遊戲。天氣服務和讀取存檔時還原天氣的功能會一併啟動。
 
 請透過安裝程式修補遊戲檔案。程式會在每次修補前後比對檔案的雜湊值，並保留原本的 `sims.exe`。選用物品只有在電腦上已經安裝支援的版本時才會套用修補。
@@ -72,7 +76,9 @@
 
 存檔備份包含 Windows 的已儲存遊戲資料夾中的 `Electronic Arts\The Sims 25`，以及遊戲目錄裡現有的 `UserData`, `UserData2` 等資料夾。每次備份會建立專屬的資料夾。`save-backup.json` 記錄了原始路徑與檢查碼，方便你在手動還原時找到對應的檔案。
 
-更新時，請關閉遊戲和天氣程式，將新的 ZIP 檔解壓縮到另一個資料夾，接著在安裝程式中選取原來的遊戲資料夾。要移除模組，請先關閉兩者，再開啟先前保留的 `Setup.exe` 並選擇 **選項 → 解除安裝**。程式會還原原有的遊戲檔案，並保留存檔與備份。如果之後還想使用模組的物品，請先備份用地，再移除模組繼續遊玩。
+更新時，請關閉遊戲和天氣程式，將新的 ZIP 檔解壓縮到另一個資料夾，接著在安裝程式中選取原來的遊戲資料夾。要移除模組，請先關閉兩者，再開啟先前保留的 Setup.exe 並選擇 選項 → 解除安裝。預設會保留目前的存檔。你也可以還原首次安裝模組前的存檔。還原後，這款遊戲中所有社區的進度都會回到先前的狀態。目前的存檔會另行備份。
+
+**保留目前的存檔.** 遊戲進度將會保留。用地上隨季節變化的物件將恢復原貌。遊戲會略過氣象站等此模組專屬的物件。如果之後還想使用模組的物品，請先備份用地，再移除模組繼續遊玩。
 
 若安裝中途意外中斷，請選擇 **選項 → 復原變更**。還原時若收到檔案已變更的訊息，請保留備份和完整錯誤訊息。若 Windows 拒絕寫入，請在同一個 Windows 帳戶下以系統管理員身分執行 `Setup.exe`。
 
