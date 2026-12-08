@@ -1,0 +1,31 @@
+diff --git a/greenhouse/weather/build_weather.py b/greenhouse/weather/build_weather.py
+index c71a378..9d5e633 100644
+--- a/greenhouse/weather/build_weather.py
++++ b/greenhouse/weather/build_weather.py
+@@ -18,2 +18,11 @@ def replace(source, old, new):
+ def integrate(source):
++    gpu_mask = source / "GpuPrecipitationMask.cs"
++    if gpu_mask.is_file():
++        s = gpu_mask.read_text(encoding="utf-8-sig")
++        s = replace(s,
++            "        if (_geometryKey != AutumnIndoorMaskKey.Of(current, includeCamera: false)) return false;",
++            "        if (!anchor.SameGreenhouseRoof(current) ||\n"
++            "            _geometryKey != AutumnIndoorMaskKey.Of(current, includeCamera: false)) return false;")
++        gpu_mask.write_text(s, encoding="utf-8")
++
+     path = source / "GameWorldReader.cs"
+@@ -150,4 +159,12 @@ def integrate(source):
+                    "bool rebuild=maskKey==null||maskKey!=_autumnIndoorKey||(_floorSnapshot!=null && snapshot!=null && !snapshot.SameGreenhouseRoof(_floorSnapshot));")
+-    code = replace(code, "                 !snapshot.Walls.AsSpan().SequenceEqual(_fogMaskSnapshot.Walls)))",
+-                   "                 !snapshot.SameGreenhouseRoof(_fogMaskSnapshot) ||\n                 !snapshot.Walls.AsSpan().SequenceEqual(_fogMaskSnapshot.Walls)))")
++    fog_cache = source / "FogMaskCache.cs"
++    if fog_cache.is_file():
++        cache_code = fog_cache.read_text(encoding="utf-8-sig")
++        cache_code = replace(cache_code, "          !current.Walls.AsSpan().SequenceEqual(previous.Walls)));",
++                             "          !current.SameGreenhouseRoof(previous) ||\n"
++                             "          !current.Walls.AsSpan().SequenceEqual(previous.Walls)));")
++        fog_cache.write_text(cache_code, encoding="utf-8")
++    else:
++        code = replace(code, "                 !snapshot.Walls.AsSpan().SequenceEqual(_fogMaskSnapshot.Walls)))",
++                       "                 !snapshot.SameGreenhouseRoof(_fogMaskSnapshot) ||\n                 !snapshot.Walls.AsSpan().SequenceEqual(_fogMaskSnapshot.Walls)))")
+     code = replace(code, "            _rainEnabled = _weatherStation.Update(_worldReader, _watering, _rainEnabled, _rainSettings);",
