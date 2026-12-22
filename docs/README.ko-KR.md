@@ -1,28 +1,36 @@
 # 심즈 사계절
 
-**1.0.0-beta.2**
+**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [정원을 가꿀 시간](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![모드 다운로드](https://img.shields.io/badge/%EB%AA%A8%EB%93%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![설치 안내](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%EC%95%88%EB%82%B4-526378?style=for-the-badge)](#installation) [![버그 신고](https://img.shields.io/badge/%EB%B2%84%EA%B7%B8%20%EC%8B%A0%EA%B3%A0-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![모드 다운로드](https://img.shields.io/badge/%EB%AA%A8%EB%93%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![설치 안내](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%EC%95%88%EB%82%B4-526378?style=for-the-badge)](#installation) [![버그 신고](https://img.shields.io/badge/%EB%B2%84%EA%B7%B8%20%EC%8B%A0%EA%B3%A0-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · **한국어** · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 이 팬 모드는 The Sims Legacy Collection에 봄, 여름, 가을, 겨울과 주간 달력을 추가합니다. 주말이면 아이들은 학교를 쉬고 일하는 심은 출근을 쉽니다. 가을에는 나무에 단풍이 들고 겨울에는 정원에 눈이 쌓입니다. 심은 TV로 내일 날씨를 확인하고, 물웅덩이에서 놀거나 눈사람을 만들 수 있습니다. 날씨를 바꾸는 주문 두 가지도 배울 수 있습니다.
 
-![지붕과 식물이 눈으로 덮인 겨울 부지](../media/winter.png)
+## 정원을 가꿀 시간 · Beta 3
 
-*지붕과 식물이 눈으로 덮인 겨울 부지*
+작물 11종과 과일나무 7종을 키우고 수확물로 저장 식품을 만들어 보세요. 리노 주방에서는 새로운 요리법 28가지를 시도할 수 있어요. 어린이는 어른에게 외바퀴 손수레를 태워 달라고 부탁할 수 있어요. 특히 울타리 근처에서는 손수레 주위에 여유 공간을 남겨 두세요.
+
+Legacy Collection과 Complete Collection 1.91(시험 지원)에서 온실, 정원 가꾸기, 요리, 크리스마스 장식을 즐겨 보세요. `Ctrl` 키를 누른 채 가구를 움직이면 1/16칸 단위로 배치할 수 있습니다. 이 기능은 Four Seasons에 기본으로 포함되어 있습니다. 직업 패널에서 원예를 클릭하면 진행 상황과 보너스를 볼 수 있습니다. 붓으로 배치한 물건의 색을 바꾸고 `[` 및 `]` 키로 벽 장식의 높이를 9단계로 조절할 수 있습니다.
+
+구입 모드와 건축 모드에서는 모델마다 카탈로그에 한 칸만 표시됩니다. 여러 색상이 있는 모델을 클릭하면 팔레트에서 색상을 고를 수 있습니다. 색상 팔레트는 항상 활성화되어 있습니다.
+
+| 겨울 온실 | 정원의 크리스마스 조명 |
+| --- | --- |
+| [![겨울 온실](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp)](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp) | [![정원의 크리스마스 조명](https://ts1modstudio.com/media/garden/shots/07-christmas.webp)](https://ts1modstudio.com/media/garden/shots/07-christmas.webp) |
 
 [스크린샷](#gallery)
 
 ## 부지에서 달라지는 점
 
-### 한 주와 사계절, 내일의 날씨
+### 향후 24시간 예보
 
 - 한 주는 월요일부터 일요일까지입니다. 토요일과 일요일에는 아이들이 학교를 쉬고 직장인 심도 출근하지 않습니다. 스쿨버스와 통근 차량이 오지 않으며 결근으로 처리되지 않습니다. 자정을 넘기는 근무 시간도 반영합니다.
 - 주거 부지마다 자체 달력이 있습니다. 기본값은 봄·여름·가을·겨울 각각 심 시간으로 7일이며, 계절당 14일이나 28일로 늘릴 수 있습니다. **Ctrl+Alt+R**로 달력을 열면 계절, 계절의 며칠째인지, 요일과 시각을 바꿀 수 있습니다. 가족을 저장하면 날씨와 달력도 함께 저장됩니다.
-- 접을 수 있는 예보 패널에는 오늘의 요일, 계절, 기온과 날씨가 표시됩니다. 내일 예보는 밤·아침·오후·저녁으로 나뉩니다. 자동 날씨 모드에서는 심이 지원되는 텔레비전으로 예보를 볼 수도 있습니다.
+- 패널에 현재 날씨와 4시간 간격의 예보 6개가 표시됩니다. 심들은 TV로도 일기 예보를 볼 수 있습니다.
 - 일반 공동 부지로 외출하면 집의 날씨와 계절 진행 상황이 이어집니다. 휴양지의 산은 겨울, 숲은 봄, 해변은 여름입니다. 휴가를 보내는 동안 집의 달력은 그대로 유지됩니다.
 
 ### 정원과 집 안팎에서 일어나는 일
@@ -51,16 +59,26 @@
 
 ## 다운로드 및 설치
 
+게임을 최신 버전으로 업데이트하지 않아도 됩니다. 설치 프로그램이 지원되는 게임 버전을 자동으로 인식하고 모드와 호환되는지 확인합니다.
+
 이 모드는 Steam 및 EA app의 The Sims Legacy Collection을 지원합니다.
 
 64비트 Windows에 The Sims Legacy Collection 정식 게임 **1.10.0** (EA App **1.0.0.70**) 또는 **1.10.7** 버전과 [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0)을 설치해야 합니다. 몇 GB의 디스크 여유 공간과 저장 데이터를 백업할 공간이 필요합니다.
 
 The Sims Complete Collection 1.91도 시험적으로 지원합니다. 게임은 1024×768 크기의 창에서 실행됩니다.
 
-1. GitHub에서 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2)의 **1.0.0-beta.2**을 열고 **Assets** 항목에서 `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` 파일을 받습니다.
-2. 게임을 저장한 뒤 게임과 날씨 앱을 모두 종료합니다. 새 폴더에 ZIP 전체를 풀어 `data` 폴더와 `Setup.exe` 파일을 같은 위치에 둡니다.
+SHA-256 값이 다르면 설치 프로그램이 `sims.exe`의 코드와 구조를 확인합니다. 모드와 호환되어도 파일의 안전이 보장되는 것은 아닙니다. 파일이 바뀌면 모드를 다시 설치하세요.
+
+> **설치하기 전에 저장 파일을 별도로 백업하세요. 베타 2에서 보고된 문제로, 마을로 돌아가면서 게임을 저장할 때 게임이 종료되는 현상을 계속 조사하고 있습니다.**
+
+1. GitHub에서 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)의 **1.1.0-beta.3**을 열고 **Assets** 항목에서 `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` 파일을 받습니다.
+2. 게임을 저장한 뒤 게임과 날씨 앱을 모두 종료합니다. 새 폴더에 7z 압축 파일 전체를 풀어 `data` 폴더와 `Setup.exe` 파일을 같은 위치에 둡니다.
 3. Setup.exe를 실행하세요. sims.exe 파일을 선택하거나 게임 폴더의 경로를 입력하세요. 호환성 확인 버튼으로 파일을 확인한 뒤 설치 버튼을 누릅니다. 설치 프로그램은 기존 파일을 확인하고 백업한 후 설치된 게임 파일에 패치를 적용합니다. 필수 파일이 예상과 다르면 설치가 중단됩니다.
 4. 완료 메시지가 뜰 때까지 기다립니다. 이후에는 바탕 화면의 **The Sims Cztery Pory Roku** 바로 가기나 앱 설치 폴더의 `Launch-weather.cmd` 파일로 실행하세요. 게임과 함께 날씨 기능 및 저장된 날씨를 복원하는 기능이 시작됩니다.
+
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+
+`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
 
 게임 파일은 설치 프로그램을 통해 수정하세요. 파일을 변경하기 전과 후에 체크섬을 검사하며 `sims.exe` 파일은 그대로 유지됩니다. 선택 사항인 사물은 지원하는 버전이 이미 설치되어 있을 때만 패치됩니다.
 
@@ -70,13 +88,15 @@ The Sims Complete Collection 1.91도 시험적으로 지원합니다. 게임은 
 
 비, 뇌우, 눈, 안개 탭에서 강수 강도, 안개의 짙기, 효과음의 크기 등을 조절할 수 있습니다. 바람, 구름의 양, 반딧불이도 따로 설정할 수 있습니다. 달력에서는 요일과 계절을 바꾸고 게임플레이 설정에서는 날씨가 심의 행동과 건강에 미치는 영향을 개별적으로 켜거나 끌 수 있습니다. 사물 메뉴와 프로그램은 기본적으로 게임 언어를 따릅니다. 프로그램의 표시 언어를 변경하면 다음 실행부터 적용됩니다.
 
+게임이 느려지면 화면에 표시되는 빗방울과 눈송이 수가 줄고 일반 안개가 더 단순하게 표현됩니다. 게임이 다시 원활하게 실행되면 시각 효과가 단계적으로 복원됩니다. 카메라를 움직일 때 화면이 덜 끊기도록 일부 계산을 백그라운드에서 처리합니다. 저장한 설정과 식물이 받는 빗물의 양은 그대로 유지됩니다.
+
 ## 백업, 업데이트 및 삭제
 
 설치 프로그램은 변경할 파일, 게임 저장 데이터, 날씨 데이터를 백업합니다. `%LOCALAPPDATA%\TS1CzteryPoryRoku` 아래의 앱 설치 폴더에 있는 `backups` 폴더와 `install-state.json` 파일은 함께 보관하세요. 부지의 날씨 데이터 일부는 `%LOCALAPPDATA%\TS1RainOverlay` 폴더에 저장됩니다. 저장 데이터를 직접 복구할 때는 먼저 게임을 종료하세요. 게임과 앱은 설치된 위치에 그대로 두세요.
 
 백업에는 Windows의 저장된 게임 폴더에 있는 `Electronic Arts\The Sims 25` 폴더와 게임 폴더에 있는 `UserData`, `UserData2` 등의 폴더가 포함됩니다. 백업할 때마다 별도 폴더가 생깁니다. 직접 복구할 파일은 `save-backup.json` 파일에 적힌 원래 경로와 체크섬으로 확인할 수 있습니다.
 
-업데이트하려면 게임과 날씨 앱을 종료하고 새 ZIP을 별도 폴더에 푼 뒤 설치 프로그램에서 기존 게임 폴더를 선택합니다. 모드를 삭제하려면 두 프로그램을 종료하고 보관해 둔 Setup.exe 파일을 실행해 옵션 → 제거 항목을 선택합니다. 기본 설정은 현재 저장 데이터를 유지하는 것입니다. 모드를 처음 설치하기 전의 저장 데이터를 복원할 수도 있습니다. 복원하면 이 게임의 모든 마을이 이전 상태로 돌아갑니다. 현재 저장 데이터는 백업됩니다.
+업데이트하려면 게임과 날씨 앱을 종료하고 새 7z 파일을 별도 폴더에 푼 뒤 설치 프로그램에서 기존 게임 폴더를 선택합니다. 모드를 삭제하려면 두 프로그램을 종료하고 보관해 둔 Setup.exe 파일을 실행해 옵션 → 제거 항목을 선택합니다. 기본 설정은 현재 저장 데이터를 유지하는 것입니다. 모드를 처음 설치하기 전의 저장 데이터를 복원할 수도 있습니다. 복원하면 이 게임의 모든 마을이 이전 상태로 돌아갑니다. 현재 저장 데이터는 백업됩니다.
 
 **현재 저장 데이터 유지.** 게임 진행 상황은 유지됩니다. 부지에서 계절에 따라 바뀐 물건은 원래 모습으로 돌아갑니다. 기상 관측소처럼 이 모드 전용인 물건은 불러오지 않습니다. 나중에 모드의 사물을 다시 쓰려면 모드를 뺀 상태에서 플레이하기 전에 부지의 복사본을 보관하세요.
 
@@ -103,15 +123,19 @@ The Sims Complete Collection 1.91도 시험적으로 지원합니다. 게임은 
 | --- | --- |
 | ![마법의 비와 물웅덩이](../media/magic-rain.png) | ![영어판 로딩 화면](../media/loading-screen-en.png) |
 
-**내일의 일기예보**
+**향후 24시간 예보 (PL)**
 
-![내일의 일기예보](../media/forecast-en.png)
+![향후 24시간 예보](https://ts1modstudio.com/media/screenshots/forecast-pl.webp)
+
+![지붕과 식물이 눈으로 덮인 겨울 부지](../media/winter.png)
+
+*지붕과 식물이 눈으로 덮인 겨울 부지*
 
 <!-- /gallery -->
 
 ## 베타 테스트 및 오류 제보
 
-위 두 게임 버전에 대해 설치 프로그램을 검사했습니다. 다른 PC와 저사양 PC에서의 테스트, 17개 언어 각각으로 진행하는 전체 플레이 테스트는 계속 진행 중입니다. NVIDIA 오버레이를 사용할 때 날씨 효과가 느려지면 오버레이를 끈 상태로 실행해 보세요.
+다른 PC와 저사양 PC에서의 테스트, 17개 언어 각각으로 진행하는 전체 플레이 테스트는 계속 진행 중입니다. NVIDIA 오버레이를 사용할 때 날씨 효과가 느려지면 오버레이를 끈 상태로 실행해 보세요.
 
 GitHub의 [Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues)에 게임 및 모드 버전, 언어, 문제를 재현하는 방법을 알려 주세요. 화면 표시 문제라면 스크린샷과 함께 날씨, 확대 수준, 카메라 방향, 층, 벽 표시 모드도 적어 주세요. 설치 오류라면 오류 메시지 전문을 첨부해 주세요. 로그를 공개하기 전에 개인 정보가 담긴 파일 경로가 있는지 확인해 주세요.
 

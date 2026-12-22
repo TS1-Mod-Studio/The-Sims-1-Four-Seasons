@@ -1,28 +1,36 @@
 # Die Sims Vier Jahreszeiten
 
-**1.0.0-beta.2**
+**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [Ab in den Garten](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Mod herunterladen](https://img.shields.io/badge/Mod%20herunterladen-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Installationsanleitung](https://img.shields.io/badge/Installationsanleitung-526378?style=for-the-badge)](#installation) [![Fehler melden](https://img.shields.io/badge/Fehler%20melden-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Mod herunterladen](https://img.shields.io/badge/Mod%20herunterladen-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Installationsanleitung](https://img.shields.io/badge/Installationsanleitung-526378?style=for-the-badge)](#installation) [![Fehler melden](https://img.shields.io/badge/Fehler%20melden-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · **Deutsch** · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 Die Fan-Erweiterung Vier Jahreszeiten gibt jedem Haushalt in The Sims Legacy Collection einen eigenen Jahreszeitenkalender und eine örtliche Wettervorhersage. Am Wochenende haben die Sims frei von Schule und Arbeit. Regen bewässert den Garten, durchnässte Sims können sich erkälten und bei genügend Schnee kann die Familie einen Schneemann bauen. Mit zwei neuen Zaubersprüchen können Sims magisches Wetter auf ihr Grundstück holen.
 
-![Ein Wintergrundstück mit verschneiten Dächern und Pflanzen](../media/winter.png)
+## Ab in den Garten · Beta 3
 
-*Ein Wintergrundstück mit verschneiten Dächern und Pflanzen*
+Baue 11 Nutzpflanzen an, pflanze sieben Obstbaumarten und koche deine Ernte ein. In der Lino-Küche kannst du 28 neue Rezepte ausprobieren. Kinder können Erwachsene um eine Fahrt in der Schubkarre bitten. Lass rundherum etwas Platz, besonders an Zäunen.
+
+Gewächshäuser, Gartenarbeit, Kochen und Weihnachtsschmuck für die Legacy Collection und versuchsweise für die Complete Collection 1.91. Halte Strg gedrückt, um Möbel in Schritten von 1/16 eines Feldes zu platzieren. Die Funktion ist in Four Seasons integriert. Klicke im Berufsfenster auf Gartenarbeit, um Fortschritt und Boni zu sehen. Mit dem Pinsel färbst du platzierte Objekte um. Mit `[` und `]` wählst du eine von neun Höhen für Wandschmuck.
+
+Im Kauf- und Baumodus hat jedes Modell eine eigene Kachel. Klicke auf ein Modell mit mehreren Farben und wähle eine Farbe aus der Palette. Die Farbpalette ist immer aktiviert.
+
+| Gewächshaus im Winter | Weihnachtsbeleuchtung im Garten |
+| --- | --- |
+| [![Gewächshaus im Winter](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp)](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp) | [![Weihnachtsbeleuchtung im Garten](https://ts1modstudio.com/media/garden/shots/07-christmas.webp)](https://ts1modstudio.com/media/garden/shots/07-christmas.webp) |
 
 [Bilder aus dem Spiel](#gallery)
 
 ## Das Wetter auf deinem Grundstück
 
-### Wochentage, Jahreszeiten und die Vorhersage für morgen
+### Nächste 24 Stunden
 
 - Die Woche läuft von Montag bis Sonntag. Samstags und sonntags haben Kinder schulfrei und berufstätige Sims haben frei. Schulbus und Fahrgemeinschaft bleiben aus. Das Wochenende zählt nicht als versäumter Arbeitstag. Auch Nachtschichten werden berücksichtigt.
 - Jedes Wohngrundstück hat seinen eigenen Kalender. Frühling, Sommer, Herbst und Winter dauern standardmäßig jeweils sieben Sim-Tage. Für ein längeres Jahr kannst du 14 oder 28 Tage pro Jahreszeit wählen. Im Kalender unter **Ctrl+Alt+R** kannst du die Jahreszeit, den Tag innerhalb der Jahreszeit, den Wochentag und die Uhrzeit einstellen. Wetter und Kalender werden mit dem Haushalt gespeichert.
-- Die einklappbare Wetteranzeige zeigt den Wochentag, die Jahreszeit, die Temperatur und das aktuelle Wetter. Die Vorhersage für morgen ist in Nacht, Morgen, Nachmittag und Abend unterteilt. Bei automatischem Wetter können Sims den Wetterbericht auch auf unterstützten Fernsehern anschauen.
+- Die Anzeige zeigt das aktuelle Wetter und sechs Vorhersagen im Abstand von vier Stunden. Sims können den Wetterbericht auch im Fernsehen sehen.
 - Auf normalen Gemeinschaftsgrundstücken gelten für deine Familie das Wetter und der Stand der Jahreszeit von zu Hause. Die Urlaubsinsel hat eigene Klimazonen. In den Bergen ist Winter, im Wald Frühling und am Strand Sommer. Der Kalender zu Hause läuft erst nach der Rückkehr weiter.
 
 ### Wetter im Garten und im Haus
@@ -51,16 +59,26 @@ Ein erwachsener Sim mit Zauberstab kann beide Rezepte am Zauberstabladegerät zu
 
 ## Download und Installation
 
+Das neueste Spielupdate ist nicht erforderlich. Das Installationsprogramm erkennt unterstützte Spielversionen automatisch und prüft, ob sie mit der Mod kompatibel sind.
+
 Die Mod unterstützt The Sims Legacy Collection auf Steam und in der EA app.
 
 Du brauchst eine installierte Vollversion von The Sims Legacy Collection in Version **1.10.0** (EA App **1.0.0.70**) oder **1.10.7**, Windows mit 64 Bit und die [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Plane mehrere GB freien Speicherplatz sowie Platz für eine Kopie deiner Spielstände ein.
 
 Die Mod unterstützt versuchsweise auch The Sims Complete Collection 1.91. Das Spiel startet in einem Fenster mit 1024×768 Pixeln.
 
-1. Öffne auf der GitHub-Projektseite [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2), wähle **1.0.0-beta.2** und lade unter **Assets** das Archiv `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` herunter.
-2. Speichere dein Spiel und schließe das Spiel und das Wetterprogramm. Entpacke das gesamte ZIP-Archiv in einen neuen Ordner. `data` und `Setup.exe` müssen im selben Ordner liegen.
+Bei abweichender SHA-256-Prüfsumme prüft das Installationsprogramm den Code und den Aufbau von `sims.exe`. Die Kompatibilität mit der Mod garantiert nicht, dass die Datei sicher ist. Installiere die Mod nach einer Änderung der Datei erneut.
+
+> **Lege vor der Installation eine separate Sicherung deiner Spielstände an. Wir untersuchen weiterhin Berichte aus Beta 2 über Abstürze beim Speichern auf dem Weg zurück in die Nachbarschaft.**
+
+1. Öffne auf der GitHub-Projektseite [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3), wähle **1.1.0-beta.3** und lade unter **Assets** das Archiv `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` herunter.
+2. Speichere dein Spiel und schließe das Spiel und das Wetterprogramm. Entpacke das gesamte 7z-Archiv in einen neuen Ordner. `data` und `Setup.exe` müssen im selben Ordner liegen.
 3. Starte Setup.exe. Wähle sims.exe aus oder gib den Pfad zum Spielordner ein. Klicke zuerst auf Kompatibilität prüfen und anschließend auf Installieren. Das Programm prüft und sichert die Dateien und wendet die Patches auf deine Spieldaten an. Bei einem Konflikt mit einer erforderlichen Datei bricht es die Installation ab.
 4. Warte, bis die Installation abgeschlossen ist. Starte das Spiel künftig über die Desktopverknüpfung **The Sims Cztery Pory Roku** oder über `Launch-weather.cmd` im Installationsordner des Wetterprogramms. So starten Spiel, Wetter und Spielstandverarbeitung gemeinsam.
+
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+
+`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
 
 Überlasse das Ändern der Spieldateien dem Installationsprogramm. Es prüft vor und nach jedem Patch die Prüfsummen und lässt `sims.exe` unverändert. Optionale Objekte werden nur angepasst, wenn eine unterstützte Version davon bereits installiert ist.
 
@@ -70,6 +88,8 @@ Die Desktopverknüpfung startet das Wetterprogramm zusammen mit dem Spiel. Drüc
 
 Wähle eine Voreinstellung für den Niederschlag oder passe einzelne Werte wie die Zahl der Regentropfen, die Größe der Schneeflocken und die Lautstärke des Sturmwinds an. Wind und Bewölkung lassen sich für das Grundstück einstellen und wieder auf Automatik schalten. Im Kalender kannst du die Länge der Jahreszeiten, den Tag und die Uhrzeit auf dem aktiven Wohngrundstück ändern. Die Spieloptionen bestimmen, wie sich das Wetter auf Sims und Haustiere auswirkt. Die Wettereffekte lassen sich auf 30 Bilder pro Sekunde begrenzen.
 
+Wenn das Spiel langsamer wird, zeigt die Mod weniger Regentropfen und Schneeflocken an und stellt gewöhnlichen Nebel einfacher dar. Sobald das Spiel wieder flüssig läuft, kehren die Details schrittweise zurück. Ein Teil der Berechnungen läuft im Hintergrund, damit das Spiel bei Kamerabewegungen weniger ruckelt. Deine gespeicherten Einstellungen und die Menge an Regenwasser, die deine Pflanzen erhalten, bleiben gleich.
+
 Die Objektmenüs verwenden die Spielsprache. Das Wetterprogramm übernimmt sie standardmäßig. Wählst du für das Programm eine andere Sprache, gilt sie ab dem nächsten Start.
 
 ## Sicherung, Aktualisierung und Deinstallation
@@ -78,7 +98,7 @@ Das Installationsprogramm sichert betroffene Dateien, Spielstände und Wetterdat
 
 Die Sicherung umfasst `Electronic Arts\The Sims 25` im Windows-Ordner für gespeicherte Spiele sowie vorhandene `UserData`, `UserData2`-Ordner im Spielverzeichnis. Jede Sicherung erhält einen eigenen Ordner. In `save-backup.json` stehen die ursprünglichen Pfade und Prüfsummen, mit denen du die gewünschten Dateien für eine manuelle Wiederherstellung findest.
 
-Für ein Update schließt du Spiel und Wetterprogramm, entpackst das neue ZIP in einen separaten Ordner und wählst im neuen Installationsprogramm denselben Spielordner. Zum Entfernen schließt du beide Programme und wählst in der aufbewahrten Setup.exe die Option Optionen → Deinstallieren. Standardmäßig behältst du deine aktuellen Spielstände. Du kannst auch die Spielstände von vor der ersten Installation der Mod wiederherstellen. Alle Nachbarschaften dieses Spiels werden auf ihren früheren Stand zurückgesetzt. Deine aktuellen Spielstände werden gesichert.
+Für ein Update schließt du Spiel und Wetterprogramm, entpackst das neue 7z-Archiv in einen separaten Ordner und wählst im neuen Installationsprogramm denselben Spielordner. Zum Entfernen schließt du beide Programme und wählst in der aufbewahrten Setup.exe die Option Optionen → Deinstallieren. Standardmäßig behältst du deine aktuellen Spielstände. Du kannst auch die Spielstände von vor der ersten Installation der Mod wiederherstellen. Alle Nachbarschaften dieses Spiels werden auf ihren früheren Stand zurückgesetzt. Deine aktuellen Spielstände werden gesichert.
 
 **Aktuelle Spielstände behalten.** Dein Fortschritt bleibt erhalten. Saisonale Objekte auf den Grundstücken erhalten ihr ursprüngliches Aussehen zurück. Objekte, die nur zur Mod gehören, etwa die Wetterstation, werden beim Laden ausgelassen. Möchtest du die Mod-Objekte später wieder nutzen, behalte eine Kopie des Grundstücks aus der Zeit vor dem Spielen ohne Mod.
 
@@ -105,15 +125,19 @@ Wurde die Installation unterbrochen, wähle **Optionen → Änderungen zurückse
 | --- | --- |
 | ![Magischer Regen und Pfützen](../media/magic-rain.png) | ![Englischer Ladebildschirm](../media/loading-screen-en.png) |
 
-**Die Vorhersage für morgen**
+**Nächste 24 Stunden (PL)**
 
-![Die Vorhersage für morgen](../media/forecast-en.png)
+![Nächste 24 Stunden](https://ts1modstudio.com/media/screenshots/forecast-pl.webp)
+
+![Ein Wintergrundstück mit verschneiten Dächern und Pflanzen](../media/winter.png)
+
+*Ein Wintergrundstück mit verschneiten Dächern und Pflanzen*
 
 <!-- /gallery -->
 
 ## Beta testen und Fehler melden
 
-Die Installationstests decken beide unterstützten Spielversionen ab. Rückmeldungen zu anderen PCs, schwächerer Hardware und längeren Spielsitzungen in allen 17 Sprachen sind willkommen. Ruckelt die Wetterdarstellung bei aktivem NVIDIA-Overlay, teste sie auch mit ausgeschaltetem Overlay.
+Rückmeldungen zu anderen PCs, schwächerer Hardware und längeren Spielsitzungen in allen 17 Sprachen sind willkommen. Ruckelt die Wetterdarstellung bei aktivem NVIDIA-Overlay, teste sie auch mit ausgeschaltetem Overlay.
 
 Melde Fehler unter [Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues) auf GitHub. Gib Spiel- und Mod-Version, Sprache und die Schritte zum Nachstellen an. Bei Grafikfehlern helfen ein Screenshot sowie Angaben zu Wetter, Zoom, Kamerawinkel, Stockwerk und Wandansicht. Bei Installationsfehlern füge die vollständige Fehlermeldung bei. Prüfe Protokolle vor dem Hochladen auf persönliche Dateipfade.
 

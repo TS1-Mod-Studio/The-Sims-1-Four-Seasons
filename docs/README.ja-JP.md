@@ -1,28 +1,36 @@
 # ザ・シムズ 四季
 
-**1.0.0-beta.2**
+**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [ガーデニングを楽しもう](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![MODをダウンロード](https://img.shields.io/badge/MOD%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![インストールガイド](https://img.shields.io/badge/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89-526378?style=for-the-badge)](#installation) [![不具合を報告](https://img.shields.io/badge/%E4%B8%8D%E5%85%B7%E5%90%88%E3%82%92%E5%A0%B1%E5%91%8A-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![MODをダウンロード](https://img.shields.io/badge/MOD%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![インストールガイド](https://img.shields.io/badge/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89-526378?style=for-the-badge)](#installation) [![不具合を報告](https://img.shields.io/badge/%E4%B8%8D%E5%85%B7%E5%90%88%E3%82%92%E5%A0%B1%E5%91%8A-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · **日本語** · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 このファン制作の MOD は、The Sims Legacy Collection に春夏秋冬と週単位のカレンダーを追加します。土日は学校も仕事も休み。秋は木々が色づき、冬は庭に雪が積もります。シムはテレビで明日の天気を確かめたり、水たまりで遊んだり、雪だるまを作ったりできます。天気を変える呪文も2種類加わります。
 
-![屋根や植物に雪が積もった冬の区画](../media/winter.png)
+## ガーデニングを楽しもう · Beta 3
 
-*屋根や植物に雪が積もった冬の区画*
+11種類の作物と7種類の果樹を育て、収穫したものを保存食にしたり、リノのキッチンで28種類の新しいレシピを試したりできます。子どもは大人に頼んで手押し車に乗せてもらえます。特に柵のそばでは、手押し車の周りに十分なスペースを空けてください。
+
+Legacy Collection と Complete Collection 1.91（試験対応）で温室、ガーデニング、料理、クリスマスの飾りを楽しめます。`Ctrl` キーを押しながら家具を動かすと、1/16 マス単位で配置できます。この機能は Four Seasons に組み込まれています。 仕事パネルのガーデニングをクリックすると、進み具合とボーナスが表示されます。配置したオブジェクトの色はブラシで変更できます。壁飾りの高さは `[` と `]` キーで9段階に調節できます。
+
+購入モードと建築モードでは、各モデルがカタログに1つずつ表示されます。複数の色があるモデルをクリックすると、パレットから色を選べます。カラーパレットは常に有効です。
+
+| 冬の温室 | 庭のクリスマスイルミネーション |
+| --- | --- |
+| [![冬の温室](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp)](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp) | [![庭のクリスマスイルミネーション](https://ts1modstudio.com/media/garden/shots/07-christmas.webp)](https://ts1modstudio.com/media/garden/shots/07-christmas.webp) |
 
 [スクリーンショット](#gallery)
 
 ## 区画に起こる変化
 
-### 1週間と四季、明日の天気
+### 今後24時間の予報
 
 - 1週間は月曜日から日曜日まで。土日は子どもの学校も大人の仕事も休みです。スクールバスや通勤の迎えは来ず、欠勤にもなりません。日をまたぐ勤務にも対応しています。
 - 住宅区画ごとにカレンダーがあります。春・夏・秋・冬は標準で各7日間ですが、14日または28日にも延ばせます。**Ctrl+Alt+R** のカレンダーで季節、季節内の日数、曜日と時刻を変更できます。世帯をセーブすると天気とカレンダーも保存されます。
-- 折りたたみ式の予報パネルには今日の曜日、季節、気温、天気が表示されます。明日の予報は夜間・朝・午後・夕方に分かれています。天気が自動設定なら、対応するテレビでも予報を見られます。
+- パネルには現在の天気と4時間おきの予報が6回分表示されます。シムはテレビでも天気予報を見られます。
 - 普通の公共区画に出かけると、自宅の天気と季節の進み具合が引き継がれます。バケーション・アイランドでは山は冬、森は春、ビーチは夏です。旅行中は自宅のカレンダーが進みません。
 
 ### 庭と家で起きること
@@ -51,16 +59,26 @@
 
 ## ダウンロードとインストール
 
+ゲームを最新版にアップデートする必要はありません。インストーラーが対応するゲームのバージョンを自動的に検出し、MODとの互換性を確認します。
+
 このMODは、Steam版とEA app版のThe Sims Legacy Collectionに対応しています。
 
 64 ビット版 Windows に製品版の The Sims Legacy Collection（ゲームバージョン **1.10.0** (EA App **1.0.0.70**) または **1.10.7**）と [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) をインストールしてください。数 GB の空き容量に加え、セーブデータのバックアップ用の空き容量も必要です。
 
 The Sims Complete Collection 1.91 にも試験的に対応しています。ゲームは 1024×768 のウィンドウで起動します。
 
-1. GitHub の [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2) で **1.0.0-beta.2** を開き、**Assets** から `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` をダウンロードします。
-2. ゲームをセーブし、ゲームと天気アプリを終了します。ZIP 全体を新しいフォルダーに展開し、`data` フォルダーを `Setup.exe` と同じ場所に置きます。
+SHA-256 が異なる場合、インストーラーは `sims.exe` のコードと構造を確認します。MOD との互換性はファイルの安全性を保証するものではありません。ファイルを変更した場合は MOD を再インストールしてください。
+
+> **インストール前にセーブデータのバックアップを別の場所に保存してください。ベータ2で報告された、ご近所に戻る際のセーブ中にゲームが終了する問題は引き続き調査中です。**
+
+1. GitHub の [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3) で **1.1.0-beta.3** を開き、**Assets** から `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` をダウンロードします。
+2. ゲームをセーブし、ゲームと天気アプリを終了します。7z ファイル全体を新しいフォルダーに展開し、`data` フォルダーを `Setup.exe` と同じ場所に置きます。
 3. Setup.exe を起動します。sims.exe を選択するか、ゲームフォルダーのパスを入力してください。互換性を確認 で確認してから インストール を選んでください。インストーラーは元のファイルを検証してバックアップを取り、インストール済みのゲームデータにパッチを適用します。必須ファイルが想定と異なる場合は処理が停止します。
 4. 完了のメッセージが出るまでお待ちください。以後はデスクトップの **The Sims Cztery Pory Roku** ショートカットか、インストール先の `Launch-weather.cmd` から起動します。天気の処理と、セーブ読み込み時に天気を復元する機能がゲームと一緒に起動します。
+
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+
+`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
 
 ゲームファイルはインストーラーで更新してください。変更の前後に各ファイルのチェックサムが照合され、`sims.exe` は元のまま維持されます。追加のオブジェクトは、対応するバージョンがすでにインストールされている場合のみ更新されます。
 
@@ -70,13 +88,15 @@ The Sims Complete Collection 1.91 にも試験的に対応しています。ゲ�
 
 雨、雷雨、雪、霧には専用タブがあり、雨の強さ、霧の濃さ、効果音の音量などを調整できます。風、雲の量、ホタルの設定もあります。カレンダーでは曜日や季節を変更でき、ゲームプレイの設定では天気がシムの行動や体調に及ぼす影響を個別に切り替えられます。オブジェクトのメニューとアプリは通常、ゲームと同じ言語で表示されます。アプリで選んだ表示言語は次回の起動時に反映されます。
 
+ゲームの動作が重くなると、表示する雨粒や雪の量を減らし、通常の霧の描画を簡略化します。動作が安定すると、表示は段階的に元に戻ります。カメラを動かしたときのカクつきを抑えるため、一部の計算をバックグラウンドで行うようにしました。保存した設定や植物が受け取る雨水の量は変わりません。
+
 ## バックアップ、更新、アンインストール
 
 インストーラーは変更対象のファイル、セーブデータ、天気のデータをバックアップします。`%LOCALAPPDATA%\TS1CzteryPoryRoku` の下にあるインストール先では `backups` と `install-state.json` を一緒に保管してください。区画の天気の一部は `%LOCALAPPDATA%\TS1RainOverlay` に保存されます。セーブデータを手動で復元するときは、先にゲームを終了します。ゲームとアプリのインストール先はそのままにしてください。
 
 Windows の「保存したゲーム」にある `Electronic Arts\The Sims 25` と、ゲームフォルダー内にある `UserData`, `UserData2` などのセーブデータもバックアップされます。バックアップは作成のたびに別のフォルダーに保存されます。手動で復元するファイルは、`save-backup.json` に記録された元のパスとチェックサムで特定できます。
 
-更新時はゲームと天気アプリを終了し、新しい ZIP を別のフォルダーに展開したうえで、インストーラーで同じゲームフォルダーを指定します。削除するときは両方を終了して、保管してある Setup.exe から オプション → アンインストール を選びます。初期設定では現在のセーブデータが保持されます。MOD を初めてインストールする前のセーブデータを復元することもできます。復元すると、このゲームのすべてのご近所の進行状況が元に戻ります。現在のセーブデータはバックアップされます。
+更新時はゲームと天気アプリを終了し、新しい 7z ファイル を別のフォルダーに展開したうえで、インストーラーで同じゲームフォルダーを指定します。削除するときは両方を終了して、保管してある Setup.exe から オプション → アンインストール を選びます。初期設定では現在のセーブデータが保持されます。MOD を初めてインストールする前のセーブデータを復元することもできます。復元すると、このゲームのすべてのご近所の進行状況が元に戻ります。現在のセーブデータはバックアップされます。
 
 **現在のセーブデータを保持する.** ゲームの進行状況は保持されます。区画内で季節によって変化したオブジェクトは元の外観に戻ります。気象観測装置など、このMOD専用のオブジェクトは読み込まれません。後で MOD のオブジェクトを再び使う場合は、MOD を外して遊ぶ前の区画のコピーを取っておいてください。
 
@@ -103,15 +123,19 @@ Windows の「保存したゲーム」にある `Electronic Arts\The Sims 25` �
 | --- | --- |
 | ![魔法の雨と水たまり](../media/magic-rain.png) | ![英語版のロード画面](../media/loading-screen-en.png) |
 
-**明日の天気予報**
+**今後24時間の予報 (PL)**
 
-![明日の天気予報](../media/forecast-en.png)
+![今後24時間の予報](https://ts1modstudio.com/media/screenshots/forecast-pl.webp)
+
+![屋根や植物に雪が積もった冬の区画](../media/winter.png)
+
+*屋根や植物に雪が積もった冬の区画*
 
 <!-- /gallery -->
 
 ## ベータ版の検証状況と不具合報告
 
-インストーラーの検証対象は上記の 2 バージョンです。ほかの PC や低スペックの PC での動作、全 17 言語での通しプレイは引き続き検証中です。NVIDIA オーバーレイ使用中に天気の描画が遅くなる場合は、オーバーレイを無効にしてお試しください。
+ほかの PC や低スペックの PC での動作、全 17 言語での通しプレイは引き続き検証中です。NVIDIA オーバーレイ使用中に天気の描画が遅くなる場合は、オーバーレイを無効にしてお試しください。
 
 GitHub の [Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues) にゲームと MOD のバージョン、言語、再現手順をお知らせください。表示の不具合はスクリーンショットに加え、天気、ズーム倍率、カメラの向き、階、壁の表示状態も添えてください。インストール時のエラーは全文をご記入ください。ログを公開する前に、個人名を含むファイルパスなどがないか確認してください。
 

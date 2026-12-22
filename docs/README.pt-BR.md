@@ -1,28 +1,36 @@
 # The Sims Quatro Estações
 
-**1.0.0-beta.2**
+**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [Hora de cuidar do jardim](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Baixar o mod](https://img.shields.io/badge/Baixar%20o%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Guia de instalação](https://img.shields.io/badge/Guia%20de%20instala%C3%A7%C3%A3o-526378?style=for-the-badge)](#installation) [![Relatar um erro](https://img.shields.io/badge/Relatar%20um%20erro-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Baixar o mod](https://img.shields.io/badge/Baixar%20o%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Guia de instalação](https://img.shields.io/badge/Guia%20de%20instala%C3%A7%C3%A3o-526378?style=for-the-badge)](#installation) [![Relatar um erro](https://img.shields.io/badge/Relatar%20um%20erro-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · **Português (Brasil)** · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 Com esta expansão criada por fãs para The Sims Legacy Collection, cada família ganha um calendário de estações e uma previsão do tempo local. Os Sims têm folga da escola e do trabalho nos fins de semana. A chuva rega o jardim, um Sim que passa muito tempo encharcado pode adoecer e, quando há neve suficiente, a família pode montar um boneco de neve. Com dois novos feitiços, os Sims que têm uma varinha podem trazer chuva ou névoa mágica para o lote.
 
-![Lote no inverno com telhados e plantas cobertos de neve](../media/winter.png)
+## Hora de cuidar do jardim · Beta 3
 
-*Lote no inverno com telhados e plantas cobertos de neve*
+Cultive 11 tipos de plantas e sete espécies de árvores frutíferas, faça conservas com a colheita e experimente 28 receitas novas na cozinha Lino. As crianças podem pedir a um adulto para dar uma volta no carrinho de mão. Deixe espaço ao redor dele, principalmente perto de cercas.
+
+Estufas, jardinagem, culinária e enfeites de Natal na Legacy Collection e, em caráter experimental, na Complete Collection 1.91. Segure `Ctrl` para posicionar móveis em passos de 1/16 de quadrado. O recurso já faz parte do Four Seasons. Clique em jardinagem no painel de trabalho para ver o progresso e os bônus. Use o pincel para mudar a cor dos objetos já colocados e as teclas `[` e `]` para escolher entre nove alturas para os enfeites de parede.
+
+Nos modos Compra e Construção, cada modelo ocupa um único espaço no catálogo. Clique em um modelo disponível em várias cores para escolher uma delas na paleta. A paleta de cores fica sempre ativada.
+
+| Estufa no inverno | Luzes de Natal no jardim |
+| --- | --- |
+| [![Estufa no inverno](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp)](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp) | [![Luzes de Natal no jardim](https://ts1modstudio.com/media/garden/shots/07-christmas.webp)](https://ts1modstudio.com/media/garden/shots/07-christmas.webp) |
 
 [Capturas de tela](#gallery)
 
 ## O clima no seu lote
 
-### A semana, as estações e a previsão de amanhã
+### Próximas 24 horas
 
 - A semana vai de segunda-feira a domingo. Aos sábados e domingos, as crianças não têm aula e os Sims que trabalham têm folga. O ônibus escolar e a carona para o trabalho não passam. O fim de semana não conta como falta no trabalho. O calendário também leva em conta quem trabalha no turno da noite.
 - Cada lote residencial tem seu próprio calendário. Por padrão, primavera, verão, outono e inverno duram sete dias de jogo cada. Para ter um ano mais longo, escolha 14 ou 28 dias por estação. Abra o calendário com **Ctrl+Alt+R** para ajustar a estação, o dia da estação, o dia da semana e o horário. Quando você salva a família, o clima e o calendário são salvos junto com ela.
-- O painel de previsão pode ser recolhido e mostra o dia da semana, a estação, a temperatura e o tempo atual. A previsão de amanhã se divide em madrugada, manhã, tarde e noite. No modo de clima automático, os Sims também podem assistir à previsão nos televisores compatíveis.
+- O painel mostra o tempo atual e seis previsões com intervalos de quatro horas. Os Sims também podem ver a previsão na TV.
 - Quando a família visita um lote comunitário comum, encontra o mesmo tempo e o mesmo dia da estação que tinha em casa. A ilha de férias tem seus próprios climas. É inverno nas montanhas, primavera na floresta e verão na praia. Quando a família volta, o calendário de casa continua de onde parou.
 
 ### O tempo no jardim e dentro de casa
@@ -51,16 +59,26 @@ Um Sim adulto com uma varinha pode preparar as duas receitas no carregador de va
 
 ## Download e instalação
 
+Não é necessário ter a atualização mais recente do jogo. O instalador detecta automaticamente as versões do jogo com suporte e verifica a compatibilidade delas com o mod.
+
 O mod é compatível com The Sims Legacy Collection no Steam e no EA app.
 
 Você precisa ter o The Sims Legacy Collection completo, versão **1.10.0** (EA App **1.0.0.70**) ou **1.10.7**, instalado no Windows de 64 bits, além do [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Reserve alguns GB de espaço livre e espaço extra para uma cópia das suas partidas salvas.
 
 O mod também oferece suporte experimental ao The Sims Complete Collection 1.91. O jogo abre em uma janela de 1024×768.
 
-1. Na página do projeto no GitHub, abra [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2), escolha a versão **1.0.0-beta.2** e baixe `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` na seção **Assets**.
-2. Salve a partida e feche o jogo e o aplicativo de clima. Extraia todo o ZIP para uma nova pasta. Deixe a pasta `data` ao lado de `Setup.exe`.
+Se a soma SHA-256 for diferente, o instalador verifica o código e a estrutura do `sims.exe`. A compatibilidade com o mod não garante que o arquivo seja seguro. Reinstale o mod se o arquivo mudar.
+
+> **Faça uma cópia de segurança dos jogos salvos antes da instalação. Continuamos investigando relatos da Beta 2 de que o jogo fecha ao salvar durante a volta à vizinhança.**
+
+1. Na página do projeto no GitHub, abra [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3), escolha a versão **1.1.0-beta.3** e baixe `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` na seção **Assets**.
+2. Salve a partida e feche o jogo e o aplicativo de clima. Extraia todo o arquivo 7z para uma nova pasta. Deixe a pasta `data` ao lado de `Setup.exe`.
 3. Execute Setup.exe. Selecione sims.exe ou digite o caminho da pasta do jogo. Clique em Verificar compatibilidade e depois em Instalar. O instalador verifica os arquivos, cria cópias de segurança e aplica as alterações aos arquivos do seu jogo. Um conflito em um arquivo obrigatório interrompe a instalação.
 4. Aguarde a confirmação. Para jogar, use o atalho **The Sims Cztery Pory Roku** na área de trabalho ou `Launch-weather.cmd` na pasta do aplicativo instalado. Assim, o jogo é iniciado junto com o clima e o componente que recupera o clima das partidas salvas.
+
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+
+`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
 
 Deixe o instalador aplicar as alterações nos arquivos do jogo. Ele verifica as somas de verificação antes e depois de cada alteração e mantém `sims.exe` intacto. Os objetos opcionais só recebem as alterações se você já tiver instalado uma versão compatível deles.
 
@@ -70,6 +88,8 @@ O atalho do mod abre o aplicativo de clima junto com o jogo. Pressione `Ctrl+Alt
 
 Escolha um perfil de precipitação ou ajuste detalhes como a quantidade de gotas de chuva, o tamanho dos flocos de neve e o volume do vento durante um temporal. Você pode regular o vento e a nebulosidade do lote e depois voltar ao modo automático. No calendário, é possível mudar a duração das estações, o dia e a hora do lote residencial ativo. As opções de jogabilidade definem como o clima afeta os Sims e os animais de estimação. Também é possível limitar os efeitos climáticos a 30 quadros por segundo.
 
+Quando o jogo fica lento, o mod exibe menos gotas de chuva e flocos de neve e simplifica a aparência da neblina comum. Os detalhes voltam aos poucos quando o jogo recupera a fluidez. Parte dos cálculos é feita em segundo plano para reduzir as travadinhas ao mover a câmera. Suas configurações salvas são mantidas e as plantas recebem a mesma quantidade de água da chuva.
+
 Os menus dos objetos usam o idioma do jogo. Por padrão, o aplicativo usa o mesmo idioma. Se você escolher outro para o aplicativo, a mudança entrará em vigor na próxima vez que abri-lo.
 
 ## Backup, atualização e desinstalação
@@ -78,7 +98,7 @@ O instalador faz cópias de segurança dos arquivos afetados, das partidas salva
 
 O backup inclui `Electronic Arts\The Sims 25` na pasta de jogos salvos do Windows e as pastas `UserData`, `UserData2` que existirem na pasta do jogo. Cada backup fica em uma pasta separada. O arquivo `save-backup.json` registra os caminhos originais e as somas de verificação para você identificar os arquivos que deseja restaurar.
 
-Para atualizar o mod, feche o jogo e o aplicativo de clima, extraia o novo ZIP para uma pasta separada e selecione a mesma pasta do jogo no novo instalador. Para remover o mod, feche os dois programas e escolha Opções → Desinstalar na cópia de Setup.exe que você guardou. Por padrão, os jogos salvos atuais são mantidos. Você também pode restaurar os jogos salvos anteriores à primeira instalação do mod. Todas as vizinhanças deste jogo voltarão ao estado anterior. Será feita uma cópia de segurança dos jogos salvos atuais.
+Para atualizar o mod, feche o jogo e o aplicativo de clima, extraia o novo arquivo 7z para uma pasta separada e selecione a mesma pasta do jogo no novo instalador. Para remover o mod, feche os dois programas e escolha Opções → Desinstalar na cópia de Setup.exe que você guardou. Por padrão, os jogos salvos atuais são mantidos. Você também pode restaurar os jogos salvos anteriores à primeira instalação do mod. Todas as vizinhanças deste jogo voltarão ao estado anterior. Será feita uma cópia de segurança dos jogos salvos atuais.
 
 **Manter os jogos salvos atuais.** Seu progresso será mantido. Os objetos que mudam com as estações voltarão à aparência original nos lotes. O jogo ignorará objetos exclusivos do mod, como a estação meteorológica. Se pretende voltar a usar os objetos do mod, guarde uma cópia do lote antes de jogar sem ele.
 
@@ -105,15 +125,19 @@ Se a instalação for interrompida, escolha **Opções → Reverter alterações
 | --- | --- |
 | ![Chuva e poças mágicas](../media/magic-rain.png) | ![Tela de carregamento em inglês](../media/loading-screen-en.png) |
 
-**Previsão para amanhã**
+**Próximas 24 horas (PL)**
 
-![Previsão para amanhã](../media/forecast-en.png)
+![Próximas 24 horas](https://ts1modstudio.com/media/screenshots/forecast-pl.webp)
+
+![Lote no inverno com telhados e plantas cobertos de neve](../media/winter.png)
+
+*Lote no inverno com telhados e plantas cobertos de neve*
 
 <!-- /gallery -->
 
 ## Testes da beta e relatos de erros
 
-Os testes de instalação abrangem as duas versões compatíveis do jogo. Relatos de partidas longas nos 17 idiomas e de testes em outros PCs, inclusive em máquinas mais modestas, são bem-vindos. Se os efeitos de clima estiverem lentos com a sobreposição da NVIDIA ativada, teste o jogo com ela desativada.
+Relatos de partidas longas nos 17 idiomas e de testes em outros PCs, inclusive em máquinas mais modestas, são bem-vindos. Se os efeitos de clima estiverem lentos com a sobreposição da NVIDIA ativada, teste o jogo com ela desativada.
 
 Use a seção [Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues) no GitHub para relatar um problema. Informe as versões do jogo e do mod, o idioma e os passos para reproduzir o erro. Em caso de falha visual, inclua uma captura de tela e indique o clima, o zoom, o ângulo da câmera, o andar e a visualização das paredes. Para falhas de instalação, inclua a mensagem completa. Confira se os logs contêm caminhos de arquivos pessoais antes de compartilhá-los.
 

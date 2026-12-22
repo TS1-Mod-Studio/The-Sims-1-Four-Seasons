@@ -1,28 +1,36 @@
 # The Sims Four Seasons
 
-**1.0.0-beta.2**
+**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [The Gardening Update](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Download mod](https://img.shields.io/badge/Download%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Installation guide](https://img.shields.io/badge/Installation%20guide-526378?style=for-the-badge)](#installation) [![Report a bug](https://img.shields.io/badge/Report%20a%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Download mod](https://img.shields.io/badge/Download%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Installation guide](https://img.shields.io/badge/Installation%20guide-526378?style=for-the-badge)](#installation) [![Report a bug](https://img.shields.io/badge/Report%20a%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 **English** · [Polski](docs/README.pl-PL.md) · [Dansk](docs/README.da-DK.md) · [Deutsch](docs/README.de-DE.md) · [Español](docs/README.es-ES.md) · [Suomi](docs/README.fi-FI.md) · [Français](docs/README.fr-FR.md) · [Italiano](docs/README.it-IT.md) · [日本語](docs/README.ja-JP.md) · [한국어](docs/README.ko-KR.md) · [Norsk bokmål](docs/README.nb-NO.md) · [Nederlands](docs/README.nl-NL.md) · [Português (Brasil)](docs/README.pt-BR.md) · [Svenska](docs/README.sv-SE.md) · [ไทย](docs/README.th-TH.md) · [简体中文](docs/README.zh-CN.md) · [繁體中文](docs/README.zh-TW.md)
 
 Four Seasons is a fan-made expansion for The Sims Legacy Collection. Each household has its own seasonal calendar and local weather forecast, with weekends off from school and work. Rain waters the garden, a Sim who stays soaked can fall ill, and deep winter snow gives the family a chance to build a snowman. Two new spells let Sims with wands summon magical mist or rain on their lot.
 
-![A snowy lot with white roofs and plants](media/winter.png)
+## The Gardening Update · Beta 3
 
-*A snowy lot with white roofs and plants*
+Grow 11 crops and seven kinds of fruit trees, turn your harvest into preserves and try 28 new recipes in the Lino kitchen. Children can ask an adult for a wheelbarrow ride. Leave some space around the wheelbarrow, especially near fences.
+
+Build a greenhouse, furnish a kitchen and decorate your home for Christmas in Legacy Collection or Complete Collection 1.91 (experimental). Click **Gardening** in the Job panel to track your progress and bonuses. Hold `Ctrl` to place furniture in 1/16-tile steps. Recolour placed objects with the brush and press `[` or `]` to choose from nine wall decoration heights.
+
+Each model has one tile in Buy and Build modes. Click a model with multiple colours to choose one from the palette. The palette is always enabled.
+
+| A greenhouse in winter | Christmas lights in the garden |
+| --- | --- |
+| [![A greenhouse in winter](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp)](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp) | [![Christmas lights in the garden](https://ts1modstudio.com/media/garden/shots/07-christmas.webp)](https://ts1modstudio.com/media/garden/shots/07-christmas.webp) |
 
 [Screenshots](#gallery)
 
 ## What changes on your lot
 
-### The week, the seasons and tomorrow’s forecast
+### Next 24 hours
 
 - The calendar runs from Monday to Sunday. On Saturdays and Sundays children have school off and working Sims have the weekend off. The school bus and carpool stay away, and the weekend does not count as a missed workday. Overnight shifts are accounted for.
 - Each home lot keeps its own calendar. Spring, summer, autumn and winter last seven Sim days each by default. Choose 14 or 28 days per season for a longer year. Under **Ctrl+Alt+R**, the calendar lets you set the season, day of the season, weekday and time. Saving a household preserves its weather and calendar.
-- The collapsible forecast panel shows today’s weekday, season, temperature and weather. Tomorrow is split into night, morning, afternoon and evening. In automatic weather mode, Sims can also watch the forecast on supported televisions.
+- The panel shows the current weather and six forecasts at four-hour intervals. Sims can also watch the forecast on TV.
 - On ordinary community trips the family takes its weather and seasonal progress along. Vacation Island has its own climates: winter in the mountains, spring in the forest and summer at the beach. Time on vacation leaves the home calendar where you left it.
 
 ### Weather in the garden and in the house
@@ -51,16 +59,26 @@ An adult Sim with a wand can prepare either recipe in the wand charger. Use one 
 
 ## Download and install
 
+You don’t need the latest game update. The installer automatically detects supported versions of the game and checks their compatibility with the mod.
+
 The mod supports The Sims Legacy Collection on Steam and the EA app.
 
 You need the full The Sims Legacy Collection installed on 64-bit Windows, game build **1.10.0** (EA App **1.0.0.70**) or **1.10.7**, and [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Allow several GB of free space plus room for a copy of your saves.
 
 Experimental support is also available for The Sims Complete Collection 1.91. The game starts in a 1024×768 window.
 
-1. On the project’s GitHub page, open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2), choose **1.0.0-beta.2**, and download `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` under **Assets**.
-2. Save your game and close both the game and the weather app. Extract the entire ZIP to a new folder. Keep `data` beside `Setup.exe`.
+If the SHA-256 differs, the installer checks the code and layout of `sims.exe`. Compatibility with the mod does not mean the file is safe. Reinstall the mod if the file changes.
+
+> **Back up your saves before installing. We’re still investigating reports from Beta 2 of the game closing while saving on the way back to the neighbourhood.**
+
+1. On the project’s GitHub page, open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3), choose **1.1.0-beta.3**, and download `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` under **Assets**.
+2. Save your game and close both the game and the weather app. Extract the entire 7z archive to a new folder. Keep `data` beside `Setup.exe`.
 3. Run Setup.exe. Select sims.exe or enter the path to the game folder. Choose Check compatibility to check the files, then Install. The installer verifies the files, backs them up and applies patches to your own game assets. A conflicting required file stops the installation.
 4. Wait for the completion message. Start future sessions with the **The Sims Cztery Pory Roku** desktop shortcut or `Launch-weather.cmd` in the installed app folder. This starts the game and its weather and save services together.
+
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+
+`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
 
 Let the installer patch the game files. It checks their hashes before and after applying each patch and leaves `sims.exe` intact. It patches optional objects only when a supported version is already installed.
 
@@ -70,6 +88,8 @@ The desktop shortcut starts the weather app alongside the game. Press `Ctrl+Alt+
 
 Choose a precipitation preset or adjust details such as the number of raindrops, snowflake size, and the volume of storm wind. The wind and cloud controls let you set local conditions and return them to automatic control. In the calendar you can edit the season length, day and hour on the active home lot. Gameplay switches control how the weather affects Sims and pets. You can also limit weather effects to 30 frames per second.
 
+When the game slows down, the mod draws fewer raindrops and snowflakes and simplifies the look of ordinary fog. Detail gradually returns once the game runs smoothly again. Some calculations now run in the background to reduce stutter when you move the camera. Your saved settings and the amount of rainwater your plants receive stay the same.
+
 Object menus use the game’s language. The app follows that language by default. If you select another language for the app, it takes effect the next time you launch it.
 
 ## Backups, updates and removal
@@ -78,7 +98,7 @@ The installer backs up the affected files, game saves and weather data. Keep `ba
 
 Save backups include the Windows Saved Games folder `Electronic Arts\The Sims 25` and any `UserData`, `UserData2` folders in the game directory. Each backup has its own folder. `save-backup.json` records the original paths and checksums so you can identify the files to restore.
 
-For an update, close the game and weather app, extract the new ZIP to a separate folder and select the same game folder in its installer. To remove the mod, close both apps and choose Options → Uninstall in the copy of Setup.exe you kept. Your current saves are kept by default. You can also restore the saves from before you first installed the mod. Restoring rolls back progress in all neighborhoods for this game. Your current saves will be backed up.
+For an update, close the game and weather app, extract the new 7z archive to a separate folder and select the same game folder in its installer. To remove the mod, close both apps and choose Options → Uninstall in the copy of Setup.exe you kept. Your current saves are kept by default. You can also restore the saves from before you first installed the mod. Restoring rolls back progress in all neighborhoods for this game. Your current saves will be backed up.
 
 **Keep current saves.** Your progress will be kept. Seasonal versions of objects on lots will return to their original appearance. The game will skip mod-only objects, such as the weather station. If you plan to use the mod’s objects again, keep a copy of the lot from before playing without the mod.
 
@@ -105,15 +125,19 @@ After an interrupted installation, use **Options → Roll back**. If restoration
 | --- | --- |
 | ![Magical rain and puddles](media/magic-rain.png) | ![English loading screen](media/loading-screen-en.png) |
 
-**Tomorrow’s forecast**
+**Next 24 hours (PL)**
 
-![Tomorrow’s forecast](media/forecast-en.png)
+![Next 24 hours](https://ts1modstudio.com/media/screenshots/forecast-pl.webp)
+
+![A snowy lot with white roofs and plants](media/winter.png)
+
+*A snowy lot with white roofs and plants*
 
 <!-- /gallery -->
 
 ## Beta testing and bug reports
 
-Installer checks cover both supported builds. Testing on other PCs, lower-end hardware and full play sessions in all 17 languages is ongoing. If the weather display slows down with the NVIDIA overlay active, try a session with that overlay disabled.
+Testing on other PCs, lower-end hardware and full play sessions in all 17 languages is ongoing. If the weather display slows down with the NVIDIA overlay active, try a session with that overlay disabled.
 
 Use [Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues) on GitHub. Include your game and mod versions, language and steps to reproduce. For a visual issue, add a screenshot and note the weather, zoom, camera angle, floor and wall mode. For installation issues, include the full error text. Check logs for personal file paths before sharing.
 

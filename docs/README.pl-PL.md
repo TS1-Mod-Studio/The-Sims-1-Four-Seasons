@@ -1,28 +1,36 @@
 # The Sims Cztery Pory Roku
 
-**1.0.0-beta.2**
+**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [Pora na ogród](https://ts1modstudio.com/pl/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Pobierz mod](https://img.shields.io/badge/Pobierz%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Instrukcja instalacji](https://img.shields.io/badge/Instrukcja%20instalacji-526378?style=for-the-badge)](#installation) [![Zgłoś błąd](https://img.shields.io/badge/Zg%C5%82o%C5%9B%20b%C5%82%C4%85d-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Pobierz mod](https://img.shields.io/badge/Pobierz%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Instrukcja instalacji](https://img.shields.io/badge/Instrukcja%20instalacji-526378?style=for-the-badge)](#installation) [![Zgłoś błąd](https://img.shields.io/badge/Zg%C5%82o%C5%9B%20b%C5%82%C4%85d-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · **Polski** · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 Cztery Pory Roku to fanowski dodatek do The Sims Legacy Collection. Każda rodzina ma własny kalendarz pór roku i lokalną prognozę pogody, a w weekendy Simowie mają wolne od szkoły i pracy. Deszcz podlewa ogród, przemoczony Sim może się przeziębić, a kiedy zimą uzbiera się dość śniegu, domownicy mogą ulepić bałwana. Simowie z różdżką dostają dwa nowe zaklęcia, którymi przywołają magiczną mgłę lub deszcz.
 
-![Zimowa parcela z zaśnieżonymi dachami i roślinami](../media/winter.png)
+## Pora na ogród · Beta 3
 
-*Zimowa parcela z zaśnieżonymi dachami i roślinami*
+Zasiej 11 rodzajów roślin, posadź siedem gatunków drzew owocowych i zrób przetwory ze zbiorów. W kuchni Lino wypróbujesz 28 nowych przepisów. Dzieci mogą poprosić dorosłego o przejażdżkę taczką. Zostaw wokół niej trochę miejsca, szczególnie przy płocie.
+
+W Legacy Collection i eksperymentalnie w Complete Collection 1.91 możesz zbudować szklarnię, urządzić kuchnię i ozdobić dom na święta. Kliknij **Ogrodnictwo** w panelu pracy, żeby sprawdzić postępy i premie. Przytrzymaj `Ctrl`, żeby ustawiać meble co 1/16 kratki. Pędzlem zmienisz kolor ustawionych przedmiotów, a klawiszami `[` i `]` wybierzesz jedną z dziewięciu wysokości ozdób ściennych.
+
+W trybach kupowania i budowania każdy model ma jeden kafelek. Kliknij model dostępny w kilku kolorach, żeby wybrać kolor z palety. Paleta jest zawsze włączona.
+
+| Zimowa szklarnia | Świąteczne lampki w ogrodzie |
+| --- | --- |
+| [![Zimowa szklarnia](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp)](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp) | [![Świąteczne lampki w ogrodzie](https://ts1modstudio.com/media/garden/shots/07-christmas.webp)](https://ts1modstudio.com/media/garden/shots/07-christmas.webp) |
 
 [Zrzuty ekranu](#gallery)
 
 ## Co zmienia się na parceli
 
-### Dni tygodnia, wolne weekendy i prognoza
+### Najbliższe 24 godziny
 
 - Tydzień biegnie od poniedziałku do niedzieli. W soboty i niedziele dzieci mają wolne od szkoły, a dorośli od pracy. Autobus szkolny i samochód służbowy po nich nie przyjeżdżają. Gra nie nalicza nieobecności za weekend i uwzględnia nocne zmiany.
 - Każda parcela mieszkalna ma własny kalendarz. Wiosna, lato, jesień i zima domyślnie trwają po **7 simowych dni**. Możesz wydłużyć je do **14 lub 28 dni**. W zakładce **Kalendarz** pod **Ctrl+Alt+R** ustawisz też porę roku, dzień sezonu, dzień tygodnia i godzinę. Zapisując rodzinę, zapisujesz jej pogodę i kalendarz.
-- Zwijany panel pokazuje dzień tygodnia, porę roku, temperaturę i aktualną pogodę. Prognozę na jutro dzieli na noc, ranek, popołudnie i wieczór. Przy automatycznej pogodzie Simowie mogą też obejrzeć prognozę w obsługiwanych telewizorach.
+- Panel pokazuje bieżącą pogodę i sześć prognoz w odstępach czterogodzinnych. Simowie mogą też obejrzeć prognozę w telewizji.
 - Na zwykłej parceli publicznej rodzinie towarzyszą jej pogoda i pora roku. Wyspa Wakacyjna ma własne strefy: zimę w górach, wiosnę w lesie i lato na plaży. Po powrocie zastajesz kalendarz domu w dniu wyjazdu.
 
 ### Pogoda w ogrodzie i codzienne życie Simów
@@ -51,16 +59,26 @@ Dorosły Sim z różdżką może przygotować oba zaklęcia w ładowarce. Dodaj 
 
 ## Pobieranie i instalacja
 
+Najnowsza aktualizacja gry nie jest wymagana. Instalator automatycznie rozpoznaje obsługiwane wersje gry i sprawdza ich zgodność z modem.
+
 Mod działa z The Sims Legacy Collection w wersjach ze Steam i EA app.
 
 Potrzebujesz pełnej gry The Sims Legacy Collection w wersji **1.10.0** (EA App **1.0.0.70**) lub **1.10.7**, zainstalowanej w 64-bitowym systemie Windows, oraz środowiska [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0). Przygotuj kilka GB wolnego miejsca i uwzględnij rozmiar kopii swoich zapisów.
 
 Mod obsługuje też eksperymentalnie The Sims Complete Collection 1.91. Gra uruchamia się w oknie 1024×768.
 
-1. Na stronie projektu w GitHubie otwórz [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2), wybierz wydanie **1.0.0-beta.2** i pobierz `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` z sekcji **Assets**.
-2. Zapisz rozgrywkę, a następnie zamknij grę i program pogody. Rozpakuj cały ZIP do nowego folderu. Folder `data` powinien leżeć obok `Setup.exe`.
+Przy innej sumie SHA-256 instalator sprawdza kod i układ pliku `sims.exe`. Zgodność z modem nie potwierdza bezpieczeństwa pliku. Po zmianie pliku ponownie zainstaluj mod.
+
+> **Przed instalacją zrób osobną kopię zapisów. Nadal sprawdzam zgłoszenia z Bety 2 dotyczące zamykania się gry podczas zapisu przy powrocie do sąsiedztwa.**
+
+1. Na stronie projektu w GitHubie otwórz [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3), wybierz wydanie **1.1.0-beta.3** i pobierz `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` z sekcji **Assets**.
+2. Zapisz rozgrywkę, a następnie zamknij grę i program pogody. Rozpakuj całe archiwum 7z do nowego folderu. Folder `data` powinien leżeć obok `Setup.exe`.
 3. Uruchom Setup.exe. Wybierz plik sims.exe lub wpisz ścieżkę do folderu gry. Wybierz Sprawdź zgodność, a po sprawdzeniu plików Zainstaluj. Instalator weryfikuje pliki, tworzy kopie i nanosi poprawki na zasoby Twojej gry. Konflikt wymaganego pliku zatrzyma instalację.
 4. Poczekaj na zakończenie. Odtąd uruchamiaj grę przez skrót **The Sims Cztery Pory Roku** na pulpicie lub `Uruchom pogode.cmd` w folderze zainstalowanego programu. Razem z grą wystartują pogoda i moduł odtwarzający ją po wczytaniu zapisu.
+
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+
+`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
 
 Pozwól instalatorowi nanieść poprawki na pliki gry. Sprawdza on sumy kontrolne przed zmianą i po niej. Plik `sims.exe` pozostaje bez zmian. Poprawki do dodatkowych obiektów są stosowane tylko wtedy, gdy masz zainstalowaną ich obsługiwaną wersję.
 
@@ -70,6 +88,8 @@ Skrót moda uruchamia program razem z grą. Jego okno otworzysz skrótem `Ctrl+A
 
 W zakładkach opadów wybierzesz gotowy wariant lub samodzielnie ustawisz m.in. liczbę kropli deszczu, wielkość płatków śniegu czy głośność wiatru podczas burzy. Wiatr i zachmurzenie możesz zmienić na danej parceli i przywrócić ich automatyczny dobór. W **Kalendarzu** ustawisz długość pór roku, dzień i godzinę aktywnej parceli domowej. W **Rozgrywce** wybierzesz, jak pogoda wpływa na Simów i zwierzęta. Dostępny jest też limit 30 klatek na sekundę dla efektów pogodowych.
 
+Gdy gra zwalnia, mod wyświetla mniej kropli deszczu i płatków śniegu oraz upraszcza wygląd zwykłej mgły. Kiedy gra znów działa płynnie, szczegóły stopniowo wracają. Część obliczeń odbywa się w tle, żeby ograniczyć przycięcia przy przesuwaniu kamery. Zapisane ustawienia i ilość wody, jaką rośliny dostają z deszczu, pozostają bez zmian.
+
 Menu obiektów wyświetlają się w języku gry. Program domyślnie używa tego samego języka. Jeśli wybierzesz inny, zmiana zacznie działać przy następnym uruchomieniu programu.
 
 ## Kopie zapasowe, aktualizacje i odinstalowanie
@@ -78,7 +98,7 @@ Instalator kopiuje zmieniane pliki, zapisy gry i dane pogody. Zachowaj `backups`
 
 Kopia obejmuje folder `Electronic Arts\The Sims 25` w systemowym folderze zapisanych gier Windows oraz ewentualne foldery `UserData`, `UserData2` w katalogu gry. Każda kopia ma osobny folder. W pliku `save-backup.json` znajdziesz ścieżki źródłowe i sumy kontrolne potrzebne do rozpoznania plików przy ręcznym odzyskiwaniu zapisów.
 
-Aby zaktualizować mod, zamknij grę i program pogody, rozpakuj nowy ZIP do osobnego folderu i w jego instalatorze wskaż tę samą grę. Aby usunąć mod, zamknij oba programy i wybierz Opcje → Odinstaluj w zachowanej kopii Setup.exe. Domyślnie zachowasz obecne zapisy. Możesz też przywrócić zapisy sprzed pierwszej instalacji moda. Przywrócenie cofnie postęp wszystkich sąsiedztw tej gry. Obecne zapisy zostaną zachowane w kopii zapasowej.
+Aby zaktualizować mod, zamknij grę i program pogody, rozpakuj nowe archiwum 7z do osobnego folderu i w jego instalatorze wskaż tę samą grę. Aby usunąć mod, zamknij oba programy i wybierz Opcje → Odinstaluj w zachowanej kopii Setup.exe. Domyślnie zachowasz obecne zapisy. Możesz też przywrócić zapisy sprzed pierwszej instalacji moda. Przywrócenie cofnie postęp wszystkich sąsiedztw tej gry. Obecne zapisy zostaną zachowane w kopii zapasowej.
 
 **Zachowaj obecne zapisy.** Postęp zostanie zachowany. Sezonowe warianty obiektów na parcelach odzyskają oryginalny wygląd. Gra pominie obiekty dostępne tylko w modzie, np. stację pogodową. Jeśli chcesz później wrócić do obiektów moda, zachowaj kopię parceli sprzed gry bez moda.
 
@@ -105,15 +125,19 @@ Po przerwanej instalacji wybierz **Opcje → Cofnij zmiany**. Jeśli odzyskiwani
 | --- | --- |
 | ![Magiczny deszcz i kałuże](../media/magic-rain.png) | ![Angielski ekran ładowania](../media/loading-screen-en.png) |
 
-**Prognoza na jutro**
+**Najbliższe 24 godziny**
 
-![Prognoza na jutro](../media/forecast-en.png)
+![Najbliższe 24 godziny](https://ts1modstudio.com/media/screenshots/forecast-pl.webp)
+
+![Zimowa parcela z zaśnieżonymi dachami i roślinami](../media/winter.png)
+
+*Zimowa parcela z zaśnieżonymi dachami i roślinami*
 
 <!-- /gallery -->
 
 ## Testy i zgłaszanie błędów
 
-Testy instalatora obejmują obie obsługiwane wersje gry. Nadal przydadzą się testy na innych komputerach, na słabszym sprzęcie i podczas dłuższej gry w każdym z 17 języków. Jeśli animacja pogody zwalnia przy aktywnej nakładce NVIDIA, sprawdź działanie po jej wyłączeniu.
+Nadal przydadzą się testy na innych komputerach, na słabszym sprzęcie i podczas dłuższej gry w każdym z 17 języków. Jeśli animacja pogody zwalnia przy aktywnej nakładce NVIDIA, sprawdź działanie po jej wyłączeniu.
 
 Zgłoś problem w zakładce [Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues) na GitHubie. Podaj wersje gry i moda, język oraz kroki potrzebne do powtórzenia błędu. W przypadku usterki grafiki dołącz zrzut ekranu i opisz pogodę, zbliżenie, obrót kamery, piętro oraz widok ścian. Przy błędzie instalacji podaj pełny komunikat. Przed udostępnieniem dzienników sprawdź, czy zawierają prywatne ścieżki plików.
 

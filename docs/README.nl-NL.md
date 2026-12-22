@@ -1,28 +1,36 @@
 # De Sims Vier Jaargetijden
 
-**1.0.0-beta.2**
+**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [Tijd voor de tuin](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Mod downloaden](https://img.shields.io/badge/Mod%20downloaden-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.0.0-beta.2/The-Sims-1-Four-Seasons-1.0.0-beta.2.zip) [![Installatiehandleiding](https://img.shields.io/badge/Installatiehandleiding-526378?style=for-the-badge)](#installation) [![Meld een bug](https://img.shields.io/badge/Meld%20een%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Mod downloaden](https://img.shields.io/badge/Mod%20downloaden-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Installatiehandleiding](https://img.shields.io/badge/Installatiehandleiding-526378?style=for-the-badge)](#installation) [![Meld een bug](https://img.shields.io/badge/Meld%20een%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · **Nederlands** · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 Met deze door fans gemaakte uitbreiding voor The Sims Legacy Collection krijgt elk huishouden een eigen seizoenskalender en een plaatselijke weersverwachting. In het weekend zijn je Sims vrij van school en werk. Regen geeft de tuin water, een Sim die lang doorweekt blijft kan ziek worden en bij genoeg sneeuw kan de familie een sneeuwpop maken. Sims met een toverstaf krijgen twee nieuwe spreuken waarmee ze magisch weer kunnen oproepen op hun kavel.
 
-![Een winterkavel met besneeuwde daken en planten](../media/winter.png)
+## Tijd voor de tuin · Beta 3
 
-*Een winterkavel met besneeuwde daken en planten*
+Kweek 11 gewassen en zeven soorten fruitbomen, maak je oogst in en probeer 28 nieuwe recepten in de Lino-keuken. Kinderen kunnen een volwassene om een ritje in de kruiwagen vragen. Laat wat ruimte rond de kruiwagen vrij, vooral bij hekken.
+
+Kassen, tuinieren, koken en kerstversiering voor Legacy Collection en bij wijze van proef voor Complete Collection 1.91. Houd `Ctrl` ingedrukt om meubels in stappen van 1/16 vakje te plaatsen. Deze functie is ingebouwd in Four Seasons. Klik in het werkpaneel op tuinieren om je voortgang en bonussen te zien. Verander de kleur van geplaatste voorwerpen met de kwast. Kies met `[` en `]` uit negen hoogtes voor wanddecoraties.
+
+In de koop- en bouwmodus heeft elk model één tegel. Klik op een model dat in meerdere kleuren verkrijgbaar is en kies een kleur uit het palet. Het kleurenpalet is altijd ingeschakeld.
+
+| Kas in de winter | Kerstverlichting in de tuin |
+| --- | --- |
+| [![Kas in de winter](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp)](https://ts1modstudio.com/media/garden/shots/01-greenhouse.webp) | [![Kerstverlichting in de tuin](https://ts1modstudio.com/media/garden/shots/07-christmas.webp)](https://ts1modstudio.com/media/garden/shots/07-christmas.webp) |
 
 [Schermafbeeldingen](#gallery)
 
 ## Wat verandert er op je kavel?
 
-### De week, de seizoenen en de weersverwachting
+### Komende 24 uur
 
 - De kalender loopt van maandag tot en met zondag. Op zaterdag en zondag zijn kinderen vrij van school en hoeven werkende Sims niet naar hun werk. De schoolbus en de carpool komen niet langs. Het weekend telt niet als verzuim, ook bij nachtdiensten.
 - Elke woonkavel heeft een eigen kalender. Lente, zomer, herfst en winter duren elk standaard **7 Simdagen**. Je kunt ook **14 of 28 dagen** kiezen. In de kalender onder **Ctrl+Alt+R** stel je het seizoen, de dag van het seizoen, de weekdag en de tijd in. Als je het huishouden opslaat, blijven het weer en de kalender bewaard.
-- Het inklapbare weerpaneel toont de dag, het seizoen, de temperatuur en het huidige weer. De verwachting voor morgen is verdeeld in nacht, ochtend, middag en avond. Bij automatisch weer kunnen Sims het weerbericht ook bekijken op ondersteunde televisies.
+- Het paneel toont het huidige weer en zes voorspellingen met telkens vier uur ertussen. Sims kunnen het weerbericht ook op tv bekijken.
 - Op een gewone openbare kavel reist het weer van het huishouden mee, net als de voortgang van het seizoen. Op het vakantie-eiland is het winter in de bergen, lente in het bos en zomer aan het strand. Bij thuiskomst gaat de kalender verder waar je gebleven was.
 
 ### Het weer in de tuin en in huis
@@ -51,16 +59,26 @@ Een volwassen Sim met een toverstaf kan de recepten in de toverstafoplader berei
 
 ## Downloaden en installeren
 
+Je hebt de nieuwste game-update niet nodig. Het installatieprogramma herkent automatisch welke ondersteunde versie van het spel je hebt en controleert of die compatibel is met de mod.
+
 De mod ondersteunt The Sims Legacy Collection op Steam en in de EA app.
 
 Je hebt een geïnstalleerde volledige versie van The Sims Legacy Collection **1.10.0** (EA App **1.0.0.70**) of **1.10.7**, 64-bits Windows en [Microsoft .NET Desktop Runtime 10 (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) nodig. Zorg voor enkele GB vrije ruimte en extra ruimte voor een kopie van je opgeslagen spellen.
 
 De mod biedt ook experimentele ondersteuning voor The Sims Complete Collection 1.91. Het spel start in een venster van 1024×768 pixels.
 
-1. Open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.0.0-beta.2) op de GitHub-pagina van het project, kies **1.0.0-beta.2** en download `The-Sims-1-Four-Seasons-1.0.0-beta.2.zip` onder **Assets**.
-2. Sla je spel op en sluit het spel en het weerprogramma. Pak het hele ZIP-bestand uit in een nieuwe map. Laat de map `data` naast `Setup.exe` staan.
+Als de SHA-256-controlesom afwijkt, controleert het installatieprogramma de code en opbouw van `sims.exe`. Compatibiliteit met de mod garandeert niet dat het bestand veilig is. Installeer de mod opnieuw als het bestand verandert.
+
+> **Maak vóór de installatie een aparte back-up van je opgeslagen spellen. We onderzoeken nog steeds de meldingen uit bèta 2 dat het spel tijdens het opslaan afsluit als je teruggaat naar de buurt.**
+
+1. Open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3) op de GitHub-pagina van het project, kies **1.1.0-beta.3** en download `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` onder **Assets**.
+2. Sla je spel op en sluit het spel en het weerprogramma. Pak het hele 7z-bestand uit in een nieuwe map. Laat de map `data` naast `Setup.exe` staan.
 3. Start Setup.exe. Selecteer sims.exe of voer het pad naar de spelmap in. Kies eerst Compatibiliteit controleren en daarna Installeren. Het installatieprogramma controleert de bestanden, maakt back-ups en past de wijzigingen toe op je eigen spelbestanden. Bij een conflict met een vereist bestand stopt de installatie.
 4. Wacht tot de installatie klaar is. Start het spel voortaan met de snelkoppeling **The Sims Cztery Pory Roku** op het bureaublad of met `Launch-weather.cmd` in de installatiemap van het weerprogramma. Zo starten het spel en de onderdelen voor het weer en je opgeslagen spel tegelijk.
+
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+
+`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
 
 Laat het installatieprogramma de spelbestanden aanpassen. Het controleert de controlesommen voor en na het toepassen van elke patch en laat `sims.exe` intact. Optionele voorwerpen worden alleen bijgewerkt als er al een ondersteunde versie van is geïnstalleerd.
 
@@ -70,6 +88,8 @@ Met de snelkoppeling van de mod start je het weerprogramma tegelijk met het spel
 
 Kies een standaardinstelling voor de neerslag of pas zelf het aantal regendruppels, de grootte van de sneeuwvlokken of het volume van de stormwind aan. Je kunt de wind en de bewolking op de kavel instellen en daarna de automatische regeling weer aanzetten. In de kalender verander je de lengte van de seizoenen, de dag en de tijd op de actieve thuiskavel. Met de spelopties bepaal je welke gevolgen het weer heeft voor Sims en huisdieren. Je kunt de weereffecten ook beperken tot 30 beelden per seconde.
 
+Als het spel vertraagt, toont de mod minder regendruppels en sneeuwvlokken en geeft hij gewone mist eenvoudiger weer. Zodra het spel weer soepel loopt, komen de details geleidelijk terug. Een deel van de berekeningen gebeurt op de achtergrond, zodat het beeld minder hapert als je de camera beweegt. Je opgeslagen instellingen blijven behouden en je planten krijgen evenveel regenwater.
+
 De voorwerpmenu’s gebruiken de taal van het spel. Het weerprogramma neemt die standaard over. Kies je voor het programma een andere taal, dan gaat die in zodra je het opnieuw start.
 
 ## Back-ups, updates en verwijderen
@@ -78,7 +98,7 @@ Het installatieprogramma maakt een back-up van de betrokken bestanden, opgeslage
 
 De back-up bevat `Electronic Arts\The Sims 25` in de Windows-map voor opgeslagen spellen en de eventuele `UserData`, `UserData2`-mappen in de spelmap. Elke back-up krijgt een eigen map. In `save-backup.json` vind je de oorspronkelijke bestandspaden en controlesommen. Zo kun je bij handmatig herstel de juiste bestanden terugvinden.
 
-Voor een update sluit je het spel en het weerprogramma, pak je het nieuwe ZIP-bestand uit in een aparte map en kies je bij de installatie dezelfde spelmap. Om de mod te verwijderen sluit je beide programma’s en kies je Opties → Verwijderen in de bewaarde Setup.exe. Standaard behoud je je huidige opgeslagen spellen. Je kunt ook de opgeslagen spellen van vóór de eerste installatie van de mod herstellen. Alle buurten in dit spel worden teruggezet naar hun eerdere toestand. Je huidige opgeslagen spellen worden als back-up bewaard.
+Voor een update sluit je het spel en het weerprogramma, pak je het nieuwe 7z-bestand uit in een aparte map en kies je bij de installatie dezelfde spelmap. Om de mod te verwijderen sluit je beide programma’s en kies je Opties → Verwijderen in de bewaarde Setup.exe. Standaard behoud je je huidige opgeslagen spellen. Je kunt ook de opgeslagen spellen van vóór de eerste installatie van de mod herstellen. Alle buurten in dit spel worden teruggezet naar hun eerdere toestand. Je huidige opgeslagen spellen worden als back-up bewaard.
 
 **Huidige opgeslagen spellen behouden.** Je voortgang blijft behouden. Seizoensgebonden voorwerpen op kavels krijgen hun oorspronkelijke uiterlijk terug. Het spel slaat voorwerpen over die alleen in de mod zitten, zoals het weerstation. Wil je de voorwerpen uit de mod later weer gebruiken, bewaar dan een kopie van de kavel van vóór het spelen zonder de mod.
 
@@ -105,15 +125,19 @@ Is de installatie onderbroken, kies dan **Opties → Wijzigingen terugdraaien**.
 | --- | --- |
 | ![Magische regen en plassen](../media/magic-rain.png) | ![Engels laadscherm](../media/loading-screen-en.png) |
 
-**De verwachting voor morgen**
+**Komende 24 uur (PL)**
 
-![De verwachting voor morgen](../media/forecast-en.png)
+![Komende 24 uur](https://ts1modstudio.com/media/screenshots/forecast-pl.webp)
+
+![Een winterkavel met besneeuwde daken en planten](../media/winter.png)
+
+*Een winterkavel met besneeuwde daken en planten*
 
 <!-- /gallery -->
 
 ## Bèta testen en fouten melden
 
-Het installatieprogramma is voor beide ondersteunde spelversies getest. Ervaringen op andere pc’s, op minder krachtige computers en tijdens langere speelsessies in de 17 talen zijn welkom. Hapert het weerbeeld wanneer de NVIDIA-overlay actief is, probeer het dan ook met die overlay uitgeschakeld.
+Ervaringen op andere pc’s, op minder krachtige computers en tijdens langere speelsessies in de 17 talen zijn welkom. Hapert het weerbeeld wanneer de NVIDIA-overlay actief is, probeer het dan ook met die overlay uitgeschakeld.
 
 Meld een probleem op GitHub onder [Issues](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues). Vermeld de spelversie, modversie, taal en de stappen waarmee je het probleem kunt herhalen. Voeg bij een beeldfout een schermafbeelding toe en vermeld het weer, de zoomstand, camerahoek, verdieping en muurweergave. Geef bij installatiefouten de hele foutmelding door. Controleer logbestanden voor het delen op persoonlijke bestandspaden.
 
