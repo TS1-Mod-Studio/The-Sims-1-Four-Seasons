@@ -1,16 +1,18 @@
 # 模擬市民 四季
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [一起來享受園藝](https://ts1modstudio.com/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [一起來享受園藝](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![下載模組](https://img.shields.io/badge/%E4%B8%8B%E8%BC%89%E6%A8%A1%E7%B5%84-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![安裝指南](https://img.shields.io/badge/%E5%AE%89%E8%A3%9D%E6%8C%87%E5%8D%97-526378?style=for-the-badge)](#installation) [![回報錯誤](https://img.shields.io/badge/%E5%9B%9E%E5%A0%B1%E9%8C%AF%E8%AA%A4-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![下載模組](https://img.shields.io/badge/%E4%B8%8B%E8%BC%89%E6%A8%A1%E7%B5%84-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![安裝指南](https://img.shields.io/badge/%E5%AE%89%E8%A3%9D%E6%8C%87%E5%8D%97-526378?style=for-the-badge)](#installation) [![回報錯誤](https://img.shields.io/badge/%E5%9B%9E%E5%A0%B1%E9%8C%AF%E8%AA%A4-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · **繁體中文**
 
+> **Beta 4** 改善了與 EA app 版《The Sims Legacy Collection》1.10.7 的相容性。
+
 這款玩家製作的模組為 The Sims Legacy Collection 加入春夏秋冬，以及每戶獨立的每週行事曆。到了週末，孩子不用上學，上班的模擬市民也能放假。秋天樹葉變色，冬天庭院積雪。模擬市民可以看電視了解明天的天氣、踩水窪、堆雪人，也能學會兩種改變天氣的咒語。
 
-## 一起來享受園藝 · Beta 3
+## 一起來享受園藝
 
 種植 11 種作物和 7 種果樹，把收成做成果醬，還能在 Lino 廚房試做 28 道新料理。小朋友可以請大人用獨輪手推車推著自己兜風。請在手推車四周預留空間，尤其是在圍籬旁。
 
@@ -71,14 +73,14 @@ Legacy Collection 和 Complete Collection 1.91（實驗性支援）都包含溫�
 
 > **安裝前請另外備份遊戲存檔。我們仍在調查玩家在 Beta 2 回報的問題，返回社區時遊戲可能會在儲存過程中意外關閉。**
 
-1. 前往 GitHub 的 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3) 頁面，開啟 **1.1.0-beta.3**，從 **Assets** 下載 `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`。
+1. 前往 GitHub 的 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4) 頁面，開啟 **1.1.0-beta.4**，從 **Assets** 下載 `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`。
 2. 儲存遊戲，結束遊戲和天氣程式。將整個 7z 檔解壓縮到新的資料夾，讓 `data` 資料夾和 `Setup.exe` 放在同一層。
 3. 執行 Setup.exe。請選取 sims.exe 或輸入遊戲資料夾的路徑。先按 檢查相容性 檢查檔案，再按 安裝。安裝程式會驗證並備份檔案，接著修補電腦上已安裝的遊戲資源。若必要檔案的內容與預期不符，安裝程序會停止。
 4. 等候安裝完成的訊息。往後請使用桌面的 **The Sims Cztery Pory Roku** 捷徑，或執行程式安裝資料夾中的 `Launch-weather.cmd` 來開啟遊戲。天氣服務和讀取存檔時還原天氣的功能會一併啟動。
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 請透過安裝程式修補遊戲檔案。程式會在每次修補前後比對檔案的雜湊值，並保留原本的 `sims.exe`。選用物品只有在電腦上已經安裝支援的版本時才會套用修補。
 

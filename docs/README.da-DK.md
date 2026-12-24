@@ -1,16 +1,18 @@
 # The Sims Fire Årstider
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [Tid til haven](https://ts1modstudio.com/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [Tid til haven](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Hent moddet](https://img.shields.io/badge/Hent%20moddet-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Installationsvejledning](https://img.shields.io/badge/Installationsvejledning-526378?style=for-the-badge)](#installation) [![Rapportér en fejl](https://img.shields.io/badge/Rapport%C3%A9r%20en%20fejl-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Hent moddet](https://img.shields.io/badge/Hent%20moddet-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![Installationsvejledning](https://img.shields.io/badge/Installationsvejledning-526378?style=for-the-badge)](#installation) [![Rapportér en fejl](https://img.shields.io/badge/Rapport%C3%A9r%20en%20fejl-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · **Dansk** · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
+> **Beta 4** forbedrer understøttelsen af The Sims Legacy Collection 1.10.7 i EA app.
+
 Dette fanmod til The Sims Legacy Collection giver hver husstand et år med fire årstider og en uge med fri fra skole og arbejde i weekenden. Om efteråret skifter træerne farve, og om vinteren dækker sneen haven. Dine simmere kan se morgendagens vejrudsigt på tv, hoppe i vandpytter, bygge snemænd og lære to besværgelser, der ændrer vejret.
 
-## Tid til haven · Beta 3
+## Tid til haven
 
 Dyrk 11 afgrøder og syv slags frugttræer, lav syltetøj af høsten, og prøv 28 nye opskrifter i Lino-køkkenet. Børn kan bede en voksen om en tur i trillebøren. Sørg for god plads omkring den, især ved hegn.
 
@@ -71,14 +73,14 @@ Hvis SHA-256-kontrolsummen afviger, kontrollerer installationsprogrammet koden o
 
 > **Lav en separat sikkerhedskopi af dine gemte spil inden installationen. Vi undersøger stadig meldinger fra Beta 2 om, at spillet lukker, når man gemmer på vej tilbage til nabolaget.**
 
-1. Åbn [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3) på projektets GitHub-side, vælg **1.1.0-beta.3**, og hent `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` under **Assets**.
+1. Åbn [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4) på projektets GitHub-side, vælg **1.1.0-beta.4**, og hent `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z` under **Assets**.
 2. Gem dit spil, og luk både spillet og vejrprogrammet. Pak hele 7z-filen ud i en ny mappe. Lad mappen `data` ligge ved siden af `Setup.exe`.
 3. Kør Setup.exe. Vælg sims.exe, eller indtast stien til spilmappen. Vælg Kontrollér kompatibilitet og derefter Installer. Installationsprogrammet kontrollerer og sikkerhedskopierer filerne, før det ændrer dine egne spilfiler. En konflikt i en nødvendig fil standser installationen.
 4. Vent, til installationen er gennemført. Start fremover spillet via genvejen **The Sims Cztery Pory Roku** på skrivebordet eller via `Launch-weather.cmd` i den installerede programmappe. Så starter spillet sammen med vejret og det modul, der gendanner vejret i gemte spil.
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 Lad installationsprogrammet opdatere spilfilerne. Det kontrollerer hver fils kontrolsum før og efter ændringen. `sims.exe` forbliver urørt. Valgfrie genstande opdateres kun, hvis der allerede er installeret en understøttet version.
 

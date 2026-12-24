@@ -1,16 +1,18 @@
 # ザ・シムズ 四季
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [ガーデニングを楽しもう](https://ts1modstudio.com/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [ガーデニングを楽しもう](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![MODをダウンロード](https://img.shields.io/badge/MOD%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![インストールガイド](https://img.shields.io/badge/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89-526378?style=for-the-badge)](#installation) [![不具合を報告](https://img.shields.io/badge/%E4%B8%8D%E5%85%B7%E5%90%88%E3%82%92%E5%A0%B1%E5%91%8A-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![MODをダウンロード](https://img.shields.io/badge/MOD%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![インストールガイド](https://img.shields.io/badge/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%82%AC%E3%82%A4%E3%83%89-526378?style=for-the-badge)](#installation) [![不具合を報告](https://img.shields.io/badge/%E4%B8%8D%E5%85%B7%E5%90%88%E3%82%92%E5%A0%B1%E5%91%8A-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · **日本語** · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
+> **ベータ4** では、EA app版『The Sims Legacy Collection』のバージョン1.10.7との互換性が向上しました。
+
 このファン制作の MOD は、The Sims Legacy Collection に春夏秋冬と週単位のカレンダーを追加します。土日は学校も仕事も休み。秋は木々が色づき、冬は庭に雪が積もります。シムはテレビで明日の天気を確かめたり、水たまりで遊んだり、雪だるまを作ったりできます。天気を変える呪文も2種類加わります。
 
-## ガーデニングを楽しもう · Beta 3
+## ガーデニングを楽しもう
 
 11種類の作物と7種類の果樹を育て、収穫したものを保存食にしたり、リノのキッチンで28種類の新しいレシピを試したりできます。子どもは大人に頼んで手押し車に乗せてもらえます。特に柵のそばでは、手押し車の周りに十分なスペースを空けてください。
 
@@ -71,14 +73,14 @@ SHA-256 が異なる場合、インストーラーは `sims.exe` のコードと
 
 > **インストール前にセーブデータのバックアップを別の場所に保存してください。ベータ2で報告された、ご近所に戻る際のセーブ中にゲームが終了する問題は引き続き調査中です。**
 
-1. GitHub の [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3) で **1.1.0-beta.3** を開き、**Assets** から `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` をダウンロードします。
+1. GitHub の [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4) で **1.1.0-beta.4** を開き、**Assets** から `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z` をダウンロードします。
 2. ゲームをセーブし、ゲームと天気アプリを終了します。7z ファイル全体を新しいフォルダーに展開し、`data` フォルダーを `Setup.exe` と同じ場所に置きます。
 3. Setup.exe を起動します。sims.exe を選択するか、ゲームフォルダーのパスを入力してください。互換性を確認 で確認してから インストール を選んでください。インストーラーは元のファイルを検証してバックアップを取り、インストール済みのゲームデータにパッチを適用します。必須ファイルが想定と異なる場合は処理が停止します。
 4. 完了のメッセージが出るまでお待ちください。以後はデスクトップの **The Sims Cztery Pory Roku** ショートカットか、インストール先の `Launch-weather.cmd` から起動します。天気の処理と、セーブ読み込み時に天気を復元する機能がゲームと一緒に起動します。
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 ゲームファイルはインストーラーで更新してください。変更の前後に各ファイルのチェックサムが照合され、`sims.exe` は元のまま維持されます。追加のオブジェクトは、対応するバージョンがすでにインストールされている場合のみ更新されます。
 

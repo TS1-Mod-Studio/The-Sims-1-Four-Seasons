@@ -1,16 +1,18 @@
 # เดอะซิมส์ สี่ฤดู
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [ได้เวลาทำสวน](https://ts1modstudio.com/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [ได้เวลาทำสวน](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![ดาวน์โหลดม็อด](https://img.shields.io/badge/%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94%E0%B8%A1%E0%B9%87%E0%B8%AD%E0%B8%94-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![คู่มือการติดตั้ง](https://img.shields.io/badge/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-526378?style=for-the-badge)](#installation) [![รายงานข้อผิดพลาด](https://img.shields.io/badge/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B4%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B2%E0%B8%94-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![ดาวน์โหลดม็อด](https://img.shields.io/badge/%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94%E0%B8%A1%E0%B9%87%E0%B8%AD%E0%B8%94-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![คู่มือการติดตั้ง](https://img.shields.io/badge/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-526378?style=for-the-badge)](#installation) [![รายงานข้อผิดพลาด](https://img.shields.io/badge/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B4%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B2%E0%B8%94-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · **ไทย** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
+> **เบตา 4** ปรับปรุงการรองรับ The Sims Legacy Collection เวอร์ชัน 1.10.7 บน EA app
+
 ม็อดนี้เป็นผลงานของแฟนเกมที่เพิ่มฤดูใบไม้ผลิ ฤดูร้อน ฤดูใบไม้ร่วง และฤดูหนาวให้กับ The Sims Legacy Collection พร้อมปฏิทินประจำบ้านที่ให้เด็กหยุดเรียนและซิมที่ทำงานได้หยุดพักในวันเสาร์อาทิตย์ ใบไม้เปลี่ยนสีในฤดูใบไม้ร่วง ส่วนฤดูหนาวหิมะจะปกคลุมสวน ซิมสามารถดูพยากรณ์อากาศวันพรุ่งนี้ทางโทรทัศน์ เล่นน้ำในแอ่งฝน ปั้นตุ๊กตาหิมะ และเรียนคาถาเปลี่ยนสภาพอากาศได้อีกสองบท
 
-## ได้เวลาทำสวน · Beta 3
+## ได้เวลาทำสวน
 
 ปลูกพืช 11 ชนิดและไม้ผล 7 ชนิด นำผลผลิตมาถนอมอาหาร แล้วลองทำอาหารตามสูตรใหม่ 28 สูตรในครัว Lino เด็ก ๆ ขอให้ผู้ใหญ่พานั่งรถเข็นล้อเดียวเล่นได้ ควรเว้นที่ว่างรอบรถเข็น โดยเฉพาะบริเวณริมรั้ว
 
@@ -71,14 +73,14 @@
 
 > **สำรองไฟล์บันทึกเกมแยกไว้ก่อนติดตั้ง เรายังคงตรวจสอบปัญหาที่มีผู้รายงานในเบตา 2 ว่าเกมปิดตัวลงระหว่างบันทึกเกมขณะกลับไปยังหน้าละแวกบ้าน**
 
-1. ไปที่หน้า [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3) บน GitHub เปิดรุ่น **1.1.0-beta.3** แล้วดาวน์โหลด `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` ในส่วน **Assets**
+1. ไปที่หน้า [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4) บน GitHub เปิดรุ่น **1.1.0-beta.4** แล้วดาวน์โหลด `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z` ในส่วน **Assets**
 2. บันทึกเกมแล้วปิดทั้งเกมและโปรแกรมสภาพอากาศ แตกไฟล์ 7z ทั้งหมดลงในโฟลเดอร์ใหม่ โดยให้โฟลเดอร์ `data` อยู่ที่เดียวกับ `Setup.exe`
 3. เปิด Setup.exe แล้วเลือกไฟล์ sims.exe หรือป้อนเส้นทางไปยังโฟลเดอร์เกม เลือก ตรวจสอบความเข้ากันได้ เพื่อตรวจสอบไฟล์ จากนั้นเลือก ติดตั้ง โปรแกรมติดตั้งจะตรวจสอบและสำรองไฟล์ก่อนปรับแก้ไฟล์เกมที่มีอยู่ในเครื่อง หากไฟล์ที่จำเป็นไม่ตรงกับรุ่นที่รองรับ การติดตั้งจะหยุดลง
 4. รอข้อความยืนยันว่าติดตั้งเสร็จแล้ว ต่อไปให้เริ่มเกมผ่านทางลัด **The Sims Cztery Pory Roku** บนเดสก์ท็อป หรือเปิด `Launch-weather.cmd` ในโฟลเดอร์ที่ติดตั้งโปรแกรม วิธีนี้จะเริ่มเกมพร้อมกับระบบสภาพอากาศและระบบที่คืนสภาพอากาศเมื่อโหลดเซฟ
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 ให้โปรแกรมติดตั้งปรับแก้ไฟล์เกม โปรแกรมจะตรวจสอบค่าแฮชก่อนและหลังการแก้ไขแต่ละครั้ง โดยคงไฟล์ `sims.exe` ไว้ตามเดิม ส่วนสิ่งของเสริมจะได้รับการปรับแก้เฉพาะเมื่อมีรุ่นที่รองรับติดตั้งอยู่แล้ว
 

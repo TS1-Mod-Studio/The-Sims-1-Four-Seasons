@@ -1,16 +1,18 @@
 # 심즈 사계절
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [정원을 가꿀 시간](https://ts1modstudio.com/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [정원을 가꿀 시간](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![모드 다운로드](https://img.shields.io/badge/%EB%AA%A8%EB%93%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![설치 안내](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%EC%95%88%EB%82%B4-526378?style=for-the-badge)](#installation) [![버그 신고](https://img.shields.io/badge/%EB%B2%84%EA%B7%B8%20%EC%8B%A0%EA%B3%A0-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![모드 다운로드](https://img.shields.io/badge/%EB%AA%A8%EB%93%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![설치 안내](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%EC%95%88%EB%82%B4-526378?style=for-the-badge)](#installation) [![버그 신고](https://img.shields.io/badge/%EB%B2%84%EA%B7%B8%20%EC%8B%A0%EA%B3%A0-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · **한국어** · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
+> **베타 4**에서는 EA app용 The Sims Legacy Collection 1.10.7 버전과의 호환성이 개선되었습니다.
+
 이 팬 모드는 The Sims Legacy Collection에 봄, 여름, 가을, 겨울과 주간 달력을 추가합니다. 주말이면 아이들은 학교를 쉬고 일하는 심은 출근을 쉽니다. 가을에는 나무에 단풍이 들고 겨울에는 정원에 눈이 쌓입니다. 심은 TV로 내일 날씨를 확인하고, 물웅덩이에서 놀거나 눈사람을 만들 수 있습니다. 날씨를 바꾸는 주문 두 가지도 배울 수 있습니다.
 
-## 정원을 가꿀 시간 · Beta 3
+## 정원을 가꿀 시간
 
 작물 11종과 과일나무 7종을 키우고 수확물로 저장 식품을 만들어 보세요. 리노 주방에서는 새로운 요리법 28가지를 시도할 수 있어요. 어린이는 어른에게 외바퀴 손수레를 태워 달라고 부탁할 수 있어요. 특히 울타리 근처에서는 손수레 주위에 여유 공간을 남겨 두세요.
 
@@ -71,14 +73,14 @@ SHA-256 값이 다르면 설치 프로그램이 `sims.exe`의 코드와 구조�
 
 > **설치하기 전에 저장 파일을 별도로 백업하세요. 베타 2에서 보고된 문제로, 마을로 돌아가면서 게임을 저장할 때 게임이 종료되는 현상을 계속 조사하고 있습니다.**
 
-1. GitHub에서 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)의 **1.1.0-beta.3**을 열고 **Assets** 항목에서 `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` 파일을 받습니다.
+1. GitHub에서 [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)의 **1.1.0-beta.4**을 열고 **Assets** 항목에서 `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z` 파일을 받습니다.
 2. 게임을 저장한 뒤 게임과 날씨 앱을 모두 종료합니다. 새 폴더에 7z 압축 파일 전체를 풀어 `data` 폴더와 `Setup.exe` 파일을 같은 위치에 둡니다.
 3. Setup.exe를 실행하세요. sims.exe 파일을 선택하거나 게임 폴더의 경로를 입력하세요. 호환성 확인 버튼으로 파일을 확인한 뒤 설치 버튼을 누릅니다. 설치 프로그램은 기존 파일을 확인하고 백업한 후 설치된 게임 파일에 패치를 적용합니다. 필수 파일이 예상과 다르면 설치가 중단됩니다.
 4. 완료 메시지가 뜰 때까지 기다립니다. 이후에는 바탕 화면의 **The Sims Cztery Pory Roku** 바로 가기나 앱 설치 폴더의 `Launch-weather.cmd` 파일로 실행하세요. 게임과 함께 날씨 기능 및 저장된 날씨를 복원하는 기능이 시작됩니다.
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 게임 파일은 설치 프로그램을 통해 수정하세요. 파일을 변경하기 전과 후에 체크섬을 검사하며 `sims.exe` 파일은 그대로 유지됩니다. 선택 사항인 사물은 지원하는 버전이 이미 설치되어 있을 때만 패치됩니다.
 

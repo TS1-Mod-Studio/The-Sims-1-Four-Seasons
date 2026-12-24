@@ -1,16 +1,18 @@
 # De Sims Vier Jaargetijden
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [Tijd voor de tuin](https://ts1modstudio.com/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [Tijd voor de tuin](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Mod downloaden](https://img.shields.io/badge/Mod%20downloaden-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Installatiehandleiding](https://img.shields.io/badge/Installatiehandleiding-526378?style=for-the-badge)](#installation) [![Meld een bug](https://img.shields.io/badge/Meld%20een%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Mod downloaden](https://img.shields.io/badge/Mod%20downloaden-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![Installatiehandleiding](https://img.shields.io/badge/Installatiehandleiding-526378?style=for-the-badge)](#installation) [![Meld een bug](https://img.shields.io/badge/Meld%20een%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · **Nederlands** · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
+> **Bèta 4** verbetert de ondersteuning voor The Sims Legacy Collection 1.10.7 in de EA app.
+
 Met deze door fans gemaakte uitbreiding voor The Sims Legacy Collection krijgt elk huishouden een eigen seizoenskalender en een plaatselijke weersverwachting. In het weekend zijn je Sims vrij van school en werk. Regen geeft de tuin water, een Sim die lang doorweekt blijft kan ziek worden en bij genoeg sneeuw kan de familie een sneeuwpop maken. Sims met een toverstaf krijgen twee nieuwe spreuken waarmee ze magisch weer kunnen oproepen op hun kavel.
 
-## Tijd voor de tuin · Beta 3
+## Tijd voor de tuin
 
 Kweek 11 gewassen en zeven soorten fruitbomen, maak je oogst in en probeer 28 nieuwe recepten in de Lino-keuken. Kinderen kunnen een volwassene om een ritje in de kruiwagen vragen. Laat wat ruimte rond de kruiwagen vrij, vooral bij hekken.
 
@@ -71,14 +73,14 @@ Als de SHA-256-controlesom afwijkt, controleert het installatieprogramma de code
 
 > **Maak vóór de installatie een aparte back-up van je opgeslagen spellen. We onderzoeken nog steeds de meldingen uit bèta 2 dat het spel tijdens het opslaan afsluit als je teruggaat naar de buurt.**
 
-1. Open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3) op de GitHub-pagina van het project, kies **1.1.0-beta.3** en download `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` onder **Assets**.
+1. Open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4) op de GitHub-pagina van het project, kies **1.1.0-beta.4** en download `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z` onder **Assets**.
 2. Sla je spel op en sluit het spel en het weerprogramma. Pak het hele 7z-bestand uit in een nieuwe map. Laat de map `data` naast `Setup.exe` staan.
 3. Start Setup.exe. Selecteer sims.exe of voer het pad naar de spelmap in. Kies eerst Compatibiliteit controleren en daarna Installeren. Het installatieprogramma controleert de bestanden, maakt back-ups en past de wijzigingen toe op je eigen spelbestanden. Bij een conflict met een vereist bestand stopt de installatie.
 4. Wacht tot de installatie klaar is. Start het spel voortaan met de snelkoppeling **The Sims Cztery Pory Roku** op het bureaublad of met `Launch-weather.cmd` in de installatiemap van het weerprogramma. Zo starten het spel en de onderdelen voor het weer en je opgeslagen spel tegelijk.
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 Laat het installatieprogramma de spelbestanden aanpassen. Het controleert de controlesommen voor en na het toepassen van elke patch en laat `sims.exe` intact. Optionele voorwerpen worden alleen bijgewerkt als er al een ondersteunde versie van is geïnstalleerd.
 

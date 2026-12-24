@@ -1,16 +1,18 @@
 # Les Sims Quatre Saisons
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [Tous au jardin](https://ts1modstudio.com/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [Tous au jardin](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Télécharger le mod](https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20le%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Guide d’installation](https://img.shields.io/badge/Guide%20d%E2%80%99installation-526378?style=for-the-badge)](#installation) [![Signaler un bug](https://img.shields.io/badge/Signaler%20un%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Télécharger le mod](https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20le%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![Guide d’installation](https://img.shields.io/badge/Guide%20d%E2%80%99installation-526378?style=for-the-badge)](#installation) [![Signaler un bug](https://img.shields.io/badge/Signaler%20un%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · **Français** · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
+> La **bêta 4** améliore la compatibilité avec la version 1.10.7 de The Sims Legacy Collection sur EA app.
+
 Avec cette extension créée par des fans pour The Sims Legacy Collection, chaque foyer a un calendrier des saisons et des prévisions météo locales. L’école et le travail s’arrêtent le week-end. La pluie arrose le jardin, un Sim trempé peut prendre froid et, lorsque la couche de neige est assez épaisse, toute la famille peut faire un bonhomme de neige. Deux nouveaux sorts permettent aux Sims munis d’une baguette de invoquer une brume ou une pluie magique sur leur terrain.
 
-## Tous au jardin · Beta 3
+## Tous au jardin
 
 Cultivez 11 variétés de plantes et sept espèces d’arbres fruitiers. Faites des conserves avec vos récoltes et essayez 28 nouvelles recettes dans la cuisine Lino. Les enfants peuvent demander à un adulte de faire un tour en brouette. Laissez de la place autour de la brouette, surtout près des clôtures.
 
@@ -71,14 +73,14 @@ Si la somme SHA-256 diffère, le programme vérifie le code et la structure de `
 
 > **Faites une copie de vos sauvegardes avant l’installation. Nous examinons toujours les signalements de la bêta 2 concernant la fermeture du jeu lors de la sauvegarde au retour dans le quartier.**
 
-1. Sur GitHub, ouvrez la page de la version **1.1.0-beta.3** dans [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3) et téléchargez `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` sous **Assets**.
+1. Sur GitHub, ouvrez la page de la version **1.1.0-beta.4** dans [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4) et téléchargez `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z` sous **Assets**.
 2. Sauvegardez votre partie, puis fermez le jeu et l’application météo. Décompressez toute l’archive 7z dans un nouveau dossier. Le dossier `data` doit se trouver à côté de `Setup.exe`.
 3. Lancez Setup.exe. Sélectionnez sims.exe ou saisissez le chemin du dossier du jeu. Cliquez sur Vérifier la compatibilité, puis sur Installer. Le programme vérifie et sauvegarde les fichiers avant d’appliquer les correctifs à votre installation. Un conflit avec un fichier indispensable interrompt l’installation.
 4. Attendez la fin de l’installation. Pour jouer, utilisez le raccourci **The Sims Cztery Pory Roku** sur le bureau ou `Launch-weather.cmd` dans le dossier de l’application installée. Le jeu, la météo et le suivi des sauvegardes démarrent ensemble.
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 Laissez le programme d’installation modifier les fichiers du jeu. Il vérifie leurs sommes de contrôle avant et après chaque modification et conserve `sims.exe` intact. Les objets facultatifs sont mis à jour uniquement si une version compatible est déjà installée.
 

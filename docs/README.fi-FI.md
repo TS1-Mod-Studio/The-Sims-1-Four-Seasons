@@ -1,16 +1,18 @@
 # The Sims Neljä vuodenaikaa
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [Puutarhan aika](https://ts1modstudio.com/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [Puutarhan aika](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Lataa modi](https://img.shields.io/badge/Lataa%20modi-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Asennusohje](https://img.shields.io/badge/Asennusohje-526378?style=for-the-badge)](#installation) [![Ilmoita virheestä](https://img.shields.io/badge/Ilmoita%20virheest%C3%A4-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Lataa modi](https://img.shields.io/badge/Lataa%20modi-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![Asennusohje](https://img.shields.io/badge/Asennusohje-526378?style=for-the-badge)](#installation) [![Ilmoita virheestä](https://img.shields.io/badge/Ilmoita%20virheest%C3%A4-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · [Polski](README.pl-PL.md) · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · **Suomi** · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
+> **Beta 4** parantaa yhteensopivuutta EA app -sovelluksesta asennetun The Sims Legacy Collectionin version 1.10.7 kanssa.
+
 Tämä fanien tekemä modi tuo The Sims Legacy Collectioniin neljä vuodenaikaa ja viikkokalenterin, jossa lauantai ja sunnuntai ovat vapaita työstä ja koulusta. Syksyllä puut saavat ruskavärit, ja talvella puutarhan peittää lumi. Simit voivat katsoa huomisen sääennusteen televisiosta, leikkiä lätäköissä, rakentaa lumiukkoja ja opetella kaksi säähän vaikuttavaa loitsua.
 
-## Puutarhan aika · Beta 3
+## Puutarhan aika
 
 Kasvata 11 viljelykasvia ja seitsemää eri hedelmäpuulajia, säilö satoa ja kokeile 28 uutta reseptiä Lino-keittiössä. Lapset voivat pyytää aikuista kyyditsemään heitä kottikärryillä. Jätä kärryjen ympärille tilaa erityisesti aitojen lähellä.
 
@@ -71,14 +73,14 @@ Jos SHA-256-tarkistussumma poikkeaa, asennusohjelma tarkistaa `sims.exe`-tiedost
 
 > **Tee pelitallennuksista erillinen varmuuskopio ennen asennusta. Selvitämme edelleen Beta 2:ssa ilmoitettua ongelmaa, jossa peli sulkeutuu tallennettaessa naapurustoon paluun yhteydessä.**
 
-1. Avaa GitHub-projektin [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3), valitse julkaisu **1.1.0-beta.3** ja lataa `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` kohdasta **Assets**.
+1. Avaa GitHub-projektin [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4), valitse julkaisu **1.1.0-beta.4** ja lataa `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z` kohdasta **Assets**.
 2. Tallenna peli ja sulje sekä peli että sääohjelma. Pura koko 7z-paketti uuteen kansioon. Jätä `data` samaan kansioon kuin `Setup.exe`.
 3. Käynnistä Setup.exe. Valitse sims.exe tai kirjoita pelikansion polku. Valitse ensin Tarkista yhteensopivuus ja sitten Asenna. Asennusohjelma tarkistaa tiedostot, tekee varmuuskopiot ja päivittää oman peliasennuksesi tiedostot. Asennus keskeytyy, jos jokin vaadituista tiedostoista ei ole yhteensopiva.
 4. Odota, että asennus valmistuu. Käynnistä peli jatkossa työpöydän **The Sims Cztery Pory Roku** -pikakuvakkeesta tai asennetun sääohjelman kansiossa olevalla `Launch-weather.cmd`-tiedostolla. Näin myös sääohjelma ja tallennusten sään palauttava osa käynnistyvät.
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 Anna asennusohjelman päivittää pelitiedostot. Se tarkistaa tiedostojen tarkistussummat ennen muutoksia ja niiden jälkeen. `sims.exe` säilyy ennallaan. Valinnaiset esineet päivitetään vain, jos niiden tuettu versio on jo asennettu.
 

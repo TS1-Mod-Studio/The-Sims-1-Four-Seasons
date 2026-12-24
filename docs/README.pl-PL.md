@@ -1,16 +1,18 @@
 # The Sims Cztery Pory Roku
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [Pora na ogród](https://ts1modstudio.com/pl/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [Pora na ogród](https://ts1modstudio.com/pl/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Pobierz mod](https://img.shields.io/badge/Pobierz%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Instrukcja instalacji](https://img.shields.io/badge/Instrukcja%20instalacji-526378?style=for-the-badge)](#installation) [![Zgłoś błąd](https://img.shields.io/badge/Zg%C5%82o%C5%9B%20b%C5%82%C4%85d-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Pobierz mod](https://img.shields.io/badge/Pobierz%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![Instrukcja instalacji](https://img.shields.io/badge/Instrukcja%20instalacji-526378?style=for-the-badge)](#installation) [![Zgłoś błąd](https://img.shields.io/badge/Zg%C5%82o%C5%9B%20b%C5%82%C4%85d-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 [English](../README.md) · **Polski** · [Dansk](README.da-DK.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Suomi](README.fi-FI.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [日本語](README.ja-JP.md) · [한국어](README.ko-KR.md) · [Norsk bokmål](README.nb-NO.md) · [Nederlands](README.nl-NL.md) · [Português (Brasil)](README.pt-BR.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th-TH.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
+> **Beta 4** poprawia obsługę The Sims Legacy Collection 1.10.7 w wersji z EA app.
+
 Cztery Pory Roku to fanowski dodatek do The Sims Legacy Collection. Każda rodzina ma własny kalendarz pór roku i lokalną prognozę pogody, a w weekendy Simowie mają wolne od szkoły i pracy. Deszcz podlewa ogród, przemoczony Sim może się przeziębić, a kiedy zimą uzbiera się dość śniegu, domownicy mogą ulepić bałwana. Simowie z różdżką dostają dwa nowe zaklęcia, którymi przywołają magiczną mgłę lub deszcz.
 
-## Pora na ogród · Beta 3
+## Pora na ogród
 
 Zasiej 11 rodzajów roślin, posadź siedem gatunków drzew owocowych i zrób przetwory ze zbiorów. W kuchni Lino wypróbujesz 28 nowych przepisów. Dzieci mogą poprosić dorosłego o przejażdżkę taczką. Zostaw wokół niej trochę miejsca, szczególnie przy płocie.
 
@@ -71,14 +73,14 @@ Przy innej sumie SHA-256 instalator sprawdza kod i układ pliku `sims.exe`. Zgod
 
 > **Przed instalacją zrób osobną kopię zapisów. Nadal sprawdzam zgłoszenia z Bety 2 dotyczące zamykania się gry podczas zapisu przy powrocie do sąsiedztwa.**
 
-1. Na stronie projektu w GitHubie otwórz [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3), wybierz wydanie **1.1.0-beta.3** i pobierz `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` z sekcji **Assets**.
+1. Na stronie projektu w GitHubie otwórz [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4), wybierz wydanie **1.1.0-beta.4** i pobierz `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z` z sekcji **Assets**.
 2. Zapisz rozgrywkę, a następnie zamknij grę i program pogody. Rozpakuj całe archiwum 7z do nowego folderu. Folder `data` powinien leżeć obok `Setup.exe`.
 3. Uruchom Setup.exe. Wybierz plik sims.exe lub wpisz ścieżkę do folderu gry. Wybierz Sprawdź zgodność, a po sprawdzeniu plików Zainstaluj. Instalator weryfikuje pliki, tworzy kopie i nanosi poprawki na zasoby Twojej gry. Konflikt wymaganego pliku zatrzyma instalację.
 4. Poczekaj na zakończenie. Odtąd uruchamiaj grę przez skrót **The Sims Cztery Pory Roku** na pulpicie lub `Uruchom pogode.cmd` w folderze zainstalowanego programu. Razem z grą wystartują pogoda i moduł odtwarzający ją po wczytaniu zapisu.
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 Pozwól instalatorowi nanieść poprawki na pliki gry. Sprawdza on sumy kontrolne przed zmianą i po niej. Plik `sims.exe` pozostaje bez zmian. Poprawki do dodatkowych obiektów są stosowane tylko wtedy, gdy masz zainstalowaną ich obsługiwaną wersję.
 

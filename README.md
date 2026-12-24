@@ -1,16 +1,18 @@
 # The Sims Four Seasons
 
-**[1.1.0-beta.3](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3)** · [The Gardening Update](https://ts1modstudio.com/mods/four-seasons/next-update/)
+**[1.1.0-beta.4](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4)** · [The Gardening Update](https://ts1modstudio.com/mods/four-seasons/next-update/)
 
 <!-- quick-links -->
-[![Download mod](https://img.shields.io/badge/Download%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/The-Sims-1-Four-Seasons-1.1.0-beta.3.7z) [![Installation guide](https://img.shields.io/badge/Installation%20guide-526378?style=for-the-badge)](#installation) [![Report a bug](https://img.shields.io/badge/Report%20a%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
+[![Download mod](https://img.shields.io/badge/Download%20mod-202a35?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/The-Sims-1-Four-Seasons-1.1.0-beta.4.7z) [![Installation guide](https://img.shields.io/badge/Installation%20guide-526378?style=for-the-badge)](#installation) [![Report a bug](https://img.shields.io/badge/Report%20a%20bug-526378?style=for-the-badge)](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/issues/new)
 <!-- /quick-links -->
 
 **English** · [Polski](docs/README.pl-PL.md) · [Dansk](docs/README.da-DK.md) · [Deutsch](docs/README.de-DE.md) · [Español](docs/README.es-ES.md) · [Suomi](docs/README.fi-FI.md) · [Français](docs/README.fr-FR.md) · [Italiano](docs/README.it-IT.md) · [日本語](docs/README.ja-JP.md) · [한국어](docs/README.ko-KR.md) · [Norsk bokmål](docs/README.nb-NO.md) · [Nederlands](docs/README.nl-NL.md) · [Português (Brasil)](docs/README.pt-BR.md) · [Svenska](docs/README.sv-SE.md) · [ไทย](docs/README.th-TH.md) · [简体中文](docs/README.zh-CN.md) · [繁體中文](docs/README.zh-TW.md)
 
+> **Beta 4** improves support for The Sims Legacy Collection 1.10.7 on the EA app.
+
 Four Seasons is a fan-made expansion for The Sims Legacy Collection. Each household has its own seasonal calendar and local weather forecast, with weekends off from school and work. Rain waters the garden, a Sim who stays soaked can fall ill, and deep winter snow gives the family a chance to build a snowman. Two new spells let Sims with wands summon magical mist or rain on their lot.
 
-## The Gardening Update · Beta 3
+## The Gardening Update
 
 Grow 11 crops and seven kinds of fruit trees, turn your harvest into preserves and try 28 new recipes in the Lino kitchen. Children can ask an adult for a wheelbarrow ride. Leave some space around the wheelbarrow, especially near fences.
 
@@ -71,14 +73,14 @@ If the SHA-256 differs, the installer checks the code and layout of `sims.exe`. 
 
 > **Back up your saves before installing. We’re still investigating reports from Beta 2 of the game closing while saving on the way back to the neighbourhood.**
 
-1. On the project’s GitHub page, open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.3), choose **1.1.0-beta.3**, and download `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z` under **Assets**.
+1. On the project’s GitHub page, open [Releases](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/tag/v1.1.0-beta.4), choose **1.1.0-beta.4**, and download `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z` under **Assets**.
 2. Save your game and close both the game and the weather app. Extract the entire 7z archive to a new folder. Keep `data` beside `Setup.exe`.
 3. Run Setup.exe. Select sims.exe or enter the path to the game folder. Choose Check compatibility to check the files, then Install. The installer verifies the files, backs them up and applies patches to your own game assets. A conflicting required file stops the installation.
 4. Wait for the completion message. Start future sessions with the **The Sims Cztery Pory Roku** desktop shortcut or `Launch-weather.cmd` in the installed app folder. This starts the game and its weather and save services together.
 
-[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.3/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.3.7z`
+[SHA256SUMS.txt](https://github.com/TS1-Mod-Studio/The-Sims-1-Four-Seasons/releases/download/v1.1.0-beta.4/SHA256SUMS.txt) · `The-Sims-1-Four-Seasons-1.1.0-beta.4.7z`
 
-`8ad842dcb639413967d9016b5d8ed39d2e022f72dea757f933e99b10126ff2f1`
+`0d1a0f6b0eb4680f563ff4d5520f2ac16b4a7a4791d4717a75a741ec698f9679`
 
 Let the installer patch the game files. It checks their hashes before and after applying each patch and leaves `sims.exe` intact. It patches optional objects only when a supported version is already installed.
 
