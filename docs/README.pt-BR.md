@@ -125,7 +125,7 @@ Se a instalação for interrompida, escolha **Opções → Reverter alterações
 
 | Chuva e poças mágicas | Tela de carregamento em inglês |
 | --- | --- |
-| ![Chuva e poças mágicas](../media/magic-rain.png) | ![Tela de carregamento em inglês](../media/loading-screen-en.png) |
+| ![Chuva e poças mágicas](../media/magic-rain.png) | ![Tela de carregamento em inglês](../media/loading-screen-wide-en.webp) |
 
 **Próximas 24 horas (PL)**
 

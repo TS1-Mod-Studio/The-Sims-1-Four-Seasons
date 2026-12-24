@@ -123,7 +123,7 @@ Hvis installasjonen ble avbrutt, velger du **Alternativer → Tilbakestill endri
 
 | Magisk regn og sølepytter | Lasteskjermen på engelsk |
 | --- | --- |
-| ![Magisk regn og sølepytter](../media/magic-rain.png) | ![Lasteskjermen på engelsk](../media/loading-screen-en.png) |
+| ![Magisk regn og sølepytter](../media/magic-rain.png) | ![Lasteskjermen på engelsk](../media/loading-screen-wide-en.webp) |
 
 **De neste 24 timene (PL)**
 

@@ -125,7 +125,7 @@ Si l’installation a été interrompue, choisissez **Options → Annuler les mo
 
 | Pluie et flaques magiques | Écran de chargement en anglais |
 | --- | --- |
-| ![Pluie et flaques magiques](../media/magic-rain.png) | ![Écran de chargement en anglais](../media/loading-screen-en.png) |
+| ![Pluie et flaques magiques](../media/magic-rain.png) | ![Écran de chargement en anglais](../media/loading-screen-wide-en.webp) |
 
 **Prochaines 24 heures (PL)**
 

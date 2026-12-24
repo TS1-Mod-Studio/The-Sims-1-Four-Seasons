@@ -123,7 +123,7 @@ Hvis installationen blev afbrudt, skal du vælge **Indstillinger → Fortryd æn
 
 | Magisk regn og vandpytter | Indlæsningsskærm på engelsk |
 | --- | --- |
-| ![Magisk regn og vandpytter](../media/magic-rain.png) | ![Indlæsningsskærm på engelsk](../media/loading-screen-en.png) |
+| ![Magisk regn og vandpytter](../media/magic-rain.png) | ![Indlæsningsskærm på engelsk](../media/loading-screen-wide-en.webp) |
 
 **De næste 24 timer (PL)**
 

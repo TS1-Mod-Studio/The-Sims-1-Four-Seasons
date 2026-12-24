@@ -125,7 +125,7 @@ Se l’installazione si interrompe, scegli **Opzioni → Annulla modifiche**. Se
 
 | Pioggia e pozzanghere magiche | Schermata di caricamento in inglese |
 | --- | --- |
-| ![Pioggia e pozzanghere magiche](../media/magic-rain.png) | ![Schermata di caricamento in inglese](../media/loading-screen-en.png) |
+| ![Pioggia e pozzanghere magiche](../media/magic-rain.png) | ![Schermata di caricamento in inglese](../media/loading-screen-wide-en.webp) |
 
 **Prossime 24 ore (PL)**
 

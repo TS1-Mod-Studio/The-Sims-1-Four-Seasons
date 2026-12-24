@@ -123,7 +123,7 @@ Om installationen avbröts väljer du **Alternativ → Ångra ändringar**. Om �
 
 | Magiskt regn och vattenpölar | Laddningsskärmen på engelska |
 | --- | --- |
-| ![Magiskt regn och vattenpölar](../media/magic-rain.png) | ![Laddningsskärmen på engelska](../media/loading-screen-en.png) |
+| ![Magiskt regn och vattenpölar](../media/magic-rain.png) | ![Laddningsskärmen på engelska](../media/loading-screen-wide-en.webp) |
 
 **Kommande 24 timmar (PL)**
 

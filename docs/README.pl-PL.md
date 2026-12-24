@@ -123,9 +123,9 @@ Po przerwanej instalacji wybierz **Opcje → Cofnij zmiany**. Jeśli odzyskiwani
 | --- | --- |
 | ![Grad w ogrodzie](../media/hail.png) | ![Magiczna mgła](../media/magic-fog.png) |
 
-| Magiczny deszcz i kałuże | Angielski ekran ładowania |
+| Magiczny deszcz i kałuże | Polski ekran ładowania |
 | --- | --- |
-| ![Magiczny deszcz i kałuże](../media/magic-rain.png) | ![Angielski ekran ładowania](../media/loading-screen-en.png) |
+| ![Magiczny deszcz i kałuże](../media/magic-rain.png) | ![Polski ekran ładowania](../media/loading-screen-wide-pl.webp) |
 
 **Najbliższe 24 godziny**
 

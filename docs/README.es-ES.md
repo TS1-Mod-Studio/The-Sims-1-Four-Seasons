@@ -125,7 +125,7 @@ Si se interrumpe la instalación, elige **Opciones → Revertir cambios**. Si al
 
 | Lluvia y charcos mágicos | Pantalla de carga en inglés |
 | --- | --- |
-| ![Lluvia y charcos mágicos](../media/magic-rain.png) | ![Pantalla de carga en inglés](../media/loading-screen-en.png) |
+| ![Lluvia y charcos mágicos](../media/magic-rain.png) | ![Pantalla de carga en inglés](../media/loading-screen-wide-en.webp) |
 
 **Próximas 24 horas (PL)**
 

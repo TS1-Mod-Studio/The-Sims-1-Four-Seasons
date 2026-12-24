@@ -123,7 +123,7 @@ Windows の「保存したゲーム」にある `Electronic Arts\The Sims 25` �
 
 | 魔法の雨と水たまり | 英語版のロード画面 |
 | --- | --- |
-| ![魔法の雨と水たまり](../media/magic-rain.png) | ![英語版のロード画面](../media/loading-screen-en.png) |
+| ![魔法の雨と水たまり](../media/magic-rain.png) | ![英語版のロード画面](../media/loading-screen-wide-en.webp) |
 
 **今後24時間の予報 (PL)**
 

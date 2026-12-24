@@ -123,7 +123,7 @@ Jos asennus keskeytyi, valitse **Asetukset → Kumoa muutokset**. Jos palautus i
 
 | Taikasade ja lätäköt | Englanninkielinen latausruutu |
 | --- | --- |
-| ![Taikasade ja lätäköt](../media/magic-rain.png) | ![Englanninkielinen latausruutu](../media/loading-screen-en.png) |
+| ![Taikasade ja lätäköt](../media/magic-rain.png) | ![Englanninkielinen latausruutu](../media/loading-screen-wide-en.webp) |
 
 **Seuraavat 24 tuntia (PL)**
 

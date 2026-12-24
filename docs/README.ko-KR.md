@@ -123,7 +123,7 @@ SHA-256 값이 다르면 설치 프로그램이 `sims.exe`의 코드와 구조�
 
 | 마법의 비와 물웅덩이 | 영어판 로딩 화면 |
 | --- | --- |
-| ![마법의 비와 물웅덩이](../media/magic-rain.png) | ![영어판 로딩 화면](../media/loading-screen-en.png) |
+| ![마법의 비와 물웅덩이](../media/magic-rain.png) | ![영어판 로딩 화면](../media/loading-screen-wide-en.webp) |
 
 **향후 24시간 예보 (PL)**
 

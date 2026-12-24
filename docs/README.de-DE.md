@@ -125,7 +125,7 @@ Wurde die Installation unterbrochen, wähle **Optionen → Änderungen zurückse
 
 | Magischer Regen und Pfützen | Englischer Ladebildschirm |
 | --- | --- |
-| ![Magischer Regen und Pfützen](../media/magic-rain.png) | ![Englischer Ladebildschirm](../media/loading-screen-en.png) |
+| ![Magischer Regen und Pfützen](../media/magic-rain.png) | ![Englischer Ladebildschirm](../media/loading-screen-wide-en.webp) |
 
 **Nächste 24 Stunden (PL)**
 

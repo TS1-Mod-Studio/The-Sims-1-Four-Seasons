@@ -123,7 +123,7 @@ Legacy Collection 和 Complete Collection 1.91（實驗性支援）都包含溫�
 
 | 魔法雨和水窪 | 英文版載入畫面 |
 | --- | --- |
-| ![魔法雨和水窪](../media/magic-rain.png) | ![英文版載入畫面](../media/loading-screen-en.png) |
+| ![魔法雨和水窪](../media/magic-rain.png) | ![英文版載入畫面](../media/loading-screen-wide-en.webp) |
 
 **未來24小時預報 (PL)**
 

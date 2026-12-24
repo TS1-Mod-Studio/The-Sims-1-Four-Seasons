@@ -125,7 +125,7 @@ Is de installatie onderbroken, kies dan **Opties → Wijzigingen terugdraaien**.
 
 | Magische regen en plassen | Engels laadscherm |
 | --- | --- |
-| ![Magische regen en plassen](../media/magic-rain.png) | ![Engels laadscherm](../media/loading-screen-en.png) |
+| ![Magische regen en plassen](../media/magic-rain.png) | ![Engels laadscherm](../media/loading-screen-wide-en.webp) |
 
 **Komende 24 uur (PL)**
 
